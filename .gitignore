@@ -1,0 +1,17 @@
+/.venv/
+/data/
+/runs/
+/config.yaml
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+*.log

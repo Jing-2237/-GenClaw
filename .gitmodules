@@ -1,0 +1,3 @@
+[submodule "upstream/GenClaw"]
+	path = upstream/GenClaw
+	url = https://github.com/yejy53/GenClaw.git

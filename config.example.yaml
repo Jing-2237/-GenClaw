@@ -1,0 +1,15 @@
+# Copy to config.yaml, which is gitignored. Process environment takes precedence.
+# An OpenAI-compatible gateway for the planner (tool calls and vision).
+OPENAI_BASE_URL: "https://your-gateway.example/v1"
+OPENAI_API_KEY: ""
+OPENAI_MODEL_NAME: "claude-opus-4-6"
+# A chat/completions image gateway. Blank URL/key reuse those above.
+GEMINI_BASE_URL: ""
+GEMINI_API_KEY: ""
+GEMINI_I2I_MODEL_NAME: "gemini-3.1-flash-image-preview"
+CC_GENCLAW_IMAGE_PROVIDER: "gemini_openai"
+# Judge defaults follow the public benchmark scripts. Use actual access names.
+JUDGE_BASE_URL: ""
+JUDGE_API_KEY: ""
+GENEVALPP_JUDGE: "gpt-4.1"
+IMGEDIT_JUDGE: "gpt-4o"
