@@ -167,10 +167,11 @@ def summarize(rows):
         for row in group:
             by_category[row["category"]].append(row["score"])
         categories = {}
+        category_precision = 4 if bench == "genevalpp" else 2
         for tag, values in by_category.items():
             clean = [x for x in values if x is not None]
             categories[tag] = {"valid": len(clean), "planned": len(values),
-                               "mean": round(avg(clean), 4) if clean else None}
+                               "mean": round(avg(clean), category_precision) if clean else None}
         valid = sum(c["valid"] for c in categories.values())
         macro = None
         if valid == len(group):
