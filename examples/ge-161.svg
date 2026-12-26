@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <pattern id="net" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#454952" stroke-width="2"/></pattern>
+  <g id="racket">
+    <path d="M-71 96L0 250L71 96" fill="none" stroke="currentColor" stroke-width="16"/>
+    <path d="M0 245V458" stroke="currentColor" stroke-width="27"/>
+    <rect x="-20" y="290" width="40" height="179" rx="9" fill="#28292e"/>
+    <ellipse rx="116" ry="157" fill="url(#net)" stroke="currentColor" stroke-width="18"/>
+  </g>
+  <g id="broccoli">
+    <path d="M-33 95L-20 10L-78 -47 M33 95L20 10L78 -47M0 95V-46" fill="none" stroke="#8ab55a" stroke-width="38"/>
+    <path d="M-70 14C-140 8 -127 -67 -84 -66C-98 -115 -29 -133 -9 -107C26 -142 95 -110 89 -76C144 -48 124 19 76 17C60 35 7 38 -12 13C-19 34 -68 37 -70 14Z" fill="#285d37"/>
+    <g fill="#488a42"><circle cx="-66" cy="-38" r="40"/><circle cx="53" cy="-51" r="44"/><circle cx="-2" cy="-77" r="38"/></g>
+  </g>
+  <g id="ball">
+    <circle r="99" fill="#dae33b" stroke="#b7c03b" stroke-width="2"/>
+    <path d="M-89 -44Q0 27 89 -44M-89 44Q0 -27 89 44" fill="none" stroke="#fff" stroke-width="8"/>
+  </g>
+</defs>
+<rect width="1024" height="1024" fill="#ddc3a3"/>
+<use href="#racket" transform="translate(210 217) rotate(-9)" color="#31488c"/>
+<use href="#racket" transform="translate(515 219) rotate(10)" color="#be452d"/>
+<use href="#broccoli" transform="translate(823 221) rotate(9)"/>
+<use href="#broccoli" transform="translate(798 519) rotate(-21)"/>
+<use href="#ball" transform="translate(173 850) rotate(45)"/>
+<use href="#ball" transform="translate(520 834) rotate(-24)"/>
+<use href="#ball" transform="translate(836 832) rotate(10)"/>
+</svg>

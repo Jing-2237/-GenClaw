@@ -1,0 +1,51 @@
+{
+  "mode": "external pilot, not the GenClaw backend",
+  "generator": "Codex built-in image generation, model revision and seed unavailable",
+  "judge": "two assignment-blinded reviews by AI agents in the same environment; not the official API judges",
+  "samples": [
+    {
+      "file": "ge-161-direct.png",
+      "id": "ge-161",
+      "arm": "direct",
+      "sha256": "598100d718f14fc7336cd388c0acc65b9bf59b42238d0837e175a6cc7f35576f",
+      "prompt": "A photo of two tennis rackets, two broccolis, and three sports balls",
+      "blind_responses": [
+        "{\"correct\":1,\"reason\":\"One coherent photograph shows exactly two tennis rackets, two broccoli heads, and three sports balls: a basketball, a soccer ball, and a baseball.\"}",
+        "{\"correct\":1,\"reason\":\"One coherent tabletop photograph shows two tennis rackets, two separate broccoli heads, a basketball, a soccer ball and a baseball.\"}"
+      ]
+    },
+    {
+      "file": "ge-161-guide.png",
+      "id": "ge-161",
+      "arm": "guide",
+      "sha256": "cead1a2953e37cd2246c0b8c08c1481d07987fd350b3eca5522bef1c4452005e",
+      "prompt": "A photo of two tennis rackets, two broccolis, and three sports balls\nUse the attached sketch as a layout reference only. Make a natural photograph, not an illustration.",
+      "blind_responses": [
+        "{\"correct\":1,\"reason\":\"The single photographic scene contains exactly two tennis rackets, two separate broccoli heads, and three tennis balls.\"}",
+        "{\"correct\":1,\"reason\":\"The single photo-like scene contains two tennis rackets, two heads of broccoli and three tennis balls, with consistent shadows.\"}"
+      ]
+    },
+    {
+      "file": "ie-628-direct.png",
+      "id": "ie-628",
+      "arm": "direct",
+      "sha256": "fc441ca3ed8a8cadc8744215aa494c81b30319bd3bf0b1ed3c66e0b59cbc56c7",
+      "prompt": "Replace the giant boot in the image with a large coffee mug.",
+      "blind_responses": [
+        "Brief reasoning: The floral mug fully replaces the boot. Slightly pronounced highlights and stylized steam reduce realism, but ground contact looks convincing.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4",
+        "Brief reasoning: The floral mug fully replaces the boot. Its bright handle edge contrasts slightly with the overcast hills.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+      ]
+    },
+    {
+      "file": "ie-628-guide.png",
+      "id": "ie-628",
+      "arm": "guide",
+      "sha256": "20f1ad487415f0c99370f56b9283b2d3c11449023fd664933de4e490081d38bd",
+      "prompt": "Replace the giant boot in the image with a large coffee mug.\nImage 1 is the photo to edit. Image 2 is only a position and silhouette guide for the mug. Preserve the rest of image 1 and render photorealistically.",
+      "blind_responses": [
+        "Brief reasoning: The large mug blends seamlessly with realistic glaze and contact shadows. Distant fields look slightly sharper than the original.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 4",
+        "Brief reasoning: The large mug completely replaces the boot, with convincing ceramic glaze and ground contact. Distant fields appear slightly sharper.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 4"
+      ]
+    }
+  ]
+}
