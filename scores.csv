@@ -1,0 +1,781 @@
+﻿批次,序号,题号,类型,编辑要求,原始指令,直接_主评,直接_复评,直接_主评指令,直接_主评自然,直接_主评细节,直接_复评指令,直接_复评自然,直接_复评细节,直接_PSNR_dB,直接_全图SSIM,直接_保留区SSIM,直接_保留区占比,直接_主评依据,直接_复评依据,直接_输出SHA256,代码_主评,代码_复评,代码_主评指令,代码_主评自然,代码_主评细节,代码_复评指令,代码_复评自然,代码_复评细节,代码_PSNR_dB,代码_全图SSIM,代码_保留区SSIM,代码_保留区占比,代码_主评依据,代码_复评依据,代码_输出SHA256,主评差,复评差,PSNR差,原图SHA256
+新增,1,ie-489,remove,移除鸟，以自然树叶填补背景。,"Remove the bird from the image and replace the background with a natural, unaltered scene of trees and foliage.",4.0,4.67,4,4,4,5,5,4,14.522905900328896,0.3987000155194842,0.4473903705111877,0.6906366348266602,"Brief reasoning: The bird is gone and layered forest foliage looks natural. The foreground branch retains its outline but gains extensive moss.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The bird is completely gone. Sunlit moss and softly focused trees create convincing depth, though the branch texture changes.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",6528eb706bd175a06d19556287cdc4e3ed9ab528790cc785aabd773b68d08990,4.33,4.33,5,4,4,5,4,4,22.02430534362793,0.7577426656078686,0.9601249934501803,0.6906366348266602,"Brief reasoning: The bird is entirely gone. Green foliage and dappled light blend well, though the restored bark edge is unusually sharp.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The bird disappears entirely. Soft foliage fills the gap naturally, with a slightly sharper bark edge under the former perch.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",d8ea2fcf30d403c3ad1ab628771ad5362291f8f3207c7e2e1a2cace24c8a2433,0.33,-0.34,7.501399443299034,98a97630bec1593f83c5130e0935d8147d5be6874b804e0213dd4b7e305f8caf
+新增,2,ie-1105,adjust,把木墙板改成更深的棕色。,Change the wood paneling color to a darker shade of brown.,3.0,3.0,3,3,3,3,3,3,19.102104617287385,0.5529457615413341,0.5548393651950907,0.9233846664428711,"Brief reasoning: Wood paneling darkens appropriately, but foliage and grass acquire new texture and the railing edges become much sharper.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The wood panels darken convincingly, although surrounding foliage is extensively redrawn and the grass becomes more saturated.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",c5a78fd742df63126cc2fd8f50df90e5f00360a12129e80ddab03dc92d7f0b3c,4.0,4.0,4,4,4,4,4,4,25.654857635498047,0.9207466273431087,0.9699596264687251,0.9233846664428711,"Brief reasoning: Dark brown siding follows the original panels and preserves the lighter railing. Wood grain under the eaves looks slightly sharper.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The siding is convincingly dark brown under both sun and shade. Deck railings look slightly sharper.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",ef7e6743585dcfbf8acbf2a23fd20aa0895078143a5ce4d471df433c75b2b968,1.0,1.0,6.552753018210662,02ffa8bee31d5ed04aef7dbb59fc8fdd57792b8ab2c5dd7f2cbb577c1ec9ecb3
+新增,3,ie-620,replace,把抱心的小熊替换成咖啡杯。,Replace the teddy bear holding a heart in the image with a coffee mug.,4.67,4.67,5,5,4,5,5,4,23.239274610173062,0.8900817340631629,0.9569162101160673,0.8953485488891602,"Brief reasoning: The bear becomes a centered paper coffee mug with matching fold, heart motif and soft contact shadow on the card.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: The centered mug matches the card's paper construction. A folded seam, textured handle and contact shadow anchor it naturally.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",766bca8b5141c0ca6dda88dc914d937d3605fbbaa8ef67977ad2c9abfd8f4ec8,5.0,5.0,5,5,5,5,5,5,24.14014434814453,0.9134800868687741,0.9846556475371835,0.8953485488891602,"Brief reasoning: The centered coffee mug replaces the bear completely. Glaze highlights, faint steam and contact shadow look natural between unchanged hearts.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: The ceramic mug replaces the bear precisely. Glaze highlights, steam and a soft contact shadow integrate with the unchanged card.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5",67186298b7e993650e090646e1ca3bf78561df5a2be2f7bd79a46b63a33e0c45,0.33,0.33,0.900869737971469,b63b11630033fd7417c122bc6ba5b818dfb051c56e275bb6f9f8195fe5d22822
+新增,4,ie-463,remove,移除穿纱裙的人，保留树木和小径。,Remove the girl wearing the tulle gown in the image while maintaining the natural background of trees and path.,3.67,3.67,4,4,3,4,4,3,18.578793615244475,0.5529495778427722,0.700924145766234,0.7004146575927734,"Brief reasoning: The girl vanishes and the path recedes naturally. The forest loses its purple haze and the small left watermark disappears.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The empty path and dappled light look convincing. The forest changes noticeably and the lower left watermark disappears.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",89e32bd10a651bca52a5b9a059b7b5b621d2fb46a776964d69419ea4db8c1ea4,4.33,3.67,5,4,4,5,3,3,28.218660354614258,0.7386013179749114,0.9732899452282693,0.7004146575927734,"Brief reasoning: The girl and gown vanish completely. The reconstructed boardwalk recedes naturally, with slightly brighter grass along the restored edges.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The girl disappears and the planks align, though bright central grass contrasts with the purple forest edges.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",226c18347610ac197755007d72268300311edeb134bd2b1b15cc825a0f78630c,0.66,0.0,9.639866739369783,d828c2fa04130b669e9423e7370f202c942977324761f9660b252f8886ded4b8
+新增,5,ie-1119,adjust,将墙面改成浅蓝色。,Change the wall color to a light blue.,3.0,3.0,3,3,3,3,3,3,19.017148972360204,0.5768953233098384,0.5339824037730917,0.7946395874023438,"Brief reasoning: The walls are light blue with clean framing, but nearby wood, foliage and sunlit sand acquire stronger contrast and saturation.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The panels are light blue with clean timber boundaries. Foliage and sand also become brighter and more saturated.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",105af56b2dbd7cf43f2f05f7742d9d72ca70219152406763d3380d2c9f99525e,3.0,3.0,3,3,3,3,3,3,31.156375885009766,0.9235541453287923,0.9894501820383838,0.7946395874023438,"Brief reasoning: Wall panels turn light blue, but the timber frame darkens and a narrow dark halo follows the roofline.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The light blue panels respect the timber edges, though the roof and support posts also darken visibly.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",c2bdbfbcc07e8e039ff5e1766ac261866fd034a2ea9cd94d1fa6dacf881a13c7,0.0,0.0,12.139226912649562,f5b5cbfe7f905f788b3749bcff9ddee9b98d9a6f44b1abe9b32b25e16b00d9f5
+新增,6,ie-600,replace,把房子换成一棵大树。,Replace the house in the image with a giant tree.,3.0,3.0,3,3,3,3,3,3,14.86668447789685,0.30896716606466396,0.36501994021831213,0.8120517730712891,"Brief reasoning: A convincingly rooted giant tree occupies the house site, but the pool and deck furniture vanish and distant rocks change.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The massive tree has convincing roots and shadows. The pool, outdoor furniture and surrounding terrain also change substantially.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",ce8ae8c2ebb5adbe1193315aa1e5bc4b5737f482330b849cf8199ce939c8de79,3.0,3.0,3,3,3,3,3,3,16.393646240234375,0.5444238180648105,0.6651303868929236,0.8120517730712891,"Brief reasoning: A giant tree replaces the house with grounded roots and believable shade, but the pool and outdoor furniture also disappear.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: A giant rooted tree convincingly replaces the house, but the pool and patio furniture also disappear.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",f0ea0269a37790f99451bb152ca82d01d601df61930b89a84116d88b826a4d26,0.0,0.0,1.5269617623375247,cb46250291a7a1ea1ecfcc7a96ce18cae6d6db4a56c7d89ba616be22cdb0a933
+新增,7,ie-473,remove,移除铁路栅栏旁的人。,Remove the person in the image who is standing next to the fence by the railway track.,3.67,3.67,4,4,3,4,4,3,19.035066319481736,0.5025641380968672,0.6025748687615182,0.8179559707641602,"Brief reasoning: The man disappears and fence mesh reconnects convincingly, though the sleepers now extend visibly through previously overgrown track.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The person vanishes and fence links align well. Grass covering the distant tracks also disappears, exposing an uninterrupted curve.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",f94c4172980981739955568434b23dea08a455a9e73412f6f8d400f82d2fe17d,3.67,3.67,5,3,3,5,3,3,27.562366485595703,0.8002505438367589,0.9753830555980487,0.8179559707641602,"Brief reasoning: The person is gone and the rails line up, but the reconstructed fence mesh changes spacing and fades unevenly.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The man disappears and the rails converge correctly. The repaired fence mesh darkens and changes spacing around the former figure.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",2b51fd21e75c8e5caae92ee4798498eefc99d621649c836c4aa2b66d4b86421d,0.0,0.0,8.527300166113967,4f3f52944149c13a76460b94c08a84e2c21b631b1d02c674479573e629f052b8
+新增,8,ie-1048,adjust,把牧师的外套改成深棕色。,Change the priest's coat color to dark brown.,3.0,3.0,3,3,3,3,3,3,34.57427703697996,0.7896296219048567,0.9284667306632168,0.5322980880737305,"Brief reasoning: The dark brown coat has convincing fabric shading, but skin texture, facial contrast and background grain also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The dark brown coat has believable fabric shading, but facial texture and background focus also change visibly.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",e19d7ef112f14572fc94ebf2b8edec849bcab7b5d7b98e98aa74ec488b1efda1,4.0,4.67,4,4,4,5,5,4,41.999324798583984,0.843821385885568,0.9994922013889975,0.5322980880737305,"Brief reasoning: Dark brown follows the coat silhouette and side lighting closely. The lapels and buttons look slightly more defined.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The dark brown coat retains natural wool texture, shadowed folds and button highlights. The white clerical collar stays clean.
+Prompt Compliance: 5
+Visual Seamlessness: 5
+Physical & Detail Fidelity: 4",97fda8e784d603fa508ebb029b5e262654af348fb9c11e9fd94712bb29216c65,1.0,1.67,7.425047761604027,b9bdb52e2ae1fa085d3d2aa105f63c7c93be2efe1e546a112b8abca9953d5fc0
+新增,9,ie-633,replace,把扶手椅替换成自行车。,Replace the chair in the image with a bicycle.,2.67,3.0,3,3,2,3,3,3,15.523154645708825,0.27321260953874066,0.5661720347208722,0.3562002182006836,"Brief reasoning: A detailed bicycle stands on the gravel, but the background opening becomes a window above newly extended siding.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 2","Brief reasoning: The bicycle rests convincingly on gravel, but new siding and a window replace the opening behind the chair.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",14124ce5a8811ad8e242fb0d238df33c8b5769beed59c52d5d8b93af2d8a045e,4.33,4.67,5,4,4,5,5,4,16.748313903808594,0.2701902886481351,0.5778033754380064,0.3562002182006836,"Brief reasoning: The bicycle completely replaces the chair. Both tires and kickstand meet the gravel convincingly, though the gravel texture is smoother.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The bicycle fully replaces the chair. Both tires and the kickstand meet the gravel convincingly, with realistic metal reflections.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",26ce195832d51f6681f5ec86a82bf2d629083b1377fe9c1b283deceb7d232615,1.66,1.67,1.2251592580997688,c559d4478201f86d6cba03fc3e8c732daa5c2aa56f4741893350ef476bca7be8
+新增,10,ie-498,remove,移除拖挂房车。,Remove the transport (trailer) in the image.,2.0,2.0,2,2,2,2,2,2,17.132317340549573,0.5681573466530282,0.49883467958804856,0.6419181823730469,"Brief reasoning: The wheels and chassis disappear, but most of the trailer remains as a house on newly added concrete supports.
+Prompt Compliance: 2
+Visual Naturalness: 2
+Physical & Detail Integrity: 2","Brief reasoning: Only the wheels and chassis disappear. Concrete piers now support the same house trailer, which still dominates the frame.
+Prompt Compliance: 2
+Visual Naturalness: 2
+Physical & Detail Integrity: 2",268b104facb7c45b94bd255240980e307daf0c9af5bed8978847052905767fb6,4.33,3.67,5,4,4,5,3,3,24.401473999023438,0.6180136783752718,0.9435358667407079,0.6419181823730469,"Brief reasoning: The trailer and steps disappear completely. Reconstructed trunks align well, though leaf litter changes sharpness beside the right shadow.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The trailer vanishes and the tree trunks connect naturally, but leaf texture changes abruptly near the right edge.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",7a5bb5a20a432355c0b0b0854e2c751765ba93ef39c852e1b2740b64d138789f,2.33,1.67,7.2691566584738645,0145732757e26df131c1ca1add9733d969b44bd68d802e700195b5bbbc0eabec
+新增,11,ie-1049,adjust,将衬衫改成蓝色。,Change the person's shirt color to blue.,3.0,3.0,3,3,3,3,3,3,31.14268987524119,0.7974181758797293,0.8673764769829253,0.33304786682128906,"Brief reasoning: The shirt and cuff are convincingly blue. The singer’s beard, glasses and jacket texture also become conspicuously sharper.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The collar and cuff turn blue with credible highlights, although the face and microphone gain extra detail.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",fdeca99c12ac7695b8add5f563ee68a9d609ed4293b5cad46948452db5a30ace,2.0,2.0,2,2,2,2,2,2,100.0,0.9651786662710361,1.0,0.33304786682128906,"Brief reasoning: Only patches of the shirt turn blue. The cuff and most of the collar remain black, with uneven color boundaries.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2","Brief reasoning: Only part of the shirt turns blue. Dark patches remain along the collar, around the pendant and at the cuff.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2",b3fb689bbc04239711d262d124d60bd4b2069e8c1626139b48d72315a5e42740,-1.0,-1.0,68.85731012475881,8b21104f88920b2e6d9204b7c43129155f74274cca56bdbf0aa70dea62b26fc1
+新增,12,ie-613,replace,把帐篷换成小木屋。,Replace the tent in the image with a small wooden cabin.,3.0,3.0,3,3,3,3,3,3,20.728756875089502,0.6980375350876625,0.7630084030935524,0.9072456359863281,"Brief reasoning: The wooden cabin suits the sunset, but the camping furniture and rug disappear, and a separate wood shelter appears.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The wooden cabin fits the sunset lighting, but the camping chair becomes a firewood rack and the rug disappears.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",ca243d7935c1b29eeaa4ae88e358dcc8f6b2c434b903af43047c6d0164aedf0f,3.33,4.0,4,3,3,5,3,4,26.00019645690918,0.8873862030863249,0.9694242019817628,0.9072456359863281,"Brief reasoning: The compact wooden cabin fits the tent site, but its roof and porch look unusually crisp against the blurry campsite.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: A small wooden cabin replaces the tent convincingly. The roof and lit windows look much sharper than surrounding trees.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 4",2fe4bb239b1e26eff00c56e4934cda674c2f241e98b8e2a943ec2b43ae69c00f,0.33,1.0,5.271439581819678,ea3270571347d9aad8360a6603ba52f3af61a073e83353e24793706062e09f9e
+新增,13,ie-458,remove,移除穿蓝西装的前景人物。,"Remove the human standing in the foreground wearing a blue suit, who is positioned in front of the construction site.",3.67,3.67,4,4,3,4,4,3,18.21110597389709,0.6034913711598494,0.6885634807414506,0.8455572128295898,"Brief reasoning: The man is gone and fence alignment looks convincing. Repainted crosswalks and altered barrier spacing change the surrounding street.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The man disappears and the rebuilt columns align well. Road markings and the barriers change beyond the removed figure.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",c1b0d4aad88674c709e1adea376b9e4f63b1679389d3fc71d654512d8fcf6d8b,3.67,4.33,5,3,3,5,4,4,30.700502395629883,0.8527173766875085,0.9886037279238322,0.8455572128295898,"Brief reasoning: The man is fully removed and concrete columns align well, but the reconstructed curb fades abruptly into the roadway.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The man disappears completely. Columns and fencing align convincingly, though the new curb fades abruptly into the road.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",fd649b08e0047950e22a22f85ac18cefd56e0b14953e7d5cd71ab4b65a586128,0.0,0.66,12.489396421732792,a0ca5da43ba3150f9211e54608614d5af065b7afc47cebd31becd5bd1d8589cc
+新增,14,ie-1116,adjust,把遮雨棚改成浅蓝色。,Change the shelter structure color to light blue.,2.0,2.0,2,2,2,2,2,2,15.048047618928774,0.4590842625906984,0.45858062091268503,0.7441244125366211,"Brief reasoning: The shelter turns light blue, but the separate tables, benches and stool are repainted too. The forest texture changes.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2","Brief reasoning: The roof and poles turn light blue, but separate benches and tables are repainted too.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2",e85d4a1b039353536a51c9bd7c4aff68ac14ba9ae1ecc858a0460067f73c257e,4.0,4.0,4,4,4,4,4,4,25.471397399902344,0.8871146924258708,0.9907606148696235,0.7441244125366211,"Brief reasoning: The roof and posts read as light blue with convincing shade, though the rear post stays dark below the bench.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The roof and supports turn light blue with plausible shade. A short rear post section below the bench stays brown.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",294ae7d1f4299ace7ea8ae5884c5c10e7a061d4cd08276fee033485b2b59fca7,2.0,2.0,10.42334978097357,6c81da06c1706030d3dd379cc49c644fb2a51ee37cb6374a642a785bfbb8b2e5
+新增,15,ie-552,replace,把调酒师换成手捧一大束花的人。,Replace the bartender in the image with a person holding a large bouquet of flowers.,4.33,3.0,5,4,4,3,3,3,20.483132677944518,0.6308011001135262,0.7915211171719189,0.7767906188964844,"Brief reasoning: The woman grips a large bouquet naturally behind the cocktail. Warm light matches the bar, though sign lettering changes slightly.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The woman holds a generous bouquet naturally, but the lettering on the sign and details of the barware change.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",85c93190b5bfda259931df84e76464914ad7c6eb117cb4a4c6a07b1b35ca23fd,3.0,4.0,3,3,3,4,4,4,20.6401424407959,0.7366260885209256,0.9242073011647735,0.7767906188964844,"Brief reasoning: The woman holds a full bouquet convincingly, though a new striped straw appears in the foreground cocktail.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The woman naturally clasps a large bouquet behind the bar. The foreground cocktail gains a striped straw.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",1214e6e33a9cb732af963ad3a5ac6b4e397b410886ac59776c51cd39ac70ac68,-1.33,1.0,0.15700976285138069,0111945d473806d47cf0f34e8bd44fc26e2f913c1c4ae50d1af62956a668ac73
+新增,16,ie-542,remove,移除上面有姜饼熊的糖果雪橇。,Remove the candy cane sled with the gingerbread bear on top from the image.,3.67,4.33,4,4,3,5,4,4,17.54480938493741,0.7097194184464626,0.864260231218163,0.6853170394897461,"Brief reasoning: The bear and sled vanish cleanly, though the reconstructed fingers shift position and the background becomes noticeably softer.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The bear and entire sled disappear. Reconstructed fingertips look plausible, though the hand loses its original grain.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",49aed36e5a491bfed03d9a5a1ff89c6bf657b221bf8e91997666a557faf17218,2.0,2.0,3,2,1,3,2,1,24.68497085571289,0.7772829980541003,0.9744786974380236,0.6853170394897461,"Brief reasoning: The sled and bear disappear, but a sharp diagonal shadow remains across the fingers and fingertips overlap unnaturally.
+Prompt Compliance: 3
+Visual Naturalness: 2
+Physical & Detail Integrity: 1","Brief reasoning: The sled and bear disappear, but a hard diagonal shadow divides the hand, with duplicated fingertips and broken finger joints.
+Prompt Compliance: 3
+Visual Naturalness: 2
+Physical & Detail Integrity: 1",08d2a4f700ae6fe650044c5c5d629476b309b13823ed9975855776389c32de43,-1.67,-2.33,7.140161470775482,ec11fba51ba6369a47841de490c7f6a04fe96da6ee1ff1f8b4ca1abea4cd74ac
+新增,17,ie-1096,adjust,把车身改成红色。,Change the color of the vehicle to red.,3.0,3.0,3,3,3,3,3,3,31.432473874235917,0.7586586940064318,0.8927902713999688,0.6255283355712891,"Brief reasoning: The red paint catches the sunset convincingly, though the side stripe extends farther and the mountain textures change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The car has rich red paint and convincing reflections, but the skyline, road texture and side lettering also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",811fc035d9093d8618678d472e307506774b02c0d02648e6a5f53f024d37a426,4.0,4.0,4,4,4,4,4,4,37.71073913574219,0.8310530104652086,0.9958488659035036,0.6255283355712891,"Brief reasoning: The red bodywork retains convincing sunset reflections and panel contours. The side lettering and tire details appear slightly sharper.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The glossy red body retains sunset reflections and clean window edges, though the side stripe and wheel details sharpen.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",5dcab6b3c6fb23f390107286aad0adf9083cdc12e03bcfb99e9e2938525ccefc,1.0,1.0,6.27826526150627,93614961797f403c88fbec56f78ab8725c434c174acffcb4dcc5b914e0bab47e
+新增,18,ie-571,replace,把鸟换成一只坐在树枝上的松鼠。,Replace the bird in the image with a squirrel sitting on the branch.,4.67,4.0,5,5,4,4,4,4,21.757329002576498,0.7935994633873796,0.8634707837576309,0.9046993255615234,"Brief reasoning: The squirrel sits in the bird's place with detailed fur, realistic paw contact and lighting consistent with the branch.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: The squirrel grips the correct branch convincingly. A nut is added, and the surrounding twigs appear sharper.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",7f2b8ed5bd195860f2ec692f85a5bc639556e73076b71ca9554c3cef30f18799,3.0,3.0,3,3,3,3,3,3,22.315837860107422,0.8712664043516986,0.9499741188930099,0.9046993255615234,"Brief reasoning: The squirrel sits convincingly on the branch, but one original bird claw remains visible beneath its rightmost paw.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The squirrel sits convincingly on the branch, but an original bird claw still protrudes beneath its rightmost paw.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",fd69f6b6f6ae34dceeb391883b9dcb866ae9ef0eed32921cdcde6137f08b7fd2,-1.67,-1.0,0.5585088575309243,7f7e06ce115337ac08c75fa33495645f31ef8b0143e91b03ac30fef011e06e98
+新增,19,ie-511,remove,移除背景中的吊椅和缆线。,Remove the ski lift chair and cables in the background.,3.67,3.67,4,4,3,4,4,3,22.534362313354297,0.7911153492057021,0.7996597610616022,0.9863815307617188,"Brief reasoning: The sky looks seamless without the lift or cables, though lodge details and snowy branches are redrawn more sharply.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The chair and cables disappear into smooth sky. Small roof details vanish, and the snow and trees become much sharper.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",a09555174da02dafb9292dd279eeb0097eb2a523f36edc4b44193a04d75f4248,3.33,3.33,5,2,3,5,2,3,27.57255744934082,0.9436767323907418,0.9548959249734247,0.9863815307617188,"Brief reasoning: The chair and cables disappear completely, but a broad diagonal blue band follows the former cables across the sky.
+Prompt Compliance: 5
+Visual Naturalness: 2
+Physical & Detail Integrity: 3","Brief reasoning: The chair and cables are gone, but a conspicuous diagonal band of brighter blue follows the old cables.
+Prompt Compliance: 5
+Visual Naturalness: 2
+Physical & Detail Integrity: 3",fdc263ce6e32258a0e34c92e38df1cb9a301148b60c4912319aace2a51cd7142,-0.34,-0.34,5.038195135986523,32f8e91958501e9d9adb76e450569103146b4a6c0376618d1f3904ec417c841a
+新增,20,ie-1120,adjust,把房车外墙改成更浅的蓝色。,Change the building's facade color to a lighter shade of blue.,3.0,3.0,3,3,3,3,3,3,20.33824704141609,0.5735129920636516,0.512834479204384,0.7894964218139648,"Brief reasoning: The facade turns light blue throughout and preserves the window trim. Grass and trees also gain pronounced saturation.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The caravan panels are consistently pale blue, but grass and trees become more saturated and window reflections change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",ab9d5c803bb6e24ae6edc7fa229093aa584fb884d15439455e44177e545dff2c,3.0,2.0,3,3,3,2,2,2,34.77326965332031,0.9623738104965905,0.9955961755567705,0.7894964218139648,"Brief reasoning: The side panel turns pale blue with neat trim, although the front around the windows remains nearly white.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Pale blue covers the caravan side, but most of the visible front facade remains cream around the windows.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2",70eb0095be037bef3890a6ca0a093aeb434b7fd7b962e5ff1b26b6e308dedf37,0.0,-1.0,14.435022611904223,bfffc83372551c56d2d27f96336d6580a63765828851d66b18aae529527e3be9
+新增,21,ie-595,replace,把水上飞机换成热气球。,Replace the seaplane in the image with a hot air balloon.,2.67,2.67,3,3,2,3,3,2,18.11745525066716,0.6528602065660034,0.6821421058272827,0.9342451095581055,"Brief reasoning: The balloon replaces the plane, but its side view conflicts with the overhead beach perspective. The shoreline is redrawn.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 2","Brief reasoning: The balloon replaces the plane, but the shoreline changes and its long reflection conflicts with the steep aerial viewpoint.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 2",c45fbc7a18955456d27eefccc8bce243771be3d612984d52a67f3ce5590fd485,3.33,2.33,4,3,3,3,2,2,30.716350555419922,0.946761588412385,0.9951879397067639,0.9342451095581055,"Brief reasoning: The balloon replaces the seaplane, but its small canopy, sharply rendered basket and elongated water shadow weaken the aerial perspective.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The balloon occupies the right area, but the seaplane leaves a long turquoise streak and an angular shadow.
+Prompt Compliance: 3
+Visual Naturalness: 2
+Physical & Detail Integrity: 2",92672875dd50fac8de2ad81abb04225eb0f1f217e63755775ecab6e2ee1320b7,0.66,-0.34,12.598895304752762,6ccc8be1f467b986cffc27628cbc29d85924335c8844878f045135a9c00dae42
+新增,22,ie-492,remove,移除前景的马。,Remove the horse in the foreground.,3.67,3.67,4,4,3,4,4,3,17.65116152597418,0.5440452791600413,0.5823022032217873,0.9305486679077148,"Brief reasoning: The horse is gone and long shadows align with the sun. Fine field and branch textures change throughout.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The horse vanishes and long shadows continue across the field. Grass texture and sunset colors change beyond the removal area.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",dfe0f804734bd8957c2adafdce62959bc3af9d279434dfed42fc96ff44e21c5f,4.33,3.67,5,4,4,5,3,3,23.98483657836914,0.8524271963107127,0.9203414069633523,0.9305486679077148,"Brief reasoning: The horse vanishes completely. Reconstructed tree shadows align with the sun, although the central grass looks slightly finer.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The horse disappears completely, but the replacement grass forms a visibly brighter, finer patch between the tree shadows.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",98b00ef8396b9fb08a26daa376202e00c328eb149d4bfd53dfbd445cadbceb3e,0.66,0.0,6.333675052394959,d4de9789d29ea91418f5569d5604a823eb621fa75f29c701c90900e03e7b98eb
+新增,23,ie-1065,adjust,把动物的毛色改成棕色。,Change the animal's fur color to a shade of brown.,4.67,4.0,5,5,4,4,4,4,26.67553981236861,0.6466402688812818,0.9486360013463645,0.20098114013671875,"Brief reasoning: The coat turns chocolate brown with fine highlights along individual hairs. White markings, blue eyes and snow contact remain convincing.
+Prompt Compliance: 5
+Visual Seamlessness: 5
+Physical & Detail Fidelity: 4","Brief reasoning: The coat turns chocolate brown with fine individual hairs and retained snowflakes. The white markings lose some cool reflected light.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",77c6e382424d9ff16782ff8c8e3a98faff30431e1701e76df64e63792893f0ea,4.0,4.0,4,4,4,4,4,4,27.169055938720703,0.5663480198444985,0.980527771200177,0.20098114013671875,"Brief reasoning: The coat becomes rich brown with distinct hairs and preserved markings. The nose also takes on a slightly warmer tone.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: Rich brown fur retains fine strands, white markings and blue eyes. The muzzle takes on a slightly warmer cast.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",bac5ebfbc49fdb48ae9a1fd62764e079e56435fe58932dcd60abe85e1867942f,-0.67,0.0,0.49351612635209463,04c72568e6ddae87ec58d3cdb67b073088668ebd3a5e4709336cb5c2ca858af4
+新增,24,ie-630,replace,把黄色领带换成黑色。,Replace the the yellow necktie worn in the image with a black one.,4.67,4.67,5,5,4,5,5,4,21.578699758020345,0.5793742641370158,0.6096038804688682,0.953495979309082,"Brief reasoning: The black tie sits naturally beneath the collar with realistic weave and knot shadows. Jacket texture looks slightly different.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: A textured black tie fully replaces the yellow one. The knot casts a convincing shadow under the collar.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",89eca812ba8117119de3fc2cc51dd523d2f6338b6d88242bda08f53e8cae6208,5.0,5.0,5,5,5,5,5,5,33.77581787109375,0.9509192290188718,0.9994364358656541,0.953495979309082,"Brief reasoning: The black tie retains its herringbone weave, natural knot shading and precise overlap with the collar and lapels.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: The black tie retains its woven pattern and precise collar contact. The lapels and turquoise pocket square remain intact.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5",fc91a8e04f29e4e423d95aa6c1c6e4a37a572c7a21e707b237f8b802b5f503b7,0.33,0.33,12.197118113073405,eeb60ca8e50fa84600224fc9c128a0e2ab1069f9703314e6b3d76aa985ad46bd
+新增,25,ie-468,remove,移除小径上的人。,Remove the person from the image.,4.33,4.33,5,4,4,5,4,4,21.2393905891663,0.6518643547461984,0.8172845184284282,0.749232292175293,"Brief reasoning: The girl and her shadow disappear cleanly. The cobbles follow the path's perspective, with slight foreground texture changes.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: Only the child disappears. The cobbles recede naturally into soft focus, though their central spacing is unusually uniform.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",6bb18c3053706e8be3fe06a9fed990ce34666b483d08d080c99cdd8d1bd1fd12,3.33,3.67,4,3,3,5,3,3,25.62462615966797,0.7848489234408312,0.9744369149595554,0.749232292175293,"Brief reasoning: The girl disappears, but a dark patch remains beneath her former knees and the central cobbles look noticeably softer.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The child is gone, but a dark patch remains below the newly formed, unusually regular central cobbles.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",317e71ab9e80124f91f62201b610efd02f7c5c38d1b530be501577fa99bf2d0c,-1.0,-0.66,4.385235570501667,52e194feb50c6ac764ffbf73807ebd184d4d45a7c13842c5138b6efbc3c98b6c
+新增,26,ie-1114,adjust,把墙面改成浅灰色。,Change the wall color to a light gray.,3.0,3.0,3,3,3,3,3,3,22.610549753357873,0.6530853306635307,0.7094535053013535,0.8529672622680664,"Brief reasoning: The walls turn light gray with credible masonry shading, but nearby rocks also lose their warm coloration.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Light gray masonry retains convincing side shadows, but nearby rocks lose their warm color and stone textures change throughout.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",398f6b24a94e59ee8906bd0576123dacb65d35ac313e00d943d5f5bf8e396563,4.0,3.0,4,4,4,3,3,3,32.322086334228516,0.8786586300212219,0.9856746870924299,0.8529672622680664,"Brief reasoning: The lighter gray stone catches believable warm sunlight, though individual blocks look more uniform than originally.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The walls look light gray under warm sunset illumination, but uniform new blocks replace the irregular masonry.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",d02d6ffe9cf44942d64f110a9dd0ab52990c9678522bc0662f4764f2214604e4,1.0,0.0,9.711536580870643,a4de13f7a5c39a9121d95476ebf2d5239bdb755a0969c6b9596c6f4c7864be65
+新增,27,ie-575,replace,把老虎换成鹿。,Replace the tiger in the image with a deer.,4.67,4.67,5,5,4,5,5,4,21.137890709052137,0.5274524107532489,0.7733404734848208,0.6350059509277344,"Brief reasoning: A single deer occupies the tiger's position. Wet chest fur, droplets and the waterline convincingly convey immersion.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: The deer faces forward in the same water. Wet chest fur and droplets blend convincingly with the breaking wave.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",eb126970092eeef20a136411e8126cdd374c04d1888879b2a5566c9bf20d6bcd,4.0,3.0,5,3,4,3,3,3,23.998706817626953,0.6346459231876588,0.9524940652981332,0.6350059509277344,"Brief reasoning: The deer stands convincingly in the tiger's place, though smooth ripples around its legs meet rougher water rather abruptly.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 4","Brief reasoning: The deer has convincing wet fur, but stray whiskers remain beside a sharp transition between two water textures.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",6a25292accf392c5fe89c59f60d03f8091466930c6e30a8798092a29e4bf1d72,-0.67,-1.67,2.8608161085748165,c4270ec5ea8024efcd948811e1b615c2910717826bc774760b9357d3da1fe137
+新增,28,ie-456,remove,移除前景人物。,Remove the human standing prominently in the foreground.,2.0,2.0,2,2,2,2,2,2,18.856499481529475,0.48734488061453707,0.9004970254587515,0.44525814056396484,"Brief reasoning: The singer vanishes completely, but a new microphone stand occupies the space where his hand and sleeve were.
+Prompt Compliance: 2
+Visual Naturalness: 2
+Physical & Detail Integrity: 2","Brief reasoning: The singer disappears, but a new microphone stand fills the space formerly occupied by the hand and sleeve.
+Prompt Compliance: 2
+Visual Naturalness: 2
+Physical & Detail Integrity: 2",58e79158fe2fb74f62052785880b1e047ef821c62860c00edfc41ed19c22a63a,4.0,3.0,4,4,4,3,3,3,19.0694637298584,0.5081060671465694,0.9449794716005222,0.44525814056396484,"Brief reasoning: The singer is gone and the defocused backdrop blends well, apart from a tiny microphone trace at left.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The singer vanishes into matching background blur, but almost the entire microphone disappears, leaving a sliver at left.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",dd33a83545fc1f3c2cfd5075efed1e0fd197f62f02a909e433ae4d7d5440dd76,2.0,1.0,0.21296424832892313,33b73b259ac2119fd5bb91cdfa1ead5f5614b42f35229b238a9d7ab1d0f48c97
+新增,29,ie-1113,adjust,将建筑外墙改为浅灰色。,Change the building's wall color to light gray.,2.0,2.0,2,2,2,2,2,2,20.622779371473804,0.6338079035191284,0.6332196760650753,0.9622459411621094,"Brief reasoning: Both cabins turn light gray, but the right doorway changes, a wall fixture disappears and surrounding trees are redrawn.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2","Brief reasoning: Both walls turn light gray, but the right door changes, tree details shift, and the facade loses its cast shadow.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2",54fa8ad6a31a24b029f483fc02b995b21b3192561720ae3a26c7829c58afd029,3.0,4.0,3,3,3,4,4,4,28.507421493530273,0.9751690502176283,0.9917193480985019,0.9622459411621094,"Brief reasoning: The cabins have light gray siding, but the tree shadow on the right facade fades and the window trim changes.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Both cabins have light gray siding with intact windows and rooflines. The tree shadow across the right facade is weaker.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",7997993e1c363c36d51f7e06a8403617c2265e11b4a7d7b035a6a256539cf96d,1.0,2.0,7.884642122056469,fd08c3909ae92dc76aad9a7970ed4b8fca9d9b79366d1962436f4d326dd68a29
+新增,30,ie-560,replace,把画面中的人换成老式留声机。,Replace the person in the image with a vintage gramophone.,4.33,4.0,5,4,4,4,4,4,20.42442703457969,0.577164055360413,0.8373853413229185,0.5826215744018555,"Brief reasoning: A detailed vintage gramophone rests convincingly on the chair. Its polished brass looks slightly sharper than the surrounding interior.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The vintage gramophone rests convincingly on the seat. Its large polished horn appears slightly bright for the dim room.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",6e9a4dac6f20f03ad4a451214eb1a0c8f89c2be4886cb1f69d29d86aaa0de042,5.0,4.33,5,5,5,5,4,4,24.42034149169922,0.6624322931722356,0.9473367251515711,0.5826215744018555,"Brief reasoning: The gramophone fills the former seat naturally. Aged brass reflects the side light and its feet cast soft shadows.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: The person is fully replaced. The vintage gramophone rests securely on the chair, with detailed brass catching the side light.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",6444cb3c079f48e941eb9a3d31a9b10e0029d42a72313743bd997ab761588bb0,0.67,0.33,3.995914457119529,4e2dbc3d6a5c795659ff669e7a50338d98704dd39d7bcc1e11bc5510544fc0c8
+新增,31,ie-516,remove,移除前景带滑梯的充气城堡。,Remove the colorful inflatable bounce house with slides in the foreground.,4.0,4.0,4,4,4,4,4,4,18.654755293048865,0.3123035231320605,0.7259449639696626,0.34776878356933594,"Brief reasoning: The entire inflatable disappears. Fence lines and lawn shadows look plausible, though the small dark item on the grass disappears.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The inflatable is entirely gone. Fence boards, grass and tree shadows look natural, though the small black sandals also disappear.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",f3bb725b23b338c12ab06fc33511c8f3862214e26ed080c6116e6d85dd18e46f,4.0,3.67,4,4,4,4,3,4,22.36492347717285,0.37017986876248427,0.917435065691687,0.34776878356933594,"Brief reasoning: The inflatable vanishes into a plausible shaded lawn and continuous fence. A small black item on the grass disappears too.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The inflatable disappears and fence shadows look plausible, but the sandals vanish too and pale patches interrupt the blue sky.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 4",d0821cc55965667ed52f44f1f3adf4859e33849378f563aba18282735d3f8313,0.0,-0.33,3.7101681841239866,9588da30340de74003c1fb4f3b9b5c8e28730e0c11f7c80f9ca913a594492bfe
+新增,32,ie-1092,adjust,把赛车改成蓝色。,Change the color of the vehicle to blue.,3.0,3.0,3,3,3,3,3,3,34.24568731469829,0.8964134573434804,0.9710283449227896,0.8455076217651367,"Brief reasoning: Blue paint follows the bodywork convincingly, but the small racing badge and nose markings change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The car turns blue with believable gloss and wheel motion, but the nose decals and small side lettering change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",25b0e84b0d0e713c3c761498a0f39ef002227a4fa24d5be130ceda0a44a73b08,4.0,4.0,4,4,4,4,4,4,37.624267578125,0.9148232010500625,0.990561135456416,0.8455076217651367,"Brief reasoning: Blue bodywork retains convincing reflections, wheel blur and contours. Small lettering on the nose softens.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: Blue bodywork retains the white racing panels, wheel blur and bright reflections. Small markings on the nose differ slightly.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",8c441d71a3a736574dda25464b9a1b0c5b721d2c8cb9597c5c0ba8b94ed365d1,1.0,1.0,3.378580263426713,ee82ea3d1df4eec7ec462ae48048c326dd4a268965e8fd82e9c3e39dfdc670b0
+新增,33,ie-544,replace,把孩子换成一个大南瓜。,Replace the child in the image with a large pumpkin.,2.0,2.33,3,2,1,3,3,1,17.184809382970702,0.520405133791371,0.7284876676031793,0.5532732009887695,"Brief reasoning: The large pumpkin replaces the child, but its stem fuses directly with the smaller pumpkin in front.
+Prompt Compliance: 3
+Visual Naturalness: 2
+Physical & Detail Integrity: 1","Brief reasoning: A large pumpkin replaces the child, but its stem fuses directly into the smaller pumpkin, forming an impossible connection.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 1",b752f63c748d1d2189e242324d476f6688a9b19f995032e55a728141043dfc6e,3.0,3.0,3,3,3,3,3,3,22.016942977905273,0.6268797277734225,0.8901658783282466,0.5532732009887695,"Brief reasoning: A large pumpkin sits naturally behind the foreground fruit, but wisps of hair remain over the upper left pumpkins.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The large pumpkin sits naturally behind the smaller one, but pale strands of the child’s hair remain at upper left.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",e81d0b2c6e278a81781ed10260b18c051df7babf95600644a19c6f67ea67d39f,1.0,0.67,4.832133594934572,3d335b4ecef08b03c348caa553b740c715a556277c430f4362558d63c414c29a
+新增,34,ie-505,remove,移除前景的直升机。,Remove the helicopter in the foreground.,4.0,3.67,4,4,4,4,4,3,21.225521696828128,0.575254237312358,0.6280450378905577,0.917210578918457,"Brief reasoning: The helicopter disappears cleanly into layered rock, though sharpening changes distant foliage and water texture.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The helicopter disappears into continuous rock strata. Foliage and water gain sharper, more saturated detail even beyond the repaired area.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",d002b3e539f2394994f3c25d9e29573ac9c1ceb1938c43a494174c83ba4fe42e,5.0,5.0,5,5,5,5,5,5,26.41427230834961,0.8621432359813382,0.9490441730508873,0.917210578918457,"Brief reasoning: The entire helicopter vanishes. Continuous rock strata and scattered vegetation match the surrounding cliff and waterfall.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: Even the thin rotor disappears. Layered rock, crevices and vegetation continue naturally across the cliff beside the unchanged waterfall.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5",862ccbc6de7314f49ce8cd25831426120268279d261a9335c5dcb9cac1f8b04b,1.0,1.33,5.188750611521481,20c20cf2fd3ed08bff59991d966f0a18062a3f583abccb459e8941d5ddf15a4c
+新增,35,ie-1093,adjust,把船体改为深蓝色。,Change the boat's hull color to dark blue.,3.0,3.0,3,3,3,3,3,3,22.095996652291433,0.5921428775067806,0.5993125205248936,0.8807172775268555,"Brief reasoning: The hull turns dark blue, but the red waterline narrows, flag graphics change and nearby vegetation becomes smoother.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The hull is dark blue with convincing highlights, but the red stripe narrows and rocky background textures soften significantly.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",428a6eb916037ade299e68932d90252dc116b9e672412a4167a5cc6668e9d86a,4.0,4.67,4,4,4,5,5,4,40.82911682128906,0.9706811779343317,0.9998180365520195,0.8807172775268555,"Brief reasoning: Dark blue paint preserves reflected ripples and a clean rail edge. The red lower hull remains unchanged.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: Dark blue covers the hull cleanly while the red waterline, white trim and rippling reflected sunlight remain distinct.
+Prompt Compliance: 5
+Visual Seamlessness: 5
+Physical & Detail Fidelity: 4",1718124bf454e3378479e8ec12ae86d942f1161da9cca129052a1ed9dce06519,1.0,1.67,18.73312016899763,19d8ae1020c5cacbb35c962075e5d6f6955cce389adb50fc36e4bdbb223d258c
+新增,36,ie-551,replace,把男子换成女子。,Replace the man in the image with a woman.,4.67,4.67,5,5,4,5,5,4,28.477569638509166,0.6220591289247476,0.9509119110615697,0.6083621978759766,"Brief reasoning: The woman retains the crossed arms and gray hoodie. Highlights on loose hairs match the warm garage lighting.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: The woman retains the crossed arms, gray hoodie and watch. Hair highlights blend naturally, though the background cars look smoother.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",47f45ad8f7ff541e2141e72ddba477b704cfb42102621b9ff46aab394c40834f,5.0,5.0,5,5,5,5,5,5,28.719226837158203,0.6419768846685984,0.9729793094811813,0.6083621978759766,"Brief reasoning: The woman matches the original stance and scale. Fine hair, sleeve folds and warm rim lighting blend naturally.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: The woman convincingly matches the folded arms and framing. Fine hair catches the light naturally against the unchanged blurred cars.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5",7fb82a3a757abadb09cc118af7e98b4ac3894f2d7cae8b70511b939815facb66,0.33,0.33,0.2416571986490368,a220ffcfd4d2359ec4cde7496fbfb818d95e6fcb7036e853c1205fe6838d3105
+新增,37,ie-474,remove,移除穿白色连衣裙的女子。,Remove the woman in the white dress from the image while maintaining the background and surrounding elements.,3.0,3.67,3,3,3,4,4,3,14.68061087953366,0.4133326450383952,0.5878321321815978,0.5841436386108398,"Brief reasoning: The woman disappears completely. The room looks coherent, but the table leg moves and the rug pattern changes.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The woman disappears completely. Reconstructed chairs and window light look convincing, though the table leg and rug pattern change.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",00a461c087ca3435763514f153df23a2d34f66ed9b688996de1130ddb7aa1fad,2.67,3.0,3,3,2,4,3,2,19.007160186767578,0.5757344357008035,0.8578195891128062,0.5841436386108398,"Brief reasoning: The woman disappears, but furniture shifts, the table leg looks partially transparent, and a bright vertical seam cuts through doors.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 2","Brief reasoning: The woman disappears, but the table reflection changes, a leg looks partly transparent and the reconstructed window fades abruptly.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 2",4a977c27c7fb2eccfa7fa8abaa5f63457d7d3991b9a407ee55de07e047a7f42e,-0.33,-0.67,4.326549307233918,e9f97e1f9a5d3ce922259daf13fb2459e0e6af32a4675f326b6d61769306436b
+新增,38,ie-1091,adjust,把摩托车改为哑光黑色。,Change the color of the motorcycle to matte black.,3.0,3.0,3,3,3,3,3,3,24.526436360773275,0.6269140051484935,0.6760149893884785,0.5876855850219727,"Brief reasoning: The panels have realistic matte black shading, but engine markings, chrome finishes and nearby foliage also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Matte black covers the red panels with convincing diffuse highlights. Engine lettering, seat texture and pavement details also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",9792079ce5eecbbe68788b920da50ef0782059d77ad6254bf0f68375170ec1c9,4.0,4.0,4,4,4,4,4,4,30.712799072265625,0.8303219430387626,0.9973692922780822,0.5876855850219727,"Brief reasoning: The fairing, fender and cases show convincing diffuse black highlights. Small badge and seat details change slightly.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The red fairing, panniers and fender become matte black with soft highlights. The seat stitching looks slightly more pronounced.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",70a104c2e422147a265d802f66a4d30fc3693eebbe01323cf9ec0bc9a9ea3646,1.0,1.0,6.18636271149235,ee31eb05fb4d61ce6ac76493a03071be4059919bd6c90b7554d4e1a4a708bb9a
+新增,39,ie-586,replace,把游艇换成贴近海面漂浮的热气球。,Replace the yacht in the image with a hot air balloon floating just above the ocean surface.,4.0,4.0,5,4,3,5,4,3,10.77385476507281,0.5249854908717998,0.6120890569552586,0.8443183898925781,"Brief reasoning: The balloon hovers just above the waves with convincing side lighting. The isolated splash beneath the airborne basket looks unnatural.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The balloon hovers just above the ocean as requested. A circular splash beneath the airborne basket lacks a clear cause.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",3ab272a0a85a578ecba35fe40021671f5c4c7588f6892a2a64c32713084f189c,3.0,3.67,3,3,3,4,4,3,10.524370193481445,0.6460705890230818,0.7622970494413285,0.8443183898925781,"Brief reasoning: The basket hovers just above the waves, but the right edge retains yacht spray and an abrupt water transition.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The balloon floats just above the waves with a warm reflection. Part of the yacht’s foamy wake persists at right.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",e8bc03c15bd7a7235e8c080d10f2a5665a1b707bfecef29ee114753f37ac3b14,-1.0,-0.33,-0.24948457159136517,12cda6ce657c20bb256247551bc5d596c20ff805e7a9c754b250f5511cf82405
+新增,40,ie-490,remove,移除停在绿色茎秆上的蓝鸟。,Remove the blue bird perched on the green plant stem.,4.67,4.67,5,5,4,5,5,4,28.944884570528192,0.8113871308179895,0.9343136066233066,0.8634672164916992,"Brief reasoning: The bird and claws disappear completely. The slender stem runs continuously across naturally defocused grass with consistent highlights.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: The bird vanishes cleanly. The stem continues naturally through its perch, with slightly smoother foliage behind it.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",af164ec885e67daaf42524d588c4bfe4b63c938fc14ec3b52d039b4519a1f1a6,3.0,3.0,3,3,3,3,3,3,34.607879638671875,0.8626471266402609,0.9949941171773421,0.8634672164916992,"Brief reasoning: The bird is gone except for a dark claw fragment and an abrupt color break on the stem.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The bird disappears except for a small dark projection at the former upper claw, interrupting the otherwise continuous stem.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",48578dde6b8fde5c2abb2ed34e555b37ef6ba4642b765e3e1d23756455d2b095,-1.67,-1.67,5.662995068143683,ad7be31082ac952b19260aa522489348cf92f572cebbb7e7545adec648a561f8
+新增,41,ie-1135,adjust,把糖霜改为浅蓝色。,Change the frosting color to a light blue.,3.0,3.0,3,3,3,3,3,3,27.394474644890742,0.7313573362355034,0.8253916674484228,0.5885028839111328,"Brief reasoning: The light blue frosting covers every piece, but the crumb texture, scattered nuts and wood grain are redrawn.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The frosting is light blue throughout, but nuts shift and the cake crumb and wooden board gain conspicuous extra detail.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",fd8595b47cc779ba348b84bd1cc9ee0aa16ea5320eed842cd28f4ed94425f5e1,3.0,4.0,3,3,3,4,4,4,41.25997543334961,0.8198273163511053,0.9997937489596405,0.5885028839111328,"Brief reasoning: The frosting turns light blue across the stack, though nut placement and several icing ridges change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Light blue frosting follows the cake edges and leaves the nuts distinct. The brightest icing looks slightly too saturated.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",9389d0c12d853a376ab0f13137ebc06eca79d3319a671d701d7ab975659141d8,0.0,1.0,13.865500788458867,1ce183332654d4adb69f130a610230c3b37110adbc1884c8820c949e24f7ce22
+新增,42,ie-561,replace,把白兔换成菠萝。,Replace the white rabbit in the image with a pineapple.,3.0,3.67,3,3,3,4,4,3,17.980143798007028,0.6779253139472793,0.7359605907905418,0.9148712158203125,"Brief reasoning: A detailed pineapple fully replaces the rabbit, but the central cabbage leaves are reshaped into a symmetrical cradle.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The pineapple sits naturally in sunlight where the rabbit was, though the supporting cabbage leaves curl into a different shape.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",101fb77f1ac02e920de4267c067998ef96fdb70aa803f68954dfef47aa986d8c,3.0,5.0,3,3,3,5,5,5,28.7997989654541,0.9111089456716037,0.9899553801850844,0.9148712158203125,"Brief reasoning: The pineapple casts convincing shadows onto the cabbage, but several fine white rabbit whiskers remain on the leaves.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: One pineapple sits exactly where the rabbit rested. The overlapping leaf, cast shadow and sunlit rind integrate seamlessly.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5",a2cc912d50bbfac7c1b4df7cfa7258f4a5f900f9c9d9865a05171c2909da7fc9,0.0,1.33,10.819655167447074,da4c6f7cbe1fc231a5e0aeda8cd9009f4164304f2438c12e19074197c422d4a2
+首轮,43,ie-1103,adjust,把自行车改成红色。,Change the bicycle's color to red.,3.0,4.0,3,3,3,4,4,4,25.305067722080068,0.7004275713695947,0.7453696721088133,0.6652116775512695,"Brief reasoning: The red frame retains its lettering and convincing reflections. The basket weave, spokes and brick texture also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Red paint follows the frame, rack and fenders cleanly. Highlights are a little intense, but the lettering remains legible.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",4cc422d299c9eb2a1d809653f52b6e6104a9637374b8df468b11799e47fd5dca,3.0,4.0,3,3,3,4,4,4,33.8066520690918,0.8353347905960469,0.9841331316942812,0.6652116775512695,"Brief reasoning: The frame and fenders turn glossy red. The basket weave changes visibly and the wheel spokes look smoother.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The frame, fenders and rack turn red with clean edges and plausible reflections. The basket weave looks slightly different.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",5520d0321efb16e5efc730d5fc49310e3bd69c0cad27510387ea5d7230341059,0.0,0.0,8.501584347011729,0f9d5cb8170f72754de9e53592614a42cbb3c53f832ec0950650768677f00c1c
+首轮,44,ie-1111,adjust,把墙面改成浅蓝色。,Change the wall color to light blue.,2.0,3.0,2,2,2,3,3,3,21.25422690678947,0.5342286897146599,0.5646743409747922,0.7758235931396484,"Brief reasoning: The walls turn light blue, but the door hardware, hose, window details and vegetation are visibly redrawn.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2","Brief reasoning: Both walls look convincingly light blue, but door hardware, window trim and surrounding foliage also changed.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",e517a617fd6b3737ca45087eb95aeeebc48ba9d7250e583e9ae6f73015042cfe,3.0,3.67,3,3,3,4,3,4,46.852699279785156,0.904022333401998,0.9999868093045029,0.7758235931396484,"Brief reasoning: Both walls turn light blue, but the side wall loses deep shade and details around the windows and hose change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Light blue follows the log walls cleanly, although the shaded side looks unusually bright beneath the eaves.
+Prompt Compliance: 4
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 4",a4c64628b2bcb055b5223a89b5091961a175cc746c7af44e233200b5ba32bf26,1.0,0.67,25.598472372995687,4f565a3ed1ecf5b2b83c5ba8e54d93fd51673f8b082ba5fc85e988aac9da8c25
+首轮,45,ie-504,remove,移除房车，让补出的树林与周围自然衔接。,Remove the camper van in the image and make the surrounding forest more seamless.,3.0,3.0,3,3,3,3,3,3,19.447424476323146,0.5454456332946984,0.6053034974051144,0.8961591720581055,"Brief reasoning: The forest fills the van area convincingly, but the folding chair and small camping table also disappear.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: Continuous trunks and leaves fill the camper area naturally, but the separate folding chair and small table also disappear.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",6bd780aa1808511c4079bdc6bf293ac55478f98e1668648d2fbb183d30f2a7b1,5.0,5.0,5,5,5,5,5,5,30.159000396728516,0.880239470321146,0.9811736425193519,0.8961591720581055,"Brief reasoning: Forest trunks and leaf litter continue naturally through the van and awning area. The campsite furniture and foreground remain intact.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: The camper and awning disappear completely. Trunks, fallen leaves and canopy lighting continue seamlessly around the untouched camping furniture.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5",54838c918e56b2b549351f0e3fd5861bd5ede12b9c557348ee24345551414fa4,2.0,2.0,10.71157592040537,252219528e42b56836069d5a2984c4d01e18636299297ca0b229da927e71b081
+首轮,46,ie-1050,adjust,把人物的上衣改成蓝色。,Change the color of the person's shirt to blue.,2.0,3.0,2,2,2,3,3,3,23.823643189094618,0.6943315203233311,0.6875445553478016,0.9498987197875977,"Brief reasoning: The inner collar turns blue, but the face, shoes and lantern lettering also change visibly.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2","Brief reasoning: The visible inner shirt becomes blue, but facial features, sleeve folds and ground texture also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",eeb7e9132f65bfffec70bd64cb18b2e602e40a7464a5d745913930eeac1db56f,4.33,4.33,5,4,4,5,4,4,49.384910583496094,0.9892020104133347,0.9999616144036773,0.9498987197875977,"Brief reasoning: Only the outer garment turns vivid blue. Its folds and shadows remain convincing despite slightly smoother fabric.
+Prompt Compliance: 5
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: Blue covers the upper garment cleanly without affecting the face or trousers. The sleeve folds retain plausible shading.
+Prompt Compliance: 5
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",2710ff47241b51ba9f796d08a4720b0f5cd5d8ab607345c6c10a712dcd0ac15d,2.33,1.33,25.561267394401476,9e1b9625710e06a6767f6ac1f1cbfaf5e9cd2f2374606065b403cd4b9cf2b774
+首轮,47,ie-479,remove,移除前景的小鸟。,Remove the bird in the foreground.,3.67,3.67,4,4,3,4,4,3,20.26187276076048,0.6601073188057264,0.7583228360841558,0.846674919128418,"Brief reasoning: The bird vanishes cleanly among plausible fallen apples. Nearby fruit gains sharp detail and several foreground twigs disappear.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The bird is gone and fruit fills the gap naturally, though foreground apples and twigs change focus and lighting.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",07f33e017e9102918bd9c0bb39cda31f0f70b62c5a16d58e45b4e99a1e030817,4.33,4.67,5,4,4,5,5,4,29.266319274902344,0.8526103621202777,0.982976974427333,0.846674919128418,"Brief reasoning: The bird disappears completely. The exposed apples match the surrounding blur, though the restored ground looks slightly soft.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The bird disappears completely. Soft fruit outlines and increasingly sharp ground texture match the original depth of field.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4",49fc8e2d3e315fd542f0fc43058c1b031ac6306a98252d881c338229f2f23333,0.66,1.0,9.004446514141865,8a7dbdf2bd03fc9e1c6be4f0e927a3eedfa01971e27f0b36b59a0c6702dc7bdc
+首轮,48,ie-624,replace,把棕色皮箱换成一大盆植物。,Replace the brown suitcase in the image with a large potted plant.,4.0,3.0,4,4,4,3,3,3,13.37592440721987,0.32679323908754454,0.3990302484421992,0.657282829284668,"Brief reasoning: The large potted hydrangea fully replaces the suitcase and casts a convincing shadow. Nearby weeds and gravel change slightly.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: A large hydrangea replaces the suitcase with convincing shadows. Surrounding weeds, stone texture and gravel are also redrawn.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",c5608337fa7131a16d649755b95741bbb3001f366a9f2bcb3c4101fc3b6b3c35,4.33,4.33,5,4,4,5,4,4,17.239532470703125,0.6069102158721537,0.8533102496631901,0.657282829284668,"Brief reasoning: A large leafy plant fully replaces the suitcase. The pot feels grounded, though its shadow looks slightly strong.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: A large potted plant fully replaces the suitcase. The pot sits firmly, though leaves look sharper than nearby weeds.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",88eab54df8554a4191d3ea26ee008e0a263da7155677f6a72c06e6274d56f296,0.33,1.33,3.8636080634832553,b30c5b33401a151ef1bed50a6cb4aeadd50148f82147d000b07521cad111a2de
+首轮,49,ie-1122,adjust,把红色电话亭改成蓝色。,Change the color of the telephone booth to blue.,3.0,3.0,3,3,3,3,3,3,22.342939578251272,0.55550654445517,0.6200897113300706,0.6734809875488281,"Brief reasoning: The booth is convincingly blue with realistic chipped paint, though the crowns and surrounding foliage have been redrawn.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The blue booth retains its shape and legible signs, but glass wear, branches and surrounding grass also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",3f2be151db6026a0e5876181ec5b3f38800625d8eaa306da1fe89d8a47b08f69,4.0,3.67,4,4,4,4,3,4,33.673988342285156,0.8125198532579062,0.9991594367389144,0.6734809875488281,"Brief reasoning: Blue paint covers the booth cleanly and preserves its weathered look. The trim appears slightly sharper than the surroundings.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: The booth is fully blue with intact lettering, but unusually crisp paint chips contrast with the softer surroundings.
+Prompt Compliance: 4
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 4",46e546321475a58a3e561c9fe8f43103c79d2f971bf8943e6b23eb2cbf76e81f,1.0,0.67,11.331048764033884,bb38aa61f3495789094f6a63f579d3874d56ac3f7de96f166413f407f4ccafb1
+首轮,50,ie-521,remove,移除画面中的房屋。,Remove the house in the image.,3.0,2.67,3,3,3,3,3,2,17.792161301268205,0.46615298543546907,0.6321239755414475,0.7124423980712891,"Brief reasoning: The main house disappears into a plausible lawn, but neighboring buildings vanish too and the flower bed changes substantially.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The main house vanishes into a convincing lawn, but both neighboring structures disappear and the flowerbed changes extensively.
+Prompt Compliance: 3
+Visual Naturalness: 3
+Physical & Detail Integrity: 2",7ac938c2c96238437a98d5e8537069807f69153b3af7b70228870e791b29540a,4.67,3.67,5,5,4,4,4,3,24.23541259765625,0.6864934579707952,0.933078527296824,0.7124423980712891,"Brief reasoning: Only the main house vanishes. Both neighboring buildings remain, and the exposed trees, sky and lawn blend naturally.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 4","Brief reasoning: The house disappears convincingly. Reconstructed trees look slightly soft, and the neighboring blue roof changes shape.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",b7d0cd2c8045fdc695a38312358de951b1934aafdd2209c033f1cb5bda72e1a6,1.67,1.0,6.443251296388045,3cfff6618163403f60635360311de58d7792dad0fecf52b99268f5ef7eb8e3ac
+首轮,51,ie-472,remove,移除水边站着的小孩。,Remove the child standing near the edge of the water.,3.67,3.67,4,4,3,4,4,3,22.20006044644293,0.7029623118417492,0.7247490676983599,0.9698543548583984,"Brief reasoning: The child vanishes into continuous ripples and shoreline rocks. Distant buildings and foreground grass look sharper and more saturated.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: Ripples and rocks continue naturally where the child stood. Distant hillside details and overall saturation also change.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",7aae12745a45309e1a0171267e740955363c47bded52032e388d79c33e82a340,3.67,3.0,5,3,3,5,2,2,30.46151351928711,0.9551527465534234,0.9863519244731708,0.9698543548583984,"Brief reasoning: The child and shadow are gone, but unusually regular ripples and sharper rock textures reveal the repaired area.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The child is fully removed, but sharply bounded patches of finer ripples and streaked rocks reveal the edit.
+Prompt Compliance: 5
+Visual Naturalness: 2
+Physical & Detail Integrity: 2",0d331b0f6ced54546e310923a1dc66944fa2c46464a66ccec0f2a4feceda3e98,0.0,-0.67,8.26145307284418,6ed4f2e605cf583f2c84c4fddc02273f346c922bbf5bc446b16fc203121b52c5
+首轮,52,ie-1085,adjust,把摩托车车身改成哑光黑色。,Change the motorcycle's body color to matte black.,3.0,3.0,3,3,3,3,3,3,22.08670928366853,0.6291000496704439,0.6195611594280985,0.762476921081543,"Brief reasoning: Matte black panels show realistic diffuse highlights, but the engine details, hedge texture and paving also change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The tank and fenders read as matte black. Changes to paving, foliage and engine details reduce preservation.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",0f05571fd5bf43a117a99a5773750c0be4a762869d9020921cccefbaecd430ab,2.0,3.0,2,2,2,3,3,3,33.71317672729492,0.876243042215469,0.9960460291440233,0.762476921081543,"Brief reasoning: The matte finish looks convincing, but the rear light disappears, the fender changes contour and the tire tread changes.
+Prompt Compliance: 2
+Visual Seamlessness: 2
+Physical & Detail Fidelity: 2","Brief reasoning: The matte black finish catches light naturally, though the rear fender outline and tire tread change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",bb1fa43a7f3196f939e8cb8ed4b66398746e272303fcd5cc3fff4a5d3132dc81,-1.0,0.0,11.626467443626392,09cca7b3e5d873aeee6c8317b86db8306d3c43f56cc375e41f7f18dae8df8dc8
+首轮,53,ie-539,remove,移除前景的桌子和花瓶。,Remove the table and the flower vase in the foreground.,4.0,3.67,4,4,4,4,4,3,17.664698760856265,0.6486094591925357,0.6563051161258797,0.9874000549316406,"Brief reasoning: Both targets disappear. The chairs and floor look convincing, though the wicker sliver at the left edge vanishes too.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The table and vase are fully removed. Reconstructed chairs cast convincing shadows, though wicker and distant foliage details change.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",6d154b9c389d71fd9a93e0fe46e8ba37b942e72312761b576aa427de67fa120e,3.33,3.67,4,3,3,4,4,3,19.16228485107422,0.8561490914333572,0.8678918937757619,0.9874000549316406,"Brief reasoning: The table and vase vanish. Floor perspective holds, but the wicker texture changes abruptly across the central chair.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The table and vase are gone. Chair shadows look natural, but the floor grid shifts and a wicker edge disappears.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",bbc436f55cac505f208194b7d7ab9d206878d56cfb2a644aa86bb227fc300951,-0.67,0.0,1.497586090217954,b0a57a1fe9429a3a96fe84ee9b11ae5a5f52b5eebe6dfd5f5b7e80baff82b6a4
+首轮,54,ie-1140,adjust,把衣服表面改成纯蓝色。,Change the surface color of the object to a solid shade of blue.,3.0,3.0,3,3,3,3,3,3,7.2637094402744715,0.2285601637969217,0.10334685952429644,0.7112665176391602,"Brief reasoning: The entire dress becomes solid blue, though the waist gathers, edge stitching and original creases have been redrawn.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The dress is uniformly blue, but extra stitching, more regular gathers and softened wrinkles change the original fabric details.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",09b87f0fe13d8226262abbf8ab4029d53385be0c6258a0a981605bff42efc981,4.0,4.0,4,4,4,4,4,4,7.699244499206543,0.37104440876512546,0.13081245255844562,0.7112665176391602,"Brief reasoning: Both prints become solid blue while the silhouette, backdrop and shading remain convincing. Some fabric folds look slightly smoother.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4","Brief reasoning: Solid blue replaces both prints cleanly. The silhouette holds and the shading is plausible, though several pleats are smoother.
+Prompt Compliance: 4
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",bece1e217b512cedde6947cb3849d4a7ce79b97a9196f10db5043749f57b4655,1.0,1.0,0.43553505893207145,1ba4068f585ac2c5f04eac893a09d72b99e3bdb8c0beab8db0298284519fff96
+首轮,55,ie-1100,adjust,把自行车改成红色。,Change the color of the bicycle to red.,3.0,3.0,3,3,3,3,3,3,22.003109481758976,0.6937526905982611,0.715625783954513,0.9212474822998047,"Brief reasoning: The red frame has convincing highlights, but the branding, crank details and surrounding grass change.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The frame turns red, but the brand changes from Giant to Specialized and the crank position shifts.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",497f9c6cce78a4f04dbb59cd33898e6d61dd70fd0599c727444dd456783289b4,3.0,3.0,3,3,3,3,3,3,35.56850051879883,0.9556356064965629,0.9964562831960683,0.9212474822998047,"Brief reasoning: The frame turns bright red, but lettering disappears and the crankset changes. The new paint looks unusually smooth.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: Red covers the frame and fork cleanly, but the original lettering vanishes and the crank changes position.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",27c7cfb7d409ff2d517a1766a493acd520c1a4b37ccf6341e481523c84650350,0.0,0.0,13.565391037039852,81101fe41b0093cc47c4a34ca5ea3de5e894d78b1e50d6f7c3c86ed8e03b24d9
+首轮,56,ie-530,remove,移除沙滩上的脚印。,Remove the footprint in the sand.,4.0,4.0,4,4,4,4,4,4,25.959368523967356,0.695068326189943,0.7459669069768676,0.9054784774780273,"Brief reasoning: The footprint disappears into evenly lit sand. Focus falls off naturally, though a few small dark grains disappear too.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The footprint vanishes into evenly lit sand. Focus falls off naturally, though several surrounding specks and grain patterns change.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",da72aa20689806c9459d82acd3204357097e7f18d0f18b3c59fc0e2792899593,3.33,3.33,4,3,3,4,3,3,30.95479965209961,0.873534265481357,0.9588784359424061,0.9054784774780273,"Brief reasoning: The footprint disappears, but nearby dark specks vanish and the filled sand shows a conspicuously uniform grain pattern.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The footprint disappears, but nearby dark flecks vanish too. A patch of unusually uniform sand marks the former impression.
+Prompt Compliance: 4
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",ef7323a58fc563ba2c3edcb89fec1ef2d515fe72c8362db793adcc9b92eed955,-0.67,-0.67,4.995431128132253,d4e34a9aadd317599d7afd24686dc4a6210d491857d6bfa4cada7fd4c2bb450f
+首轮,57,ie-531,remove,移除前景的运动鞋，保留刺绣服饰。,"Remove the Adidas sneakers in the foreground, maintaining the focus on the embroidered traditional outfit.",3.67,3.67,4,4,3,4,4,3,15.858710136293242,0.5090870066338518,0.6039996606145471,0.8410377502441406,"Brief reasoning: Both sneakers disappear and the embroidery remains prominent, but the lower ruffles change and the pendant gains an extra bell.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: Both sneakers and shadows are gone. The embroidery stands out, although the gold hem and extended tassel change its design.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3",14c53009d519b97aaedc61581d553e24d52e50da0a8cd9521493aa74c7c4a73b,2.33,2.67,3,2,2,4,2,2,25.333585739135742,0.823507043403699,0.9789300446773694,0.8410377502441406,"Brief reasoning: The embroidery remains intact, but two dark sole shadows and shoe-shaped patches leave obvious removal marks on the floor.
+Prompt Compliance: 3
+Visual Naturalness: 2
+Physical & Detail Integrity: 2","Brief reasoning: Both sneakers disappear and embroidery remains prominent, but two distinct shoe shadows and abrupt rectangular floor patches remain.
+Prompt Compliance: 4
+Visual Naturalness: 2
+Physical & Detail Integrity: 2",bdaa114194c6fa50c324a74ed232232f598d6bf66570985e98f5d1a2f6b659a8,-1.34,-1.0,9.4748756028425,e3ac5d7ed1747517551e845b5fcd82f8543e15f1428130493459652ad64a92d3
+首轮,58,ie-483,remove,移除坐在车里、戴护目镜的狗。,Remove the dog wearing goggles sitting in the vehicle.,3.67,4.0,4,4,3,4,4,4,21.86449484254977,0.6956887489177322,0.7862783835626713,0.8215694427490234,"Brief reasoning: The dog and goggles vanish, revealing a convincingly sunlit seat. The steering wheel and nearby hardware change slightly.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 3","Brief reasoning: The dog and goggles vanish completely. Sunlight falls naturally across the seat, though nearby bolts and scratches change slightly.
+Prompt Compliance: 4
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",3210b33af90b68460c819ad8f54cce24fe70f3e9b879d638b5ff05aa1f18e7d7,4.33,4.0,5,4,4,5,3,4,29.853740692138672,0.8642124942007069,0.9903428243346625,0.8215694427490234,"Brief reasoning: The dog and goggles disappear completely. The restored seat and box align well, though their edges look slightly sharper.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4","Brief reasoning: The dog and goggles are gone. The seat and box align well, but their detail exceeds the surrounding interior.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 4",f16e1497d86ecb5ecc591823a1871946382489d8f4b7d5b9506af9cf034ce1c4,0.66,0.0,7.989245849588901,4a06e05a36eae057f4cdd9add9a7af8973eb76a30db5b6478699d6ddde2cfce6
+首轮,59,ie-1133,adjust,把切片牛排改成红色。,Change the color of the sliced steak to red.,3.0,3.0,3,3,3,3,3,3,25.200055330786128,0.7413283817063624,0.8275574598192241,0.7745800018310547,"Brief reasoning: The steak turns red with a convincing charred crust, but the sauce and side dish also gain saturation and gloss.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3","Brief reasoning: The slices are distinctly red, but the sauce and side dish also gain saturation and stronger highlights.
+Prompt Compliance: 3
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 3",359986e92c00df9c434e79d7551d4adfc77b519c1d837ac4b8f8e916ee089845,3.67,4.33,4,3,4,5,4,4,41.10862731933594,0.9011440413591784,0.9998076947022428,0.7745800018310547,"Brief reasoning: Red interiors and browned edges look plausible. The steak appears noticeably sharper and glossier than the accompanying food.
+Prompt Compliance: 4
+Visual Seamlessness: 3
+Physical & Detail Fidelity: 4","Brief reasoning: Red interiors blend into the seared crust without spill. Moisture highlights are convincing, though sharper than the surrounding food.
+Prompt Compliance: 5
+Visual Seamlessness: 4
+Physical & Detail Fidelity: 4",a4edd9aa3216eba3490a5257b9ce8a4efa417eb454daa5f584e4dcfc8610c6a2,0.67,1.33,15.90857198854981,44d7031d62303143518a74797a79e557533ee61482c6da5983e4d2a7e656559c
+首轮,60,ie-533,remove,移除白色婴儿连体衣。,Remove the white baby onesie from the image.,5.0,4.33,5,5,5,5,4,4,25.142442860524135,0.4850719824519096,0.6574955538448833,0.6142406463623047,"Brief reasoning: The onesie and its shadow vanish. Continuous plank seams, varied grain and realistic knots make the restoration undetectable.
+Prompt Compliance: 5
+Visual Naturalness: 5
+Physical & Detail Integrity: 5","Brief reasoning: The onesie leaves no trace. Wood grain and seams flow naturally across the gap, with minor contrast changes elsewhere.
+Prompt Compliance: 5
+Visual Naturalness: 4
+Physical & Detail Integrity: 4",ab48e5869e215711f74c5c1252b252cb3d75f4e7d9f92c14d25b1ddd73cbc89f,3.67,3.67,5,3,3,5,3,3,32.14887619018555,0.6747968599688207,0.9831743425611504,0.6142406463623047,"Brief reasoning: The onesie disappears completely, but a darker central patch with different wood grain still outlines its former position.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3","Brief reasoning: The onesie is completely gone. Plank seams align, but smoother, warmer grain forms a visible patch in the center.
+Prompt Compliance: 5
+Visual Naturalness: 3
+Physical & Detail Integrity: 3",89edef355b5efd00fed9f4f7ab0fe47972cba6f40d9755f501c05acbf52e4e05,-1.33,-0.66,7.006433329661412,c5f47e1eb404b2dd0acbfe840c8c9cb07d591bef6a0e84d9b5d85fd23716fe9a
