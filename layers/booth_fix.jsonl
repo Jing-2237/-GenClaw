@@ -1,0 +1,1 @@
+{"id":"ie-1122","name":"红色电话亭","op":"tint","boxes":[[493,29,898,909]],"roi":null,"expand":0,"feather":1,"stack":[{"z":0,"opacity":1,"dx":0,"dy":0,"src":"source"},{"z":1,"opacity":1,"dx":0,"dy":0,"src":"tint","mask":"matte","tint":"red-to-blue"}],"refine":["red-only"]}

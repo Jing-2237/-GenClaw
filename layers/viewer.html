@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>直接编辑与代码分层编辑 · 同图对照</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1f302f;--bg:#f7f6f1;--a:#006951;--line:#d1d7ce;color:var(--ink);background:var(--bg);font:16px/1.58 "Segoe UI","Microsoft YaHei",sans-serif}
+body{width:min(94%,1430px);margin:auto;padding:35px 0 80px}
+h1{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;margin:10px 0}
+h2{margin:0;font-size:24px}h3{font-size:18px;margin:12px 0}
+small,.key{font:600 14px Consolas,monospace;color:var(--a)}
+p,pre{margin:8px 0;overflow-wrap:anywhere}
+a,button,select{color:var(--a);font:inherit;cursor:pointer}
+button,select{border:1px solid var(--line);border-radius:7px;padding:6px 12px;background:#fff}
+button[aria-pressed=true]{background:var(--a);color:white;border-color:var(--a)}
+aside,nav,.bar{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+aside{gap:24px;margin:20px 0}
+aside div{border-left:2px solid #8baba0;padding-left:16px;flex:1;min-width:175px;color:#3b6157;font-size:14px}
+aside b{display:block;font-size:clamp(17px,1.8vw,25px);color:var(--ink)}
+nav{padding:12px 0;position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
+nav a{font-size:14px;text-underline-offset:3px}
+nav a:first-of-type{margin-left:auto}
+article{padding:25px 0 32px;border-bottom:1px solid var(--line);scroll-margin-top:83px}
+.rack{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:14px}
+figure{margin:0;min-width:0}
+figcaption{font-size:15px;font-weight:600;margin:8px 0;line-height:1.5}
+figure img,.demo img{width:100%;aspect-ratio:1;object-fit:contain;background:#e3e7e2;border-radius:5px;display:block;cursor:zoom-in}
+figure img:hover{outline:2px solid var(--a)}
+.dim,.values{font-size:14px;color:#46635c}
+.values{font-variant-numeric:tabular-nums;display:flex;gap:10px 24px;flex-wrap:wrap;margin:14px 0}
+details,.box{margin-top:12px;border:1px solid var(--line);padding:12px 18px;background:#fff;border-radius:8px}
+summary{font-size:15px;color:var(--a);cursor:pointer}
+pre{white-space:pre-wrap;font:14px/1.55 Consolas,"Microsoft YaHei",monospace}
+.demo{display:grid;grid-template-columns:minmax(240px,1fr) minmax(290px,1fr);gap:20px;align-items:center}
+.demo img{max-height:540px;background:white}
+input{width:90%;accent-color:var(--a);display:block;margin:15px 0}
+option{font-size:16px}
+.note{color:#8c4d12;font-size:15px}
+dialog{background:transparent;border:none;padding:0;cursor:zoom-out}
+dialog::backdrop{background:#05100ff0}
+dialog img{display:block;max-width:95vw;max-height:88vh}
+dialog button{display:block;margin:10px auto}
+@media(max-width:850px){nav{position:static}nav a:first-of-type{margin-left:0}
+.rack{grid-template-columns:1fr 1fr;gap:8px}.demo{grid-template-columns:1fr}
+aside{gap:12px}aside div{min-width:140px;padding-left:8px}
+figcaption{font-size:13px}.values{gap:6px 15px}
+body{padding-top:20px}h2{font-size:21px}}
+</style>
+<header>
+<small>GENCLAW　/　IMGEDIT　　·　　12 组同图实验</small>
+<h1>直接编辑与代码分层编辑</h1>
+<p>从同一张原图出发，比较模型直接改图与程序约束图层的结果。点击图片放大，展开每题查看分割、补绘与两轮评语。</p>
+<aside id="metrics"></aside>
+<p class="dim">数字均按直接组 → 代码组排列。每类 3 题，主评和复核由不同 Codex 会话按官方模板打分。分割使用 SlimSAM，补绘使用内置图像工具。这里展示的是论文方法的独立近似实现。</p>
+</header>
+<nav id="nav"></nav>
+<main></main>
+<dialog><img alt="查看详情"><button>关闭　Esc</button></dialog>
+<script>
+const experiment=/*data*/;
+const compose=/*compose*/;
+const {originals,plans,summary,rows,masks,demo}=experiment;
+const main=document.querySelector('main'), nav=document.querySelector('nav');
+const categories={erase:'移除',replace:'替换',background:'换背景',tint:'改色'};
+const styleTitles=['流动水彩','青蓝技术图','半调波普漫画'];
+const remarks={
+'ie-480':'手绘轮廓使自动分割包含大片草地。本题用程序中的矢量路径替代初始掩码。',
+'ie-519':'门楼和旗杆分开分割。留意树冠交界处的色差与路人的保留情况。',
+'ie-243':'草叶遮挡了狗爪。代码组有少量绿色残边。公开评分掩码与小狗明显错位。',
+'ie-1140':'公开评分掩码把裙身当作保留区。按该掩码，正确的改色也会受到惩罚。',
+'ie-1122':'冻结版的颜色筛选没有生效，玻璃也被染蓝。展开下方修复对照可查看修正后的结果。',
+'ie-1107':'看最高的小金顶有没有一起变色。可到「改代码」页签调整图层。',
+'ie-241':'请检查细小鹿角、蹄子与草地交界处的连贯性。',
+'ie-257':'请检查车窗透景与车轮下方的接地阴影。'};
+const fmt=(n,d=2)=>n.toFixed(d);
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const stat=(label,col,d)=>'<div>'+label+'<b>'+fmt(col.direct,d)+' → '+fmt(col.code,d)+'</b></div>';
+const s=summary.all;
+document.querySelector('aside').innerHTML=stat('编辑主评 / 5',s.primary,2)+stat('编辑复核 / 5',s.second,2)+stat('保留区 PSNR / dB',s.pixels.psnr,2)+stat('脚本 SSIM · 全图',s.pixels.ssim,3)+stat('保留区 SSIM',s.pixels.ssim_masked,3);
+const pic=(src,label)=>src?'<figure><figcaption>'+safe(label)+'</figcaption><img loading="lazy" src="'+src+'" alt="'+safe(label)+'" tabindex="0"></figure>':'';
+const article=(type,html)=>{const a=document.createElement('article');a.dataset.type=type;a.innerHTML=html;main.append(a);return a};
+const title=(k,name)=>'<small>'+k+'</small><h2>'+safe(name)+'</h2>';
+const byKey=(k,arm)=>rows.find(x=>x.id===k&&x.arm===arm);
+const grade=r=>fmt(r.judgments.primary.score)+' / 5';
+const reviews=r=>'<div><h3>'+(r.arm==='direct'?'直接编辑':'代码编辑')+'</h3>'+
+  ['primary','second'].map(j=>'<pre>'+(j==='primary'?'主评':'复核')+' '+fmt(r.judgments[j].score)+'　'+safe(r.judgments[j].raw)+'</pre>').join('')+'</div>';
+const order=['ie-1107','ie-519','ie-570','ie-243'];
+for(const plan of [...plans].sort((a,b)=>(order.indexOf(a.id)+5)%5-(order.indexOf(b.id)+5)%5)){
+ const k=plan.id,a=byKey(k,'direct'),b=byKey(k,'code');
+ const maskLabel=plan.op==='background'?'白色保留前景':'白色为修改范围';
+ const parts=[pic(originals[k],'原图'),pic('direct/'+k+'.png','直接编辑　'+grade(a)),pic('code/'+k+'.png','代码编辑　'+grade(b)),pic('matte/'+k+'.png',maskLabel)];
+ const numbers=[['PSNR','psnr',2],['全图 SSIM','ssim',3],['保留区 SSIM','ssim_masked',3],['保留像素完全一致率','unchanged',3]];
+ let html=title(k+'　'+categories[plan.op],plan.name)+'<p>'+safe(a.original_prompt)+'</p><div class="rack">'+parts.join('')+'</div>';
+ html+='<div class="values">'+numbers.map(([l,m,d])=>'<span>'+l+'　<b>'+fmt(a.pixels[m],d)+' → '+fmt(b.pixels[m],d)+'</b></span>').join('')+'</div>';
+ if(remarks[k])html+='<p class="note">'+remarks[k]+'</p>';
+ if(k==='ie-1122' && experiment.booth){
+  html+='<details><summary>额外修复 · 颜色筛选只改红漆，不重算主成绩</summary><div class="rack">'+
+   pic(originals[k],'原图')+pic('code/ie-1122.png','首次执行 · 整个分割区改色')+
+   pic('ablation/ie-1122.png','参数修复 · 额外筛选红色像素')+'</div></details>';
+ }
+ const keep=plan.op==='background'?'黑色保留':'白色保留';
+ html+='<details><summary>中间图、JSONL 参数与两轮评分</summary><div class="rack">'+
+   pic('masks/'+k+'/old0.png','SlimSAM 初始分割 · 框 1')+
+   (plan.roi && originals[k]?pic('inputs/'+k+'.png','模型输入裁片'):'')+
+   (plan.op==='tint'?'':pic('plates/'+k+'.png','模型返回的补绘素材'))+
+   pic(masks[k],'评测专用掩码 · '+keep)+'</div>'+
+   '<div class="rack">'+reviews(a)+reviews(b)+'</div><h3>执行参数</h3><pre>'+safe(JSON.stringify(plan,null,2))+'</pre></details>';
+ article(plan.op,html);
+}
+for(const [i,k] of experiment.extras.entries()){
+ article('style',title(k+'　补充展示 · 不计入主分',styleTitles[i])+'<div class="rack">'+pic(originals[k],'原图')+pic('style/'+k+'.png','直接风格迁移')+'</div>'+
+ (i===1?'<p class="note">模型自行添加树龄、尺寸和技术标注，均无测量依据。</p>':''));
+}
+if(demo.old0){
+ const p=plans.find(q=>q.id==='ie-1107');
+ const a=article('live',title('ie-1107　可执行示例 · 不改写评分','重新执行洋葱顶的颜色图层')+
+ '<p>选色或调节透明度，浏览器会在本地重新执行与实验相同的合成代码。无需模型请求。</p>'+
+ '<div class="box demo"><img src="code/ie-1107.png" alt="改色实验"><div><label>图层配色　<select><option value="blue-gradient">蓝色 · 试验原值</option><option value="jade-gradient">翡翠绿</option><option value="plum-gradient">紫红色</option></select></label>'+
+ '<p>透明度 <output>100%</output></p><input aria-label="透明度" type="range" min="0" max="100" value="100"><pre></pre><button>恢复初始值</button></div></div>');
+ const select=a.querySelector('select'), range=a.querySelector('input');
+ let rev=0;
+ async function update(){
+  const current=++rev, layers=structuredClone(p.stack);
+  layers[1].tint=select.value; layers[1].opacity=Number(range.value)/100;
+  a.querySelector('output').textContent=range.value+'%';
+  a.querySelector('pre').textContent=JSON.stringify(layers[1],null,2);
+  const r=await compose({assets:{source:originals[p.id],...demo},plan:p,stack:layers});
+  if(rev===current)a.querySelector('img').src=r.image;
+ }
+ select.onchange=update;range.oninput=()=>{a.querySelector('output').textContent=range.value+'%'};
+ range.onchange=update;
+ a.querySelector('button').onclick=()=>{range.value=100;select.value='blue-gradient';update()};
+ a.querySelector('pre').textContent=JSON.stringify(p.stack[1],null,2);
+}
+if(experiment.diagnostic){
+ for(const r of experiment.diagnostic.rows){
+  const k=r.id;
+  const txt=title(k+'　同一张补绘图 · 额外诊断',plans.find(p=>p.id===k).name)+
+   '<p>保留相同的补绘结果和放置坐标，只切换最上层的对象掩码。6 题平均保留区 PSNR 从 20.30 升到 24.39 dB。未对额外输出做语义打分。</p>'+
+   '<div class="rack">'+pic(originals[k],'原图')+pic('ablation/'+k+'.png','整块贴回 · '+fmt(r.unmasked.psnr)+' dB')+
+   pic('code/'+k+'.png','按对象贴回 · '+fmt(r.masked.psnr)+' dB')+pic('matte/'+k+'.png','实际作用范围')+'</div>';
+  article('audit',txt);
+ }
+}
+const filters={all:'全部对照',...categories,style:'其他风格',...(demo.old0?{live:'改代码'}:{}),...(experiment.diagnostic?{audit:'只切换掩码'}:{})};
+function show(type){
+ if(!(type in filters))type='all';
+ for(const el of main.children)el.hidden=type==='all'?!(el.dataset.type in categories):el.dataset.type!==type;
+ for(const b of nav.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.type===type));
+}
+for(const [type,name] of Object.entries(filters)){
+ const b=document.createElement('button');b.textContent=name;b.dataset.type=type;
+ b.onclick=()=>{location.hash=type;show(type);window.scrollTo(0,0)};nav.append(b);
+}
+nav.insertAdjacentHTML('beforeend','<a href="scores.csv">逐题表格</a><a href="results.json">评分记录</a>');
+onhashchange=()=>show(location.hash.slice(1));show(location.hash.slice(1));
+const dialog=document.querySelector('dialog');
+function zoom(el){if(el.tagName!=='IMG')return;dialog.querySelector('img').src=el.src;dialog.showModal()}
+main.onclick=e=>zoom(e.target);main.onkeydown=e=>{if(e.key==='Enter')zoom(e.target)};
+dialog.onclick=()=>dialog.close();
+</script></html>
