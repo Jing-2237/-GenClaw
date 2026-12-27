@@ -2,7 +2,16 @@
 
 这个仓库用于回答一个具体问题。给同一个生图后端增加 GenClaw 的规划和执行工具后，**组合约束能否更准确地落在图上，照片编辑能否兼顾指令完成与无关区域保留？** 我们把 [GenClaw v2](https://arxiv.org/html/2605.30248v2) 表 1 的 GenEval++ 和表 3 的 ImgEdit 接到[作者发布的代码](https://github.com/yejy53/GenClaw/tree/beaf18ad6d9e01fbba91183bec2612e7da75e66f)，用小样本先定位失败环节。
 
-**当前状态**　已核对官方题库、实际渲染草图、用两道真题生成 4 张补充样例、复算编辑保留指标并验证推理调用链。样例使用 Codex 内置图像工具和预先写好的 SVG。缺少原配置的模型网关与裁判凭据，尚未获得完整 GenClaw Agent 或论文指定后端的在线分数。默认 32 个成图任务是待执行计划。两道样例的[输入记录](examples/pilot.json)和[实测说明](docs/pilot.md)与正式跑分分开存放。
+**已完成 [16 题、32 张成片的配对小测](docs/mini32.md)。** 引导组在 6 道可计算保留度的编辑题上均提高了 PSNR 和 SSIM。编辑主评分持平，构图少通过一道。时钟题定位到了 SVG 解析后坐标越过中线的问题。另做一次修正草图的诊断，独立于主分。
+
+| 本次实测 | 原始指令 | 引导组 |
+|---|---:|---:|
+| GenEval++ 通过数 | 5/7 | 4/7 |
+| ImgEdit 九类主评 | 4.22 | 4.22 |
+| 保留区 PSNR，6 对 | 20.28 dB | 22.06 dB |
+| CoCoEdit 脚本 SSIM，6 对 | 0.62395 | 0.65648 |
+
+每个类别只有一道题。因缺少原配置模型网关和裁判凭据，本轮使用 Codex 内置图像工具及两轮匿名 AI 评审。生成引导组使用固定 SVG、上游解析渲染和布局说明，编辑引导组使用看图后补充的编辑与保护指令。没有运行论文的分层编辑系统。下文的 direct/agent 在线计划与本次 direct/guided 实测分开保存。详见[逐图分数及评语](study/results.json)和[额外诊断](study/diagnosis.json)。
 
 ## 为什么先测这两项
 
@@ -21,7 +30,7 @@ agent 可能直接调用 i2i。报告检查真实输入路径，不能仅凭组�
 1. [交接手册](docs/handoff.md) 写明研究目的、环境、网关协议、预算、逐步操作、结果判读及故障恢复。
 2. [论文与源码核对](docs/paper.md) 给出四张原表的来源、模型、分母和已知差异。LongText-Bench 和 Mind-Bench 本轮只调研评测协议。
 3. [GenEval++ 适配](docs/genevalpp.md) 和 [ImgEdit 适配](docs/imgedit.md) 说明抽样、裁判输入、打分及掩码处理。
-4. [两题四图实测记录](docs/pilot.md) 列出这次真正得到的数值、限制和复核方法。
+4. [16 题配对结果与复算方法](docs/mini32.md) 是当前主记录。[早期两题四图](docs/pilot.md) 仅用于前期验证，两批成片没有复用。
 
 ## 第一次运行
 
@@ -68,6 +77,7 @@ python bench.py report --name pair
 | [benches/genevalpp.py](benches/genevalpp.py) | 读取 Echo-4o 官方题目和判分提示，输出二元分 |
 | [benches/imgedit.py](benches/imgedit.py) | 编辑指令、输入图、类别评分、CoCoEdit 保留指标 |
 | [replay.py](replay.py) | 核验 4 张已交接样例，重算像素分或接入在线判官 |
+| [study/](study) | 32 图重算、API 复评、盲评制包、上游交叉检查、SVG 诊断和离线看图页 |
 | [tests](tests) | 数据、上游调用链、评分、配对和异常路径 |
 
 上游 GenClaw 以 Git 子模块固定，沿用其 [MIT 许可](https://github.com/yejy53/GenClaw/blob/beaf18ad6d9e01fbba91183bec2612e7da75e66f/LICENSE)。各数据集和模型遵循各自许可，数据在本地按需下载。

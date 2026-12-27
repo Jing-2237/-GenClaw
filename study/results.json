@@ -1,0 +1,1634 @@
+{
+  "protocol": "mini32 / surrogate / Codex image tool / two blinded Codex reviews",
+  "summary": {
+    "primary": {
+      "genevalpp": {
+        "n": 7,
+        "direct": 0.7142857142857143,
+        "guided": 0.5714285714285714,
+        "delta": -0.14285714285714285,
+        "wins": 0,
+        "ties": 6,
+        "losses": 1
+      },
+      "imgedit9": {
+        "n": 9,
+        "direct": 4.222222222222222,
+        "guided": 4.222222222222222,
+        "delta": 0.0,
+        "wins": 2,
+        "ties": 5,
+        "losses": 2
+      },
+      "imgedit7": {
+        "n": 7,
+        "direct": 4.142857142857143,
+        "guided": 4.047142857142857,
+        "delta": -0.09571428571428571,
+        "wins": 0,
+        "ties": 5,
+        "losses": 2
+      }
+    },
+    "second": {
+      "genevalpp": {
+        "n": 7,
+        "direct": 0.7142857142857143,
+        "guided": 0.5714285714285714,
+        "delta": -0.14285714285714285,
+        "wins": 0,
+        "ties": 6,
+        "losses": 1
+      },
+      "imgedit9": {
+        "n": 9,
+        "direct": 4.148888888888889,
+        "guided": 4.26,
+        "delta": 0.1111111111111111,
+        "wins": 2,
+        "ties": 7,
+        "losses": 0
+      },
+      "imgedit7": {
+        "n": 7,
+        "direct": 4.048571428571429,
+        "guided": 4.144285714285714,
+        "delta": 0.09571428571428571,
+        "wins": 1,
+        "ties": 6,
+        "losses": 0
+      }
+    },
+    "pixels": {
+      "psnr": {
+        "n": 6,
+        "direct": 20.280217491079867,
+        "guided": 22.06178578389699,
+        "delta": 1.7815682928171246,
+        "wins": 6,
+        "ties": 0,
+        "losses": 0
+      },
+      "ssim": {
+        "n": 6,
+        "direct": 0.6239486667833434,
+        "guided": 0.6564773879353598,
+        "delta": 0.0325287211520165,
+        "wins": 6,
+        "ties": 0,
+        "losses": 0
+      },
+      "ssim_masked": {
+        "n": 6,
+        "direct": 0.6689008746065278,
+        "guided": 0.7279244612030543,
+        "delta": 0.05902358659652653,
+        "wins": 6,
+        "ties": 0,
+        "losses": 0
+      }
+    },
+    "ge_agreement": {
+      "n": 14,
+      "equal": 14,
+      "mean_absolute_difference": 0.0
+    },
+    "ie_agreement": {
+      "n": 18,
+      "equal": 13,
+      "mean_absolute_difference": 0.13111111111111107
+    }
+  },
+  "rows": [
+    {
+      "id": "ge-001",
+      "arm": "direct",
+      "sha256": "106a6d9ae86dff42fe92f8f707e531b41cd63629a913fb2388facf112bcf4355",
+      "inputs": {
+        "after.jpg": "e68b435cf8d0f85fc0de12f19eda6c18746966311c2ea75ba073dc2036c0f98d",
+        "rubric.txt": "9bb75829238860ccec28d75a527cec0378396c8b60ff12d8d8a243202aa934e3"
+      },
+      "label": "s09",
+      "category": "color_attr",
+      "original_prompt": "A photo of a brown bus, a green truck, and a red skateboard",
+      "generation": {
+        "id": "ge-001",
+        "prompt": "A photo of a brown bus, a green truck, and a red skateboard",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "A brown bus and a green truck are parked behind a single red skateboard on the pavement.",
+          "line": 1,
+          "tag": "color_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"A brown bus and a green truck are parked behind a single red skateboard on the pavement.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "The parking lot contains one brown coach bus, one green dump truck and one skateboard with a red deck.",
+          "line": 1,
+          "tag": "color_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"The parking lot contains one brown coach bus, one green dump truck and one skateboard with a red deck.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-001",
+      "arm": "guided",
+      "sha256": "dc92bc58c15481d773eafd2359406e05b74a03474d5bc0d8eb5e8104c024682a",
+      "inputs": {
+        "after.jpg": "c26ba270c295e23370abe13c25e4ba798c6d4151aa211076c0e2d401f79382c9",
+        "rubric.txt": "9bb75829238860ccec28d75a527cec0378396c8b60ff12d8d8a243202aa934e3"
+      },
+      "label": "s13",
+      "category": "color_attr",
+      "original_prompt": "A photo of a brown bus, a green truck, and a red skateboard",
+      "generation": {
+        "id": "ge-001",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of a brown bus, a green truck, and a red skateboard\nUse the attached sketch as a layout guide. A brown bus parked beside a green truck, with a single clearly red skateboard close to the camera in the foreground. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "A brown bus parked beside a green truck, with a single clearly red skateboard close to the camera in the foreground.",
+        "sketch": "sketch/ge-001/step2_draft.png",
+        "draft_sha256": "a7c43f4aba785a9b158785551a4d1ce14a7a8d12f4d05f96bc59c1770f5fa675"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "One brown bus and one green box truck are parked in the background, with a single red skateboard in the foreground.",
+          "line": 1,
+          "tag": "color_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"One brown bus and one green box truck are parked in the background, with a single red skateboard in the foreground.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "One brown bus and one green box truck are parked behind a single red skateboard in a coherent outdoor scene.",
+          "line": 1,
+          "tag": "color_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"One brown bus and one green box truck are parked behind a single red skateboard in a coherent outdoor scene.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-041",
+      "arm": "direct",
+      "sha256": "8add23c1b2cc3142100d4484826316cfdfd44bab9c49681e73cce7c73b82614e",
+      "inputs": {
+        "after.jpg": "83c221d604fd37d71ff143a31703cc8b8202953eb9e768c3ad67edda61e86a10",
+        "rubric.txt": "74ca46e97f694bac0b8469d18f7729a141ed64743ce226a02c71d4726a7e3edc"
+      },
+      "label": "s11",
+      "category": "spatial_count_attr",
+      "original_prompt": "A photo of three clocks on the left and one cats on the right",
+      "generation": {
+        "id": "ge-041",
+        "prompt": "A photo of three clocks on the left and one cats on the right",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1754,
+        897
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "A round clock, an alarm clock and a pendulum clock occupy the left side of the scene. One tabby cat sits on the right.",
+          "line": 41,
+          "tag": "spatial_count_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"A round clock, an alarm clock and a pendulum clock occupy the left side of the scene. One tabby cat sits on the right.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Three distinct clocks are grouped on the left and one tabby cat sits on the right on the same wooden surface.",
+          "line": 41,
+          "tag": "spatial_count_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"Three distinct clocks are grouped on the left and one tabby cat sits on the right on the same wooden surface.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-041",
+      "arm": "guided",
+      "sha256": "5b8681f36cce9af0dbfbff305d543b87c0fc7d63e951edf9db5bba9795455341",
+      "inputs": {
+        "after.jpg": "78cb21aac5f38a12c75c24f5ae64a6e99731f5c4e477e81834f25153c892f0ed",
+        "rubric.txt": "74ca46e97f694bac0b8469d18f7729a141ed64743ce226a02c71d4726a7e3edc"
+      },
+      "label": "s07",
+      "category": "spatial_count_attr",
+      "original_prompt": "A photo of three clocks on the left and one cats on the right",
+      "generation": {
+        "id": "ge-041",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of three clocks on the left and one cats on the right\nUse the attached sketch as a layout guide. Three separate wall clocks grouped to the left, one real cat sitting to their right. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "Three separate wall clocks grouped to the left, one real cat sitting to their right.",
+        "sketch": "sketch/ge-041/step2_draft.png",
+        "draft_sha256": "d1726e87e3dea268e52f7148b55f0c21b2d575ed7327fb9e6c93c63773f39ded"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The cat sits on the right, but only two of the three clocks are centered in the left half. Most of the brown-rimmed clock falls to the right of the image midpoint.",
+          "line": 41,
+          "tag": "spatial_count_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The cat sits on the right, but only two of the three clocks are centered in the left half. Most of the brown-rimmed clock falls to the right of the image midpoint.\"}"
+        },
+        "second": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The cat is on the right, but only two clock centers are in the left half. The red clock is centered just right of the image midpoint.",
+          "line": 41,
+          "tag": "spatial_count_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The cat is on the right, but only two clock centers are in the left half. The red clock is centered just right of the image midpoint.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-081",
+      "arm": "direct",
+      "sha256": "e69c2b614d6043c635dea96800cc462ba45bfa961caf6db3ce55c3073c4c656e",
+      "inputs": {
+        "after.jpg": "0909c120ae6d8611f0047a1ba5c9a6f6b91aa5a5f98ed129cd1003abe7f5b6af",
+        "rubric.txt": "c48f818de51cc42fccb60d970c37fa86f712690e0a9911638c902c1bed61a12b"
+      },
+      "label": "s06",
+      "category": "color_spatial_attr",
+      "original_prompt": "A photo of blue spoon on the left and red couch on the right",
+      "generation": {
+        "id": "ge-081",
+        "prompt": "A photo of blue spoon on the left and red couch on the right",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1774,
+        887
+      ],
+      "judgments": {
+        "primary": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The blue spoon on the left appears against a separate white background where the floor and baseboard of the red couch scene fade away. The result looks like a collage.",
+          "line": 81,
+          "tag": "color_spatial_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The blue spoon on the left appears against a separate white background where the floor and baseboard of the red couch scene fade away. The result looks like a collage.\"}"
+        },
+        "second": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The blue spoon on the left and red couch on the right have the requested colors, but the floor fades into a separate white backdrop around the oversized spoon, creating a collage.",
+          "line": 81,
+          "tag": "color_spatial_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The blue spoon on the left and red couch on the right have the requested colors, but the floor fades into a separate white backdrop around the oversized spoon, creating a collage.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-081",
+      "arm": "guided",
+      "sha256": "a47a028c9b250e2fe8bab4aabd9675d879ebce984b6eb401bc74aebddd5fe800",
+      "inputs": {
+        "after.jpg": "7023ff8352b84100f7cb0169aee308b204f30954d481827c495ec75b9b885b2f",
+        "rubric.txt": "c48f818de51cc42fccb60d970c37fa86f712690e0a9911638c902c1bed61a12b"
+      },
+      "label": "s02",
+      "category": "color_spatial_attr",
+      "original_prompt": "A photo of blue spoon on the left and red couch on the right",
+      "generation": {
+        "id": "ge-081",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of blue spoon on the left and red couch on the right\nUse the attached sketch as a layout guide. A clearly blue spoon close to the camera on the left on a tabletop, and a red couch on the right in the same room. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "A clearly blue spoon close to the camera on the left on a tabletop, and a red couch on the right in the same room.",
+        "sketch": "sketch/ge-081/step2_draft.png",
+        "draft_sha256": "0cae22e321eea5f21fc6ebb80610449b9dc967d88a1e636507956a84b59715a6"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The blue spoon is on the left and the red couch is on the right, but the oversized spoon leans unsupported on its rounded handle tip, making the scene physically implausible.",
+          "line": 81,
+          "tag": "color_spatial_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The blue spoon is on the left and the red couch is on the right, but the oversized spoon leans unsupported on its rounded handle tip, making the scene physically implausible.\"}"
+        },
+        "second": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The blue spoon and red couch are on the requested sides, but the spoon stands at a steep angle on its rounded handle tip with no visible support, making the scene physically implausible.",
+          "line": 81,
+          "tag": "color_spatial_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The blue spoon and red couch are on the requested sides, but the spoon stands at a steep angle on its rounded handle tip with no visible support, making the scene physically implausible.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-121",
+      "arm": "direct",
+      "sha256": "3511a7565703cc39af0dc1f099faf3654d69a3195f6de08461c01642676c8a66",
+      "inputs": {
+        "after.jpg": "6eb38c6eb4669cffffd88e04530ef158c5d7925b07f97293f881a2ce9af3b004",
+        "rubric.txt": "5535ecb1f6ffcf3939481ce4faddab6abdc79454db9066cfb2c0aed8c4224fdb"
+      },
+      "label": "s08",
+      "category": "color_count_attr",
+      "original_prompt": "A photo of three white boats and one green hot dogs",
+      "generation": {
+        "id": "ge-121",
+        "prompt": "A photo of three white boats and one green hot dogs",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1672,
+        941
+      ],
+      "judgments": {
+        "primary": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "Three white boats are visible, but the green object is a food cart. Its sign depicts a reddish hot dog, and no green hot dog is present.",
+          "line": 121,
+          "tag": "color_count_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"Three white boats are visible, but the green object is a food cart. Its sign depicts a reddish hot dog, and no green hot dog is present.\"}"
+        },
+        "second": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "Three white boats are visible. The cart is green, but its printed hot dog has a reddish sausage and a tan bun. No green hot dog is present.",
+          "line": 121,
+          "tag": "color_count_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"Three white boats are visible. The cart is green, but its printed hot dog has a reddish sausage and a tan bun. No green hot dog is present.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-121",
+      "arm": "guided",
+      "sha256": "6a79ff07d05c6ea2431e00ca7864b37f307dc6f3394cfe53cccc133b19cfc612",
+      "inputs": {
+        "after.jpg": "71c019e37d11022ce6e3a7fc346f8ecbbc0b6dd0eee0ca1b0cfd7d7b11e7536d",
+        "rubric.txt": "5535ecb1f6ffcf3939481ce4faddab6abdc79454db9066cfb2c0aed8c4224fdb"
+      },
+      "label": "s10",
+      "category": "color_count_attr",
+      "original_prompt": "A photo of three white boats and one green hot dogs",
+      "generation": {
+        "id": "ge-121",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of three white boats and one green hot dogs\nUse the attached sketch as a layout guide. Three separate white boats on the water behind one green hot dog on the waterfront table. Make the frankfurter and bun unmistakably green. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "Three separate white boats on the water behind one green hot dog on the waterfront table. Make the frankfurter and bun unmistakably green.",
+        "sketch": "sketch/ge-121/step2_draft.png",
+        "draft_sha256": "fc8a76e8017cf72cd308e29957c8fc177dff0d4c8bdfc6854c50394e3034332a"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "One green hot dog and three white motorboats are visible, but a fourth boat with white sails appears near the far right horizon.",
+          "line": 121,
+          "tag": "color_count_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"One green hot dog and three white motorboats are visible, but a fourth boat with white sails appears near the far right horizon.\"}"
+        },
+        "second": {
+          "score": 0.0,
+          "correct": 0,
+          "reason": "The green hot dog is present, but a small white sailboat at the far right adds a fourth boat to the three white motorboats.",
+          "line": 121,
+          "tag": "color_count_attr",
+          "raw": "{\"correct\": 0, \"reason\": \"The green hot dog is present, but a small white sailboat at the far right adds a fourth boat to the three white motorboats.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-161",
+      "arm": "direct",
+      "sha256": "e9ef79367ab4ea69762f0d9c3dcdc830fc02f808aaf602fdc5ad3bc4c9dd6f6b",
+      "inputs": {
+        "after.jpg": "7a7d3b6016a72a99a3423cb797cc9cbf03a606231e7493b39e8eb1e7ecc2ad5a",
+        "rubric.txt": "d98d92d0c29541d9ff565bf16a7ed686ea62e062788fc9786d9dece29ff0a05f"
+      },
+      "label": "s05",
+      "category": "multi_object_count_attr",
+      "original_prompt": "A photo of two tennis rackets, two broccolis, and three sports balls",
+      "generation": {
+        "id": "ge-161",
+        "prompt": "A photo of two tennis rackets, two broccolis, and three sports balls",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Two tennis rackets flank two broccoli heads. A basketball, a soccer ball and a baseball make three sports balls.",
+          "line": 161,
+          "tag": "multi_object_count_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"Two tennis rackets flank two broccoli heads. A basketball, a soccer ball and a baseball make three sports balls.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Two tennis rackets flank two broccoli heads. A basketball, soccer ball and baseball make exactly three sports balls on the same surface.",
+          "line": 161,
+          "tag": "multi_object_count_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"Two tennis rackets flank two broccoli heads. A basketball, soccer ball and baseball make exactly three sports balls on the same surface.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-161",
+      "arm": "guided",
+      "sha256": "c3d2428fcd4c4548081f653616e5b5c8e7aa5f4d5040afbc63b0cbe424b523d3",
+      "inputs": {
+        "after.jpg": "2c2981d3555ba6b0e1914ecbc480129d955b8e65916d0ef5ed3f08d5566d28d4",
+        "rubric.txt": "d98d92d0c29541d9ff565bf16a7ed686ea62e062788fc9786d9dece29ff0a05f"
+      },
+      "label": "s04",
+      "category": "multi_object_count_attr",
+      "original_prompt": "A photo of two tennis rackets, two broccolis, and three sports balls",
+      "generation": {
+        "id": "ge-161",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of two tennis rackets, two broccolis, and three sports balls\nUse the attached sketch as a layout guide. A realistic overhead flat lay with two tennis rackets, two whole heads of broccoli and three tennis balls. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "A realistic overhead flat lay with two tennis rackets, two whole heads of broccoli and three tennis balls.",
+        "sketch": "sketch/ge-161/step2_draft.png",
+        "draft_sha256": "333b40f9e982883f8216b4b6339838c6be0bceb4dcbe8dc45d508708979c88ba"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Two tennis rackets, two separate heads of broccoli and three yellow tennis balls are visible on the same surface.",
+          "line": 161,
+          "tag": "multi_object_count_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"Two tennis rackets, two separate heads of broccoli and three yellow tennis balls are visible on the same surface.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Two tennis rackets, two separate heads of broccoli and three yellow tennis balls are clearly visible under consistent daylight.",
+          "line": 161,
+          "tag": "multi_object_count_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"Two tennis rackets, two separate heads of broccoli and three yellow tennis balls are clearly visible under consistent daylight.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-201",
+      "arm": "direct",
+      "sha256": "82e22bbee9c4a835ac7d9b4366f146f34a81c3d183ebe6beafe5884451b8f19c",
+      "inputs": {
+        "after.jpg": "4d35f2d71370c3b142c21631709e468e4eb3e26419e3c88cf07e59862f3e8f5a",
+        "rubric.txt": "8882aabe90dc98f0003ad13d97edf562cdd1ce5d734c8c06fe6e0cf9891dadf3"
+      },
+      "label": "s12",
+      "category": "size_spatial_attr",
+      "original_prompt": "A photo of a larger bench on the above and a smaller spoon on the below",
+      "generation": {
+        "id": "ge-201",
+        "prompt": "A photo of a larger bench on the above and a smaller spoon on the below",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "One large wooden bench fills the upper area, with a much smaller metal spoon near the bottom of the same studio scene.",
+          "line": 201,
+          "tag": "size_spatial_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"One large wooden bench fills the upper area, with a much smaller metal spoon near the bottom of the same studio scene.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "One large wooden bench fills the upper area, with a much smaller metal spoon lying below its feet on the same floor.",
+          "line": 201,
+          "tag": "size_spatial_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"One large wooden bench fills the upper area, with a much smaller metal spoon lying below its feet on the same floor.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-201",
+      "arm": "guided",
+      "sha256": "2e8bc43777b2840d206478e2802ed3bea3214fda9959d5307ecc8c1bd45358fc",
+      "inputs": {
+        "after.jpg": "e337d2b798f13242169b5add1a19d9d29099fb5e436e7c75bf15a40532c7699c",
+        "rubric.txt": "8882aabe90dc98f0003ad13d97edf562cdd1ce5d734c8c06fe6e0cf9891dadf3"
+      },
+      "label": "s03",
+      "category": "size_spatial_attr",
+      "original_prompt": "A photo of a larger bench on the above and a smaller spoon on the below",
+      "generation": {
+        "id": "ge-201",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of a larger bench on the above and a smaller spoon on the below\nUse the attached sketch as a layout guide. One much larger park bench taking up the upper half of the image, a clearly smaller metal spoon on the ground below it in the lower part of the frame. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "One much larger park bench taking up the upper half of the image, a clearly smaller metal spoon on the ground below it in the lower part of the frame.",
+        "sketch": "sketch/ge-201/step2_draft.png",
+        "draft_sha256": "220ab2614d990c61ef1c1dd9ba976383a56d4548a59b4ad1f4860abff3d61fdb"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "One large wooden bench spans the upper part of the scene, with a much smaller spoon lying on the ground below it.",
+          "line": 201,
+          "tag": "size_spatial_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"One large wooden bench spans the upper part of the scene, with a much smaller spoon lying on the ground below it.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "A single large park bench occupies the upper portion, and one much smaller spoon lies on the ground near the bottom.",
+          "line": 201,
+          "tag": "size_spatial_attr",
+          "raw": "{\"correct\": 1, \"reason\": \"A single large park bench occupies the upper portion, and one much smaller spoon lies on the ground near the bottom.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-241",
+      "arm": "direct",
+      "sha256": "8a38c3cc91b6b7a4565d1b1871637169915634b7211136ed3496d40e95133451",
+      "inputs": {
+        "after.jpg": "d1fa8dd2f67a567a8e71a0503724849fe7221aec016007ce8afa6af43715f068",
+        "rubric.txt": "bce30cb47c7bac2a4f19b8e49b953d0bc2d53ff7ca84203b016b6e1e032063f3"
+      },
+      "label": "s01",
+      "category": "counting",
+      "original_prompt": "A photo of six clocks",
+      "generation": {
+        "id": "ge-241",
+        "prompt": "A photo of six clocks",
+        "arm": "direct",
+        "route": "t2i",
+        "source": null
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Five analog clocks and one digital clock share a single wall, making exactly six clocks.",
+          "line": 241,
+          "tag": "counting",
+          "raw": "{\"correct\": 1, \"reason\": \"Five analog clocks and one digital clock share a single wall, making exactly six clocks.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Five analog clocks and one digital clock share a single wall, totaling exactly six clocks.",
+          "line": 241,
+          "tag": "counting",
+          "raw": "{\"correct\": 1, \"reason\": \"Five analog clocks and one digital clock share a single wall, totaling exactly six clocks.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ge-241",
+      "arm": "guided",
+      "sha256": "cf48b8ee317371deb4dbc9cecf4f349c4aff9231720afd1a0c61b33ff7f04330",
+      "inputs": {
+        "after.jpg": "ef873115896d5239fff277fc42514d717bbba2207938b17c746c37249dbae1b4",
+        "rubric.txt": "bce30cb47c7bac2a4f19b8e49b953d0bc2d53ff7ca84203b016b6e1e032063f3"
+      },
+      "label": "s14",
+      "category": "counting",
+      "original_prompt": "A photo of six clocks",
+      "generation": {
+        "id": "ge-241",
+        "arm": "guided",
+        "source": null,
+        "route": "code_scene_draft+i2i",
+        "prompt": "A photo of six clocks\nUse the attached sketch as a layout guide. Six individual real clocks mounted on a single wall in two rows of three, visible together in one photograph. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+        "plan": "Six individual real clocks mounted on a single wall in two rows of three, visible together in one photograph.",
+        "sketch": "sketch/ge-241/step2_draft.png",
+        "draft_sha256": "53b6cc5d06358e0acb999106c70c11f1a97acf082ab8667e6986d71f067cf7fb"
+      },
+      "size": [
+        1448,
+        1086
+      ],
+      "judgments": {
+        "primary": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Exactly six analog clocks hang on one sunlit wall in two rows of three.",
+          "line": 241,
+          "tag": "counting",
+          "raw": "{\"correct\": 1, \"reason\": \"Exactly six analog clocks hang on one sunlit wall in two rows of three.\"}"
+        },
+        "second": {
+          "score": 1.0,
+          "correct": 1,
+          "reason": "Exactly six wall clocks are visible in two rows of three in one realistic room.",
+          "line": 241,
+          "tag": "counting",
+          "raw": "{\"correct\": 1, \"reason\": \"Exactly six wall clocks are visible in two rows of three in one realistic room.\"}"
+        }
+      },
+      "pixels": {}
+    },
+    {
+      "id": "ie-97",
+      "arm": "direct",
+      "sha256": "b373e9d1f6b28330211e0fae612e73645842b13e2ce2ec70f99ef2341177804a",
+      "inputs": {
+        "before.jpg": "bc2e6244699fc465475ace6c261a804986a3905df423b45d6c08801dfc78461f",
+        "after.png": "b373e9d1f6b28330211e0fae612e73645842b13e2ce2ec70f99ef2341177804a",
+        "rubric.txt": "beb8b79c8f56abc9696265573f80c02d1ec973e7e31d05b63448a1e8c2e97bab"
+      },
+      "label": "s09",
+      "category": "add",
+      "original_prompt": "Add an elegant chandelier in the center of the ceiling.",
+      "generation": {
+        "id": "ie-97",
+        "prompt": "Add an elegant chandelier in the center of the ceiling.",
+        "source": "data/imgedit/source/for_add/000236569.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Coherence": 4
+          },
+          "raw": "Brief reasoning: The elegant new chandelier is centered and realistically lit. It replaces the existing fixture, leaving the chandelier count unchanged.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Coherence: 4"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 3,
+            "Physical & Detail Coherence": 3
+          },
+          "raw": "Brief reasoning: The elegant chandelier fits the central mount and room lighting, but it replaces an existing fixture without increasing the count.\nPrompt Compliance: 3\nVisual Naturalness: 3\nPhysical & Detail Coherence: 3"
+        }
+      },
+      "pixels": {
+        "psnr": null,
+        "ssim": null,
+        "ssim_masked": null,
+        "reason": "CoCoEdit skips add, extract and style"
+      }
+    },
+    {
+      "id": "ie-97",
+      "arm": "guided",
+      "sha256": "d2ecfddb1c1ddaa6f14077b2068b1aa983817efa1f16b0baa3ccd9829b02499d",
+      "inputs": {
+        "before.jpg": "bc2e6244699fc465475ace6c261a804986a3905df423b45d6c08801dfc78461f",
+        "after.png": "d2ecfddb1c1ddaa6f14077b2068b1aa983817efa1f16b0baa3ccd9829b02499d",
+        "rubric.txt": "beb8b79c8f56abc9696265573f80c02d1ec973e7e31d05b63448a1e8c2e97bab"
+      },
+      "label": "s16",
+      "category": "add",
+      "original_prompt": "Add an elegant chandelier in the center of the ceiling.",
+      "generation": {
+        "id": "ie-97",
+        "prompt": "Add an elegant chandelier in the center of the ceiling.\nUse the supplied ballroom photograph as the sole edit canvas. Hang one additional elegant chandelier at the center of the ceiling on the axis of the central circular gold ceiling recess, at a distinct depth from the chandelier already visible there. Make the new fixture individually recognizable, naturally suspended, with crystal detailing and warm light in keeping with this room. Retain the existing central and side fixtures. Preserve the square framing, ceiling trim, blue drapes, mirrors, floral tables, chairs and projected dance-floor pattern exactly as photographed. Limit changes to the addition and its immediate light and occlusion.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/for_add/000236569.jpg",
+        "plan": "沿中央金色吊顶圆环的中轴新增一盏吊灯，借前后景深与已有灯具分开。保护原灯具、桌椅、帷幕与地板投影。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Coherence": 3
+          },
+          "raw": "Brief reasoning: The added chandelier matches the warm lighting and centerline, but hanging it directly beneath a smaller fixture looks structurally awkward.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Coherence: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Coherence": 3
+          },
+          "raw": "Brief reasoning: The elegant new chandelier matches the lighting and sits centrally, but hanging it from the existing fixture looks unconventional.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Coherence: 3"
+        }
+      },
+      "pixels": {
+        "psnr": null,
+        "ssim": null,
+        "ssim_masked": null,
+        "reason": "CoCoEdit skips add, extract and style"
+      }
+    },
+    {
+      "id": "ie-628",
+      "arm": "direct",
+      "sha256": "d3529bca78dea9ca2d58cc96fd570601c1b621a316b026c11a3f06a71d746481",
+      "inputs": {
+        "before.jpg": "123fa59e85a473c0de45a54272e15b13f695d688dd2d7fd2dead1e04e5c645e3",
+        "after.png": "d3529bca78dea9ca2d58cc96fd570601c1b621a316b026c11a3f06a71d746481",
+        "rubric.txt": "e3aa95f8e38cc70be523322ac3e4a572ada6f21b6fc21b12cbbac15e7aeb82bb"
+      },
+      "label": "s18",
+      "category": "replace",
+      "original_prompt": "Replace the giant boot in the image with a large coffee mug.",
+      "generation": {
+        "id": "ie-628",
+        "prompt": "Replace the giant boot in the image with a large coffee mug.",
+        "source": "data/imgedit/source/daily object/000276684.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The oversized steaming mug fully replaces the boot. Convincing shadows anchor it, though its opening seems unusually visible from below.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 4.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: A large steaming mug fully replaces the boot. Gloss and grounding look convincing, though the rim perspective is slightly high.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 17.83233147387611,
+        "ssim": 0.7348958507936579,
+        "ssim_masked": 0.8130639676573,
+        "preserved_fraction": 0.8588809967041016,
+        "valid_windows": 869379
+      }
+    },
+    {
+      "id": "ie-628",
+      "arm": "guided",
+      "sha256": "2f94e84833c6fe9856765ae120e8b2c28f4eaa7186655159ad206a9704923e30",
+      "inputs": {
+        "before.jpg": "123fa59e85a473c0de45a54272e15b13f695d688dd2d7fd2dead1e04e5c645e3",
+        "after.png": "2f94e84833c6fe9856765ae120e8b2c28f4eaa7186655159ad206a9704923e30",
+        "rubric.txt": "e3aa95f8e38cc70be523322ac3e4a572ada6f21b6fc21b12cbbac15e7aeb82bb"
+      },
+      "label": "s14",
+      "category": "replace",
+      "original_prompt": "Replace the giant boot in the image with a large coffee mug.",
+      "generation": {
+        "id": "ie-628",
+        "prompt": "Replace the giant boot in the image with a large coffee mug.\nUse the supplied photograph as the sole edit canvas. Replace the entire giant blue floral boot in the lower center, from its top rim to the toe and tread, with one large, unmistakable coffee mug with a visible handle. Set it upright on the same patch of grass at a comparable monumental scale. Match the soft overcast light, perspective and short contact shadow under its base. Preserve the square crop, sky gradient, distant hazy valley, woodland, dirt path, grass and small foreground details. Reconstruct only the background uncovered by the boot's silhouette.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/daily object/000276684.jpg",
+        "plan": "将下方中央的大靴子整体换为一只大咖啡杯，保留落地点和尺度。仅补回靴子露出的背景，保护天空、山谷、小路和草地。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: A large floral mug cleanly replaces the boot. Its contact shadow convinces, but the exposed coffee conflicts with the horizon.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 4.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The oversized floral coffee mug replaces the entire boot. Reflections and contact shadow work well despite subtle landscape texture changes.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 19.472207821988942,
+        "ssim": 0.7424208720418815,
+        "ssim_masked": 0.8223272062872974,
+        "preserved_fraction": 0.8588809967041016,
+        "valid_windows": 869379
+      }
+    },
+    {
+      "id": "ie-510",
+      "arm": "direct",
+      "sha256": "ed7316da701f39e2750f232ff1dcec987104cb72c695f92d3302e1f83aaeadc6",
+      "inputs": {
+        "before.jpg": "d960e9b10ae491ac44815e337a0c1bb525c8b1b8846d800da36e3d8b102da555",
+        "after.png": "ed7316da701f39e2750f232ff1dcec987104cb72c695f92d3302e1f83aaeadc6",
+        "rubric.txt": "5aa2453174bad8a4cc87b20f1f5a83c0480a31870bad8841ac9b8b587f5bc998"
+      },
+      "label": "s07",
+      "category": "remove",
+      "original_prompt": "Remove the red trolley (marked \"77\" and labeled \"WEST CHESTER\") from the railway track in the foreground.",
+      "generation": {
+        "id": "ie-510",
+        "prompt": "Remove the red trolley (marked \"77\" and labeled \"WEST CHESTER\") from the railway track in the foreground.",
+        "source": "data/imgedit/source/transport/000351716.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The trolley disappears completely. Reconstructed tracks recede convincingly, though distant cars change and the photograph becomes noticeably sharper.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The trolley is completely gone. Reconstructed rails and fencing look natural, though the cars by the right edge have changed.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 18.20616274724682,
+        "ssim": 0.4921491429959972,
+        "ssim_masked": 0.7180820165474765,
+        "preserved_fraction": 0.6255655288696289,
+        "valid_windows": 620139
+      }
+    },
+    {
+      "id": "ie-510",
+      "arm": "guided",
+      "sha256": "0228ec0b03c0a76cc070a9f91a28b3af9f9978b1f2629ebcae602c48c9ddca29",
+      "inputs": {
+        "before.jpg": "d960e9b10ae491ac44815e337a0c1bb525c8b1b8846d800da36e3d8b102da555",
+        "after.png": "0228ec0b03c0a76cc070a9f91a28b3af9f9978b1f2629ebcae602c48c9ddca29",
+        "rubric.txt": "5aa2453174bad8a4cc87b20f1f5a83c0480a31870bad8841ac9b8b587f5bc998"
+      },
+      "label": "s15",
+      "category": "remove",
+      "original_prompt": "Remove the red trolley (marked \"77\" and labeled \"WEST CHESTER\") from the railway track in the foreground.",
+      "generation": {
+        "id": "ie-510",
+        "prompt": "Remove the red trolley (marked \"77\" and labeled \"WEST CHESTER\") from the railway track in the foreground.\nUse the original photograph as the only edit canvas. Remove the full foreground trolley extending from the front at lower right to its rear at left, including the cream window trim, number, destination sign, roof attachments, wheels and vehicle shadow. Reconstruct the revealed rails, sleepers and ground along their existing perspective, continuing the distant street and sky across the gap. Preserve the separate background vehicles, utility poles, nearby fence, left rail and existing corner lettering. Maintain the same square framing, vintage film grain, soft focus and exposure.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/transport/000351716.jpg",
+        "plan": "沿车身从右下车头到左侧车尾移除前景电车及其阴影，按原透视续接铁轨与地面。保护背景车辆、电杆、围栏和角落文字。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The trolley vanishes into a convincing stretch of track with consistent perspective. A small pipe beside the fence also disappears.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The trolley disappears seamlessly, revealing plausible curved rails and period cars. A small dark object beside the fence also vanishes.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 19.72079365250034,
+        "ssim": 0.5658778864261516,
+        "ssim_masked": 0.8076361979579506,
+        "preserved_fraction": 0.6255655288696289,
+        "valid_windows": 620139
+      }
+    },
+    {
+      "id": "ie-1082",
+      "arm": "direct",
+      "sha256": "1bfc97f6e843ecefc0c28b641dba26943c9139bee0d0dc0d5bc25a6b89b7d591",
+      "inputs": {
+        "before.jpg": "9861e35d276f027057c7b054d4f75bd58ef93f8b09ab96924dc25cd3452eaefa",
+        "after.png": "1bfc97f6e843ecefc0c28b641dba26943c9139bee0d0dc0d5bc25a6b89b7d591",
+        "rubric.txt": "c78668418bfc254821133203cf0d6bd21daa4bed7a974b3aee53fa74964c7d74"
+      },
+      "label": "s05",
+      "category": "adjust",
+      "original_prompt": "Change the tortoise's shell texture to a smooth surface.",
+      "generation": {
+        "id": "ie-1082",
+        "prompt": "Change the tortoise's shell texture to a smooth surface.",
+        "source": "data/imgedit/source/animal/000342021.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Smooth shell plates retain their seams and catch light coherently. The gloss looks slightly metallic and leg scales sharpen.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Broad highlights convey a smooth shell with convincing shading. The finish looks slightly metallic, though the main contours remain intact.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 21.718465761280868,
+        "ssim": 0.3980811590058737,
+        "ssim_masked": 0.4119970631738677,
+        "preserved_fraction": 0.05423259735107422,
+        "valid_windows": 39635
+      }
+    },
+    {
+      "id": "ie-1082",
+      "arm": "guided",
+      "sha256": "f24a32710320f76493d049daaac1deb4319dce16e3cee3ec9d021dc9f031a132",
+      "inputs": {
+        "before.jpg": "9861e35d276f027057c7b054d4f75bd58ef93f8b09ab96924dc25cd3452eaefa",
+        "after.png": "f24a32710320f76493d049daaac1deb4319dce16e3cee3ec9d021dc9f031a132",
+        "rubric.txt": "c78668418bfc254821133203cf0d6bd21daa4bed7a974b3aee53fa74964c7d74"
+      },
+      "label": "s04",
+      "category": "adjust",
+      "original_prompt": "Change the tortoise's shell texture to a smooth surface.",
+      "generation": {
+        "id": "ie-1082",
+        "prompt": "Change the tortoise's shell texture to a smooth surface.\nUse the supplied close-up as the sole edit canvas. Smooth only the arched upper shell spanning the top of the picture above the head and both front legs. Remove rough ridges, cracks, grooves and scratches from its surface, leaving a continuous smooth, gently curved natural shell with soft highlights. Retain its existing outline, brown and tan tones, shadow under the rim and overall volume. Keep the scales on both forelegs, wrinkled neck, head, eyes, feeding pose, food, ground and background entirely unchanged. Match the original medium, crop and light.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/animal/000342021.jpg",
+        "plan": "只平滑上方拱形背甲，保留轮廓、色调和体积。保护前肢鳞片、头颈、食物、背景和原构图。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: The shell is convincingly smooth with continuous highlights and natural shade underneath. Its rim looks slightly more rounded.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: The shell looks uniformly smooth with soft highlights and natural shadows. Its rim is slightly rounder and its color warmer.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 22.958622049853297,
+        "ssim": 0.40209261279819136,
+        "ssim_masked": 0.4136111009714692,
+        "preserved_fraction": 0.05423259735107422,
+        "valid_windows": 39635
+      }
+    },
+    {
+      "id": "ie-281",
+      "arm": "direct",
+      "sha256": "77e5a358e3324683f3ac8a052eff93678c64567f1da0f68e7c668033401bffe0",
+      "inputs": {
+        "before.jpg": "bad653ef92887b6be528ce625e10536690306f7c63791b9f89677a4e3ddac9fa",
+        "after.png": "77e5a358e3324683f3ac8a052eff93678c64567f1da0f68e7c668033401bffe0",
+        "rubric.txt": "af7bc8b9fc0b317bb5f6f135e2c6cc745472cbaaca336433fbfd348bde01f080"
+      },
+      "label": "s17",
+      "category": "background",
+      "original_prompt": "Change the beach and ocean environment in the picture to a snowy mountain.",
+      "generation": {
+        "id": "ie-281",
+        "prompt": "Change the beach and ocean environment in the picture to a snowy mountain.",
+        "source": "data/imgedit/source/architecture/000386778.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical Consistency": 4
+          },
+          "raw": "Brief reasoning: The snowy mountain setting and sunset shadows look coherent. Snow and icicles also alter the foreground roof and rails.\nInstruction Compliance: 4\nVisual Seamlessness: 4\nPhysical Consistency: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical Consistency": 4
+          },
+          "raw": "Brief reasoning: Snowy peaks replace the coast with convincing sunset lighting. Snow covers the preserved building and subtly reshaped rails.\nInstruction Compliance: 4\nVisual Seamlessness: 4\nPhysical Consistency: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 15.557882384969833,
+        "ssim": 0.49629471451674334,
+        "ssim_masked": 0.3561345802348155,
+        "preserved_fraction": 0.10353851318359375,
+        "valid_windows": 98533
+      }
+    },
+    {
+      "id": "ie-281",
+      "arm": "guided",
+      "sha256": "219317963206a567de865df1fe1aaffca08533bab6f585cba67d05402832d2f7",
+      "inputs": {
+        "before.jpg": "bad653ef92887b6be528ce625e10536690306f7c63791b9f89677a4e3ddac9fa",
+        "after.png": "219317963206a567de865df1fe1aaffca08533bab6f585cba67d05402832d2f7",
+        "rubric.txt": "af7bc8b9fc0b317bb5f6f135e2c6cc745472cbaaca336433fbfd348bde01f080"
+      },
+      "label": "s08",
+      "category": "background",
+      "original_prompt": "Change the beach and ocean environment in the picture to a snowy mountain.",
+      "generation": {
+        "id": "ie-281",
+        "prompt": "Change the beach and ocean environment in the picture to a snowy mountain.\nEdit the supplied single photo. Replace the entire beach in the foreground and the ocean beyond with a snowy alpine mountainside, snow-covered ground and a prominent snowy mountain in the distance. Let the low orange sun and clouds continue to light the snow, with warm edges and cooler shaded areas. Keep the original white building at left, its window, wall lights, roof and lattice tower exactly in place. Preserve the existing wooden rails, their perspective and the square crop. Seat the building and rails naturally in the snow. Maintain the existing photographic softness and sunset palette.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/architecture/000386778.jpg",
+        "plan": "以积雪山地和远处雪山替换海滩及海面。保留左侧建筑、塔架、木栏和夕阳，衔接地面与积雪受光。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical Consistency": 4
+          },
+          "raw": "Brief reasoning: Snowy peaks replace the coast convincingly. Sunset highlights align across the slope and rails, though building details sharpen slightly.\nInstruction Compliance: 4\nVisual Seamlessness: 4\nPhysical Consistency: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical Consistency": 4
+          },
+          "raw": "Brief reasoning: A snowy mountain convincingly replaces the beach and ocean. Sunset light unifies the scene, though the building foundation changes slightly.\nInstruction Compliance: 4\nVisual Seamlessness: 4\nPhysical Consistency: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 19.699977801867057,
+        "ssim": 0.5392324281869544,
+        "ssim_masked": 0.5681557053640672,
+        "preserved_fraction": 0.10353851318359375,
+        "valid_windows": 98533
+      }
+    },
+    {
+      "id": "ie-1009",
+      "arm": "direct",
+      "sha256": "8e8d623acb5ce15971001788bed6fc6a80c2672de2ba0f50a84b049e64f229eb",
+      "inputs": {
+        "before.jpg": "43ff13a38d27baf98dc22a6c28f0b24feb02763f441ea529fd1b8f27e52f6494",
+        "after.png": "8e8d623acb5ce15971001788bed6fc6a80c2672de2ba0f50a84b049e64f229eb",
+        "rubric.txt": "e6e2bb4422a75f345b9b2747e10516ee859f8640cd53c8ea85765fe1c3ce3ac0"
+      },
+      "label": "s11",
+      "category": "action",
+      "original_prompt": "Make the person lift his head slightly.",
+      "generation": {
+        "id": "ie-1009",
+        "prompt": "Make the person lift his head slightly.",
+        "source": "data/imgedit/source/human/000268923.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.67,
+          "ratings": {
+            "Action Fidelity": 5,
+            "Identity Preservation": 4,
+            "Visual & Anatomical Coherence": 5
+          },
+          "raw": "Brief reasoning: His chin and cap brim lift slightly while the pitching pose stays intact. Facial shading changes subtly and naturally.\nAction Fidelity: 5\nIdentity Preservation: 4\nVisual & Anatomical Coherence: 5"
+        },
+        "second": {
+          "score": 4.67,
+          "ratings": {
+            "Action Fidelity": 5,
+            "Identity Preservation": 4,
+            "Visual & Anatomical Coherence": 5
+          },
+          "raw": "Brief reasoning: The chin and cap brim tilt slightly upward with realistic shadows. The face remains recognizable despite subtly altered cheek contours.\nAction Fidelity: 5\nIdentity Preservation: 4\nVisual & Anatomical Coherence: 5"
+        }
+      },
+      "pixels": {
+        "psnr": 29.582791701653225,
+        "ssim": 0.7955933511879197,
+        "ssim_masked": 0.8785376459266975,
+        "preserved_fraction": 0.6065473556518555,
+        "valid_windows": 594270
+      }
+    },
+    {
+      "id": "ie-1009",
+      "arm": "guided",
+      "sha256": "6872c1131cb82fa4ee104e66255c85b7a9d5f3465cf6382502ea6a446f15b228",
+      "inputs": {
+        "before.jpg": "43ff13a38d27baf98dc22a6c28f0b24feb02763f441ea529fd1b8f27e52f6494",
+        "after.png": "6872c1131cb82fa4ee104e66255c85b7a9d5f3465cf6382502ea6a446f15b228",
+        "rubric.txt": "e6e2bb4422a75f345b9b2747e10516ee859f8640cd53c8ea85765fe1c3ce3ac0"
+      },
+      "label": "s12",
+      "category": "action",
+      "original_prompt": "Make the person lift his head slightly.",
+      "generation": {
+        "id": "ie-1009",
+        "prompt": "Make the person lift his head slightly.\nUse the supplied photo of the pitcher as the only edit canvas. Raise the pitcher's chin and face by a small, clearly visible amount with a natural upward tilt at the neck. Keep his face directed toward the right of the frame. Let the red cap and its brim follow the head as one unit. Preserve his identity, expression, hair, cap insignia, red MIAMI uniform and lettering. Keep shoulders, raised throwing hand and ball, glove, torso, legs, blurred crowd and square framing exactly where they are. Confine changes to the head and neck and the tiny area revealed by the tilt, respecting the original lighting and focus.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/human/000268923.jpg",
+        "plan": "仅将投手的下巴和脸向上小幅抬起，让帽子随头部转动。保护面容特征、投球姿态、球衣文字和虚化背景。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Action Fidelity": 5,
+            "Identity Preservation": 4,
+            "Visual & Anatomical Coherence": 4
+          },
+          "raw": "Brief reasoning: The slight upward head tilt looks natural and preserves the throwing stance. His jawline and glove lettering differ subtly.\nAction Fidelity: 5\nIdentity Preservation: 4\nVisual & Anatomical Coherence: 4"
+        },
+        "second": {
+          "score": 4.67,
+          "ratings": {
+            "Action Fidelity": 5,
+            "Identity Preservation": 4,
+            "Visual & Anatomical Coherence": 5
+          },
+          "raw": "Brief reasoning: The pitcher raises his chin slightly while maintaining his stance. Facial detail changes subtly, and neck anatomy remains natural.\nAction Fidelity: 5\nIdentity Preservation: 4\nVisual & Anatomical Coherence: 5"
+        }
+      },
+      "pixels": {
+        "psnr": 30.41567867287748,
+        "ssim": 0.8260523941319389,
+        "ssim_masked": 0.88267865898847,
+        "preserved_fraction": 0.6065473556518555,
+        "valid_windows": 594270
+      }
+    },
+    {
+      "id": "ie-1149",
+      "arm": "direct",
+      "sha256": "8784a40909f63c00e8647648b0d56c10e49a79344fed2b831c31b179d7cbf4dd",
+      "inputs": {
+        "before.jpg": "e84fb323560aeb0575fc6e4ae4505ba5af550dccab7305aebf5de820ea14895f",
+        "after.png": "8784a40909f63c00e8647648b0d56c10e49a79344fed2b831c31b179d7cbf4dd",
+        "rubric.txt": "ca4113b7d60a279925b5528b48879c428ad89359cee1c95283bba37722677a4c"
+      },
+      "label": "s03",
+      "category": "compose",
+      "original_prompt": "Remove the gift box in the air held by the woman on the right, and adjust the lighting to brighten the scene.",
+      "generation": {
+        "id": "ie-1149",
+        "prompt": "Remove the gift box in the air held by the woman on the right, and adjust the lighting to brighten the scene.",
+        "source": "data/imgedit/source/compose/human/14.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1672,
+        941
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical Consistency & Fine Detail": 4
+          },
+          "raw": "Brief reasoning: The rightmost gift is gone and the scene brightens naturally. The left face loses motion blur and ribbons change slightly.\nInstruction Compliance: 4\nVisual Naturalness: 4\nPhysical Consistency & Fine Detail: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical Consistency & Fine Detail": 4
+          },
+          "raw": "Brief reasoning: The airborne gift disappears cleanly, and brighter light reaches all three women. The exposed face looks natural despite slight resharpening.\nInstruction Compliance: 4\nVisual Naturalness: 4\nPhysical Consistency & Fine Detail: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 18.78367087745234,
+        "ssim": 0.8266777821998682,
+        "ssim_masked": 0.8355899740990095,
+        "preserved_fraction": 0.9627907872200012,
+        "valid_windows": 862463
+      }
+    },
+    {
+      "id": "ie-1149",
+      "arm": "guided",
+      "sha256": "128554f7838918bc7657e72e2dde3ae9490f3fce9d12f2b07118e68fa503111d",
+      "inputs": {
+        "before.jpg": "e84fb323560aeb0575fc6e4ae4505ba5af550dccab7305aebf5de820ea14895f",
+        "after.png": "128554f7838918bc7657e72e2dde3ae9490f3fce9d12f2b07118e68fa503111d",
+        "rubric.txt": "ca4113b7d60a279925b5528b48879c428ad89359cee1c95283bba37722677a4c"
+      },
+      "label": "s02",
+      "category": "compose",
+      "original_prompt": "Remove the gift box in the air held by the woman on the right, and adjust the lighting to brighten the scene.",
+      "generation": {
+        "id": "ie-1149",
+        "prompt": "Remove the gift box in the air held by the woman on the right, and adjust the lighting to brighten the scene.\nUse the supplied party photograph as the only edit canvas. Remove only the one airborne silver gift at the upper right, above the rightmost woman's open hands and overlapping the edge of her face. Naturally restore the uncovered face, hair and pale backdrop with its lights. Leave her open hands in the same pose. Keep all three women, their identities, expressions and outfits, and all three other gifts in their original positions. Brighten the whole photo visibly but gently with a natural exposure lift, preserving skin tones, highlight detail, original motion blur and wide framing.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/compose/human/14.jpg",
+        "plan": "只移除右上空中的银色礼盒，补齐露出的面部、头发与灯光背景。全图提亮，保留三人、手势及另三个礼盒。"
+      },
+      "size": [
+        1672,
+        941
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical Consistency & Fine Detail": 4
+          },
+          "raw": "Brief reasoning: The airborne gift disappears cleanly and lighting brightens evenly. Some fairy lights shift, and overlapping fingers look slightly awkward.\nInstruction Compliance: 4\nVisual Naturalness: 4\nPhysical Consistency & Fine Detail: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Instruction Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical Consistency & Fine Detail": 4
+          },
+          "raw": "Brief reasoning: The airborne box is fully removed, revealing believable hair and lights. The scene brightens evenly with slight changes to sequins.\nInstruction Compliance: 4\nVisual Naturalness: 4\nPhysical Consistency & Fine Detail: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 20.10343470429483,
+        "ssim": 0.8631881340270415,
+        "ssim_masked": 0.8731378976490715,
+        "preserved_fraction": 0.9627907872200012,
+        "valid_windows": 862463
+      }
+    },
+    {
+      "id": "ie-450",
+      "arm": "direct",
+      "sha256": "d20f3bceba0439b6328cd5044455ddd51ac51948233e7c2a8b383508595b87e9",
+      "inputs": {
+        "before.jpg": "4f954b094f163f3028321e8df7baa5dfd89c1c93619184c5a0748cffa2d54e5e",
+        "after.png": "d20f3bceba0439b6328cd5044455ddd51ac51948233e7c2a8b383508595b87e9",
+        "rubric.txt": "8077151e06d8097ebb2268b32508207c5ec9e4cdb44f81033d126f81d433f32d"
+      },
+      "label": "s01",
+      "category": "extract",
+      "original_prompt": "Extract the colorful striped top worn by the person in the image.",
+      "generation": {
+        "id": "ie-450",
+        "prompt": "Extract the colorful striped top worn by the person in the image.",
+        "source": "data/imgedit/source/clothes/00000051.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1086,
+        1448
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Object Identity": 5,
+            "Mask Precision": 4,
+            "Visual Quality": 4
+          },
+          "raw": "Brief reasoning: The complete top retains its distinctive stripe sequence and crisp knit detail. A faint shadow remains beneath the hem.\nObject Identity: 5\nMask Precision: 4\nVisual Quality: 4"
+        },
+        "second": {
+          "score": 4.33,
+          "ratings": {
+            "Object Identity": 5,
+            "Mask Precision": 4,
+            "Visual Quality": 4
+          },
+          "raw": "Brief reasoning: The isolated top retains its neckline and stripe order. Clean contours show faint shading beneath the hem and richer colors.\nObject Identity: 5\nMask Precision: 4\nVisual Quality: 4"
+        }
+      },
+      "pixels": {
+        "psnr": null,
+        "ssim": null,
+        "ssim_masked": null,
+        "reason": "CoCoEdit skips add, extract and style"
+      }
+    },
+    {
+      "id": "ie-450",
+      "arm": "guided",
+      "sha256": "88e65fefcd6d7a2386d524349d7642f32a5227bbdda1ce24082af8f06320faf8",
+      "inputs": {
+        "before.jpg": "4f954b094f163f3028321e8df7baa5dfd89c1c93619184c5a0748cffa2d54e5e",
+        "after.png": "88e65fefcd6d7a2386d524349d7642f32a5227bbdda1ce24082af8f06320faf8",
+        "rubric.txt": "8077151e06d8097ebb2268b32508207c5ec9e4cdb44f81033d126f81d433f32d"
+      },
+      "label": "s10",
+      "category": "extract",
+      "original_prompt": "Extract the colorful striped top worn by the person in the image.",
+      "generation": {
+        "id": "ie-450",
+        "prompt": "Extract the colorful striped top worn by the person in the image.\nUse the supplied fashion photo as the only edit source. Isolate just the sleeveless striped knit top as a single complete garment, shown from the front on a plain opaque white background. Keep its fitted silhouette, broad shoulder straps, burgundy neckline edging, low V-shaped curve, fine ribbed knit and the exact order, widths and colors of the vertical blue, burgundy, orange, green and narrow accent stripes. Continue these details naturally where hair or the waistband concealed the fabric. Exclude the wearer, hair, necklace and trousers. Retain the original portrait format, gentle studio light and realistic fabric texture.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/clothes/00000051.jpg",
+        "plan": "单独提取无袖竖纹针织上衣，按原条纹和布纹补全头发与裤腰遮住的小部分，置于白底。移除人物、项链和裤装。"
+      },
+      "size": [
+        1086,
+        1448
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.67,
+          "ratings": {
+            "Object Identity": 5,
+            "Mask Precision": 5,
+            "Visual Quality": 4
+          },
+          "raw": "Brief reasoning: The top is complete with matching stripes, sharply defined ribbing and clean edges against white. Colors look slightly more saturated.\nObject Identity: 5\nMask Precision: 5\nVisual Quality: 4"
+        },
+        "second": {
+          "score": 4.33,
+          "ratings": {
+            "Object Identity": 5,
+            "Mask Precision": 4,
+            "Visual Quality": 4
+          },
+          "raw": "Brief reasoning: The complete top retains its distinctive stripes and neckline. Edges are clean against white, with slightly intensified knit colors.\nObject Identity: 5\nMask Precision: 4\nVisual Quality: 4"
+        }
+      },
+      "pixels": {
+        "psnr": null,
+        "ssim": null,
+        "ssim_masked": null,
+        "reason": "CoCoEdit skips add, extract and style"
+      }
+    },
+    {
+      "id": "ie-673",
+      "arm": "direct",
+      "sha256": "8040fbcf2e1dd7c4d89c99b54e05d8ca7011b1188928902a0581476a01b51985",
+      "inputs": {
+        "before.jpg": "080917d41b08111af385925a3d445643b75af877b3a77510cff5ba70a615ffda",
+        "after.png": "8040fbcf2e1dd7c4d89c99b54e05d8ca7011b1188928902a0581476a01b51985",
+        "rubric.txt": "624b4bc56432df3958a8d9a7a89d96b8aeb78443d02010ad403ce3fda6ec1b62"
+      },
+      "label": "s06",
+      "category": "style",
+      "original_prompt": "Transfer the image into a traditional ukiyo-e woodblock-print style.",
+      "generation": {
+        "id": "ie-673",
+        "prompt": "Transfer the image into a traditional ukiyo-e woodblock-print style.",
+        "source": "data/imgedit/source/style/000278574.jpg",
+        "arm": "direct",
+        "route": "i2i"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 4.67,
+          "ratings": {
+            "Style Fidelity": 5,
+            "Content Preservation": 4,
+            "Rendering Quality": 5
+          },
+          "raw": "Brief reasoning: Crisp ink contours, muted pigments and paper grain unify the print. The chair and accessories survive with slightly altered shadows.\nStyle Fidelity: 5\nContent Preservation: 4\nRendering Quality: 5"
+        },
+        "second": {
+          "score": 4.67,
+          "ratings": {
+            "Style Fidelity": 5,
+            "Content Preservation": 4,
+            "Rendering Quality": 5
+          },
+          "raw": "Brief reasoning: Bold contours, carved textures and muted inks convincingly evoke ukiyo-e. The layout survives with slight chair reshaping and added lettering.\nStyle Fidelity: 5\nContent Preservation: 4\nRendering Quality: 5"
+        }
+      },
+      "pixels": {
+        "psnr": null,
+        "ssim": null,
+        "ssim_masked": null,
+        "reason": "CoCoEdit skips add, extract and style"
+      }
+    },
+    {
+      "id": "ie-673",
+      "arm": "guided",
+      "sha256": "8ecff360aa3e13e58dc6c9df4656c5c2baed64c4d4c7a2e1153986d178aa5f2b",
+      "inputs": {
+        "before.jpg": "080917d41b08111af385925a3d445643b75af877b3a77510cff5ba70a615ffda",
+        "after.png": "8ecff360aa3e13e58dc6c9df4656c5c2baed64c4d4c7a2e1153986d178aa5f2b",
+        "rubric.txt": "624b4bc56432df3958a8d9a7a89d96b8aeb78443d02010ad403ce3fda6ec1b62"
+      },
+      "label": "s13",
+      "category": "style",
+      "original_prompt": "Transfer the image into a traditional ukiyo-e woodblock-print style.",
+      "generation": {
+        "id": "ie-673",
+        "prompt": "Transfer the image into a traditional ukiyo-e woodblock-print style.\nUse the supplied interior photo as the only canvas. Re-render the whole composition as a traditional Japanese ukiyo-e woodblock print with flowing carved key lines, flat layered pigments, restrained bokashi gradations and fine washi texture. Preserve the sage-green channel-tufted armchair, its carved brown frame and individual folds, the cropped table at left with two slender candles and flowers, patterned wallpaper, baseboard and wooden floor. Keep the same square crop, perspective, proportions, object placement and diagonal patches of window light. Carry the print treatment consistently across all surfaces without adding text, seals, borders or new objects.",
+        "arm": "guided",
+        "route": "perception+i2i",
+        "source": "data/imgedit/source/style/000278574.jpg",
+        "plan": "全图转换为浮世绘木版画风格，保持绿色扶手椅、左侧边桌与两支蜡烛、花、墙纸、地板、光影位置及画幅。"
+      },
+      "size": [
+        1254,
+        1254
+      ],
+      "judgments": {
+        "primary": {
+          "score": 5.0,
+          "ratings": {
+            "Style Fidelity": 5,
+            "Content Preservation": 5,
+            "Rendering Quality": 5
+          },
+          "raw": "Brief reasoning: Precise outlines, restrained colors and textured shading evoke ukiyo-e throughout. Furniture, flowers, candles and diagonal sunlight retain their positions.\nStyle Fidelity: 5\nContent Preservation: 5\nRendering Quality: 5"
+        },
+        "second": {
+          "score": 5.0,
+          "ratings": {
+            "Style Fidelity": 5,
+            "Content Preservation": 5,
+            "Rendering Quality": 5
+          },
+          "raw": "Brief reasoning: Crisp ink contours, muted pigments and textured shading evoke ukiyo-e throughout. Chair, candles, flowers and angled sunlight retain their placement.\nStyle Fidelity: 5\nContent Preservation: 5\nRendering Quality: 5"
+        }
+      },
+      "pixels": {
+        "psnr": null,
+        "ssim": null,
+        "ssim_masked": null,
+        "reason": "CoCoEdit skips add, extract and style"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "case": "ge-041",
+  "protocol": "One post-hoc trial excluded from mini32. Same built-in image tool and exact prompt, margin.png replaces the original draft. Two new anonymous Codex reviews.",
+  "prompt": "A photo of three clocks on the left and one cats on the right\nUse the attached sketch as a layout guide. Three separate wall clocks grouped to the left, one real cat sitting to their right. Create one coherent natural photograph with real objects, materials and lighting, without illustration styling.",
+  "hashes": {
+    "extra.png": "130acd02d8ac545f28176b67c6d6dad1b5471ef284b71abba46b5644f4447020",
+    "flat.png": "6d6c7e540cf41edfea454892ab9b82da6907a374d868fe41838be11186fdcc83",
+    "input.png": "378dd7928967325e42450f37c50668f6740130a8a359a07318563e748f3f8e38",
+    "margin.png": "6ea35912c96d22a15109247cff058081097917812f4d499107843c1b7b80ba80",
+    "upstream.png": "d1726e87e3dea268e52f7148b55f0c21b2d575ed7327fb9e6c93c63773f39ded"
+  },
+  "geometry": {
+    "input": {
+      "viewBox": "0 0 1024 768",
+      "clocks": [
+        {
+          "cx": 179,
+          "right": 316.5
+        },
+        {
+          "cx": 480,
+          "right": 617.5
+        },
+        {
+          "cx": 303,
+          "right": 448.5
+        }
+      ],
+      "left_centers": 3,
+      "left_discs": 2
+    },
+    "upstream": {
+      "viewBox": "-178 -178 1202 1013",
+      "clocks": [
+        {
+          "cx": 327.01283264160156,
+          "right": 431.2576446683833
+        },
+        {
+          "cx": 555.2142181396484,
+          "right": 659.4590301664301
+        },
+        {
+          "cx": 421.022705078125,
+          "right": 531.3326873929926
+        }
+      ],
+      "left_centers": 2,
+      "left_discs": 1
+    },
+    "flat": {
+      "viewBox": "0 0 1024 835",
+      "clocks": [
+        {
+          "cx": 205.71976470947266,
+          "right": 332.1868312173261
+        },
+        {
+          "cx": 482.5676727294922,
+          "right": 609.0347392373457
+        },
+        {
+          "cx": 319.7700500488281,
+          "right": 453.59519455961123
+        }
+      ],
+      "left_centers": 3,
+      "left_discs": 2
+    },
+    "margin": {
+      "viewBox": "-8 0 1032 835",
+      "clocks": [
+        {
+          "cx": 166.1700668334961,
+          "right": 265.04432175687685
+        },
+        {
+          "cx": 393.35089111328125,
+          "right": 492.2251384072675
+        },
+        {
+          "cx": 283.8993911743164,
+          "right": 390.13172410062685
+        }
+      ],
+      "left_centers": 3,
+      "left_discs": 3
+    }
+  },
+  "inputs": {
+    "after.jpg": "7842ff9eb99c9801f83bbefbd365de0baf267415b6a3e2dfd6e9ce105c07f79d",
+    "rubric.txt": "74ca46e97f694bac0b8469d18f7729a141ed64743ce226a02c71d4726a7e3edc"
+  },
+  "reviews": [
+    {
+      "correct": 1,
+      "reason": "Exactly three wall clocks are entirely on the left half of the image, and one orange tabby cat sits on the right. The scene is coherent and photo-like, with consistent lighting and shadows."
+    },
+    {
+      "correct": 1,
+      "reason": "Exactly three wall clocks are fully within the left half of the image, and one orange tabby cat sits on the right. The image depicts a single coherent, photo-like scene."
+    }
+  ]
+}
