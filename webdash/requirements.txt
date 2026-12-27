@@ -1,0 +1,4 @@
+Pillow==13.0.0
+Markdown==3.11.5
+beautifulsoup4==4.15.0
+playwright==1.66.1

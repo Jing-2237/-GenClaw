@@ -1,8 +1,10 @@
 # 70 题四组文生图实验交接
 
+**[看 70 题四组对照](https://jing-2237.github.io/-GenClaw/geneval/)** · [只看 14 道日常题](https://jing-2237.github.io/-GenClaw/geneval/#daily) · [下载网页评分 CSV](https://jing-2237.github.io/-GenClaw/geneval/scores.csv)
+
 这轮实验把“改写一次提示”和“先画布局”拆成两条路径，进一步观察对草图做几何检查有没有帮助。上一轮 GenEval++ 七题里，时钟中心在渲染后移到中线另一侧。因此检查以浏览器最终画布为准。上次的七道题未入样。
 
-先读[实验协议](../gen70/protocol.md)，再看[全题单](../gen70/cases.json)、[四组实际请求文本](../gen70/prompts.json)与[生成程序](../gen70/drafts.py)。本次的题目抽样、原始元数据核验、草图渲染、自动检查、匿名化、统计和报告生成都可离线复核。原始成片和交互页面随实验包单独交付，不将大批二进制原片提交到代码仓库。
+先读[实验协议](../gen70/protocol.md)，再看[全题单](../gen70/cases.json)、[四组实际请求文本](../gen70/prompts.json)与[生成程序](../gen70/drafts.py)。本次的题目抽样、原始元数据核验、草图渲染、自动检查、匿名化、统计和报告生成都可离线复核。完整实验包保留原始 PNG 与交互页面。网页上的 280 张成片使用原尺寸 WebP，网页 CSV 同时列出评分原图与展示文件的 SHA-256。
 
 ## 主要结果
 

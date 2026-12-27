@@ -1,12 +1,22 @@
 # GenClaw · 图像生成与真实照片编辑的小规模复现
 
+## 在线看板
+
+| 实验 | 逐题查看 | 数据 |
+| --- | --- | --- |
+| [Mind-Bench 地图生图 · 10 题](https://jing-2237.github.io/-GenClaw/mindbench/) | 地图红箭头、实景参考与来源、生成图、视角判断和三项评分 | [主评](https://jing-2237.github.io/-GenClaw/mindbench/scores.csv) · [复评](https://jing-2237.github.io/-GenClaw/mindbench/repeat.csv) |
+| [GenEval++ 四组文生图 · 70 题](https://jing-2237.github.io/-GenClaw/geneval/) | 原始与实际提示词、SVG 草图、四组成片和逐图理由，可单看[日常题](https://jing-2237.github.io/-GenClaw/geneval/#daily) | [280 张评分](https://jing-2237.github.io/-GenClaw/geneval/scores.csv) |
+| [ImgEdit 照片编辑 · 60 对](https://jing-2237.github.io/-GenClaw/) | 原图、直接编辑、代码分层编辑、局部素材、掩码和两轮评分 | [配对评分](https://jing-2237.github.io/-GenClaw/scores.csv) |
+
+三项均为替代模型实验，评分规则各异。文生图网页大图为同分辨率 WebP，评分沿用原始 PNG 的记录。[看板发布与离线查看](webdash/README.md)
+
+## 结果与复现
+
 **[Mind-Bench 地图到实景 · 10 题](docs/mind10.md)**　按地图红箭头定位，检索真实照片后生成。9 张图可辨认目标地点，2 张满足完整清单，30 条检查项通过 19 条。采用内置图像工具和两轮 Codex 评审。见[逐题分析](mind10/analysis.md)与[实景参考来源](mind10/refs.json)。
 
 **[GenEval++ 文生图 · 70 题、四组、280 张成片](docs/gen70.md)**　同题比较，原始指令通过 55/70，改写文字通过 69/70，初始草图和几何检查后草图均通过 45/70。使用替代图像后端和 Codex 匿名评审。详见[配对结果](gen70/analysis.md)、[逐图分数和理由](gen70/scores.csv)、[实验协议](gen70/protocol.md)。
 
 **[扩样验证 · 42 张新图，合计 60 对](docs/extend.md)**　新增三类各 14 对。代码组主评 3.69，直接组 3.43，差值 95% 区间 [−0.04, +0.55]，尚不能确认整体编辑优势。保留区 PSNR 在 41/42 对提高，中位数 +6.23 dB。另做 42 对固定素材的掩码控制。见[事先固定的方案](extend/protocol.md)、[分层程序](extend/edits.jsonl)、[逐项评分](extend/results.json)和[配对统计](extend/stats.json)。
-
-**[打开 60 组照片编辑对比看板](https://jing-2237.github.io/-GenClaw/)**　并排查看原图、直接编辑和代码分层编辑。可按改色、移除、替换和主评胜负筛选，点图查看原尺寸结果、补绘素材与掩码。每题附两轮评分和评语。[下载逐题评分 CSV](https://jing-2237.github.io/-GenClaw/scores.csv)
 
 **[18 张摄影风格图的配对编辑对照](docs/photos.md)**　沿用上次展示的原图，重新生成 18 张直接编辑和 18 份局部素材，逐题执行代码合成。主评 3.32 → 3.67，代码组 10 胜、3 平、5 负，保留区 PSNR 20.49 → 30.59 dB。改色收益较明显，移除任务双方各胜 4 题。这是使用替代模型的独立实验。可查看[图层代码与提示](photos/edits.jsonl)、[两轮评语与指标](photos/results.json)、[对照页生成器](photos/gallery.py)。
 

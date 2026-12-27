@@ -1,0 +1,27 @@
+#gc-suite{background:#fff;color:#142e30;border-bottom:1px solid #d0dedc;font:600 15px/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+#gc-suite .gc-inner{display:flex;align-items:center;gap:clamp(18px,3vw,48px);margin:auto;width:min(1320px,95vw)}
+#gc-suite .gc-brand,#gc-suite .gc-repo,#gc-suite .gc-tabs,#gc-suite .gc-tabs a{display:flex;align-items:center}
+#gc-suite .gc-brand{gap:10px;font-size:18px;letter-spacing:-.5px;white-space:nowrap}
+#gc-suite .gc-brand svg{width:30px;height:30px}
+#gc-suite .gc-tabs{gap:clamp(3px,1.5vw,26px)}
+#gc-suite a{color:#476063;text-decoration:none;font:inherit;white-space:nowrap}
+#gc-suite .gc-tabs a{gap:8px;padding:0 10px;height:62px;box-shadow:inset 0 -3px transparent}
+#gc-suite .gc-tabs span{display:inline-block;border-radius:6px;padding:2px 5px;color:#4a6262;background:#edf2f2;font:600 12px/1.35 Consolas,monospace}
+#gc-suite a:hover,#gc-suite .gc-tabs [aria-current]{color:#00665b}
+#gc-suite .gc-tabs [aria-current]{box-shadow:inset 0 -3px #007467}
+#gc-suite .gc-tabs [aria-current] span{color:#005b51;background:#d9f1e9}
+#gc-suite a:focus-visible{outline:3px solid #d49933;outline-offset:-3px}
+#gc-suite .gc-repo{margin-left:auto;font-size:14px;gap:6px}
+#gc-suite .gc-repo svg{width:16px;height:16px}
+@media(max-width:780px){
+ #gc-suite .gc-inner{flex-wrap:wrap;gap:0;width:94vw;padding-top:12px}
+ #gc-suite .gc-brand{font-size:16px;gap:7px}
+ #gc-suite .gc-brand svg{width:24px;height:24px}
+ #gc-suite .gc-tabs{order:3;justify-content:space-between;flex:0 0 100%;font-size:14px}
+ #gc-suite .gc-tabs a{padding:0 3px;gap:5px;height:48px}
+}
+@media(max-width:370px){
+ #gc-suite .gc-tabs a{padding:0;gap:3px;font-size:13px}
+ #gc-suite .gc-tabs span{padding:1px 3px;font-size:11px}
+}
+@media print{#gc-suite{display:none}}

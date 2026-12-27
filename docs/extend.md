@@ -1,6 +1,6 @@
 # 扩样验证 · 42 张新图与合计 60 对结果
 
-**[打开交互看板](https://jing-2237.github.io/-GenClaw/)** · [下载 60 对评分 CSV](https://jing-2237.github.io/-GenClaw/scores.csv) · [下载离线看板 ZIP，约 500 MB](https://github.com/Jing-2237/-GenClaw/archive/refs/heads/gh-pages.zip)
+**[打开交互看板](https://jing-2237.github.io/-GenClaw/)** · [下载 60 对评分 CSV](https://jing-2237.github.io/-GenClaw/scores.csv) · [下载三项评测的离线看板 ZIP](https://github.com/Jing-2237/-GenClaw/archive/refs/heads/gh-pages.zip)
 
 看板默认显示合并的 60 对。要核对下表，请切换到“新增 42 对”。点击任一缩略图可查看评测时的原文件，用左右方向键切换原图、两种编辑结果、补绘素材和两种掩码。离线使用时，完整解压后打开 `index.html`，保留同级图片目录和 `scores.csv`。
 

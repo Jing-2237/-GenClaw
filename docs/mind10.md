@@ -1,5 +1,7 @@
 # 从地图到真实地点图像 · 10 题交接
 
+**[打开地图到实景看板](https://jing-2237.github.io/-GenClaw/mindbench/)** · [主评 CSV](https://jing-2237.github.io/-GenClaw/mindbench/scores.csv) · [复评 CSV](https://jing-2237.github.io/-GenClaw/mindbench/repeat.csv)
+
 这一轮研究地点识别、检索与视角还原。10 道题来自 [Mind-Brush 地图子集](https://huggingface.co/datasets/PicoTrex/Mind-Brush/tree/233808bf7ee79cf9024c8448a5a34a5e68139608/7_Map-to-View)。先读[方法与局限](../mind10/protocol.md)、[逐题结果](../mind10/analysis.md)、[主评](../mind10/scores.csv)、[复评](../mind10/repeat.csv)和[实景照片署名](../mind10/refs.json)。完整地图及原始成片在单独的 MindBench-10.zip，解压后从 index.html 进入。
 
 **主评和独立复评都通过了 2/10 题，共满足 19/30 项。** 9 张图能认出目标地点。仅巨石阵和卢浮宫满足各自的三项要求。这个结果适用于这批抽样、检索和替代模型。没有测试纯文本对照或 SVG。地图带地名标签，不能把第一项理解成通用地理定位准确率。
