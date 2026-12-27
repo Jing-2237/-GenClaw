@@ -1,0 +1,1855 @@
+[
+  {
+    "id": "ge-005",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a blue umbrella, a yellow cat, and an orange wine glass",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "umbrella",
+          "count": 1,
+          "color": "blue"
+        },
+        {
+          "class": "cat",
+          "count": 1,
+          "color": "yellow"
+        },
+        {
+          "class": "wine glass",
+          "count": 1,
+          "color": "orange"
+        }
+      ],
+      "prompt": "A photo of a blue umbrella, a yellow cat, and an orange wine glass",
+      "line": 5,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-006",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a blue boat, a green broccoli, and a red baseball glove",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "boat",
+          "count": 1,
+          "color": "blue"
+        },
+        {
+          "class": "broccoli",
+          "count": 1,
+          "color": "green"
+        },
+        {
+          "class": "baseball glove",
+          "count": 1,
+          "color": "red"
+        }
+      ],
+      "prompt": "A photo of a blue boat, a green broccoli, and a red baseball glove",
+      "line": 6,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-009",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a purple chair, a blue bottle, and a white vase",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "chair",
+          "count": 1,
+          "color": "purple"
+        },
+        {
+          "class": "bottle",
+          "count": 1,
+          "color": "blue"
+        },
+        {
+          "class": "vase",
+          "count": 1,
+          "color": "white"
+        }
+      ],
+      "prompt": "A photo of a purple chair, a blue bottle, and a white vase",
+      "line": 9,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-012",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a brown wine glass, a blue microwave, and a pink cup",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "wine glass",
+          "count": 1,
+          "color": "brown"
+        },
+        {
+          "class": "microwave",
+          "count": 1,
+          "color": "blue"
+        },
+        {
+          "class": "cup",
+          "count": 1,
+          "color": "pink"
+        }
+      ],
+      "prompt": "A photo of a brown wine glass, a blue microwave, and a pink cup",
+      "line": 12,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-014",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a red suitcase, a pink traffic light, and a yellow orange",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "suitcase",
+          "count": 1,
+          "color": "red"
+        },
+        {
+          "class": "traffic light",
+          "count": 1,
+          "color": "pink"
+        },
+        {
+          "class": "orange",
+          "count": 1,
+          "color": "yellow"
+        }
+      ],
+      "prompt": "A photo of a red suitcase, a pink traffic light, and a yellow orange",
+      "line": 14,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-015",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a brown baseball glove, a black elephant, and a white bowl",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "baseball glove",
+          "count": 1,
+          "color": "brown"
+        },
+        {
+          "class": "elephant",
+          "count": 1,
+          "color": "black"
+        },
+        {
+          "class": "bowl",
+          "count": 1,
+          "color": "white"
+        }
+      ],
+      "prompt": "A photo of a brown baseball glove, a black elephant, and a white bowl",
+      "line": 15,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-021",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a white bench, a yellow stop sign, and a pink tie",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "bench",
+          "count": 1,
+          "color": "white"
+        },
+        {
+          "class": "stop sign",
+          "count": 1,
+          "color": "yellow"
+        },
+        {
+          "class": "tie",
+          "count": 1,
+          "color": "pink"
+        }
+      ],
+      "prompt": "A photo of a white bench, a yellow stop sign, and a pink tie",
+      "line": 21,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-027",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a blue sink, a pink bottle, and a black computer mouse",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "sink",
+          "count": 1,
+          "color": "blue"
+        },
+        {
+          "class": "bottle",
+          "count": 1,
+          "color": "pink"
+        },
+        {
+          "class": "computer mouse",
+          "count": 1,
+          "color": "black"
+        }
+      ],
+      "prompt": "A photo of a blue sink, a pink bottle, and a black computer mouse",
+      "line": 27,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-029",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a white oven, a blue giraffe, and a brown cat",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "oven",
+          "count": 1,
+          "color": "white"
+        },
+        {
+          "class": "giraffe",
+          "count": 1,
+          "color": "blue"
+        },
+        {
+          "class": "cat",
+          "count": 1,
+          "color": "brown"
+        }
+      ],
+      "prompt": "A photo of a white oven, a blue giraffe, and a brown cat",
+      "line": 29,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-035",
+    "bench": "genevalpp",
+    "category": "color_attr",
+    "prompt": "A photo of a brown tv, a black teddy bear, a purple sports ball, and a yellow chair",
+    "source": null,
+    "meta": {
+      "tag": "color_attr",
+      "include": [
+        {
+          "class": "tv",
+          "count": 1,
+          "color": "brown"
+        },
+        {
+          "class": "teddy bear",
+          "count": 1,
+          "color": "black"
+        },
+        {
+          "class": "sports ball",
+          "count": 1,
+          "color": "purple"
+        },
+        {
+          "class": "chair",
+          "count": 1,
+          "color": "yellow"
+        }
+      ],
+      "prompt": "A photo of a brown tv, a black teddy bear, a purple sports ball, and a yellow chair",
+      "line": 35,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-042",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of two baseball gloves on the above and three cows on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "baseball glove",
+          "count": 2,
+          "region": "above"
+        },
+        {
+          "class": "cow",
+          "count": 3,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of two baseball gloves on the above and three cows on the below",
+      "line": 42,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-044",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of one suitcases on the left and one handbags on the right",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "suitcase",
+          "count": 1,
+          "region": "left"
+        },
+        {
+          "class": "handbag",
+          "count": 1,
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of one suitcases on the left and one handbags on the right",
+      "line": 44,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-048",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of three chairs on the above and three airplanes on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "chair",
+          "count": 3,
+          "region": "above"
+        },
+        {
+          "class": "airplane",
+          "count": 3,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of three chairs on the above and three airplanes on the below",
+      "line": 48,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-067",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of three zebras on the above and two apples on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "zebra",
+          "count": 3,
+          "region": "above"
+        },
+        {
+          "class": "apple",
+          "count": 2,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of three zebras on the above and two apples on the below",
+      "line": 67,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-068",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of three sports balls on the left and two oranges on the right",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "sports ball",
+          "count": 3,
+          "region": "left"
+        },
+        {
+          "class": "orange",
+          "count": 2,
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of three sports balls on the left and two oranges on the right",
+      "line": 68,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-070",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of two bottles on the left and two cows on the right",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "bottle",
+          "count": 2,
+          "region": "left"
+        },
+        {
+          "class": "cow",
+          "count": 2,
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of two bottles on the left and two cows on the right",
+      "line": 70,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-071",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of one carrots on the above and one books on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "carrot",
+          "count": 1,
+          "region": "above"
+        },
+        {
+          "class": "book",
+          "count": 1,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of one carrots on the above and one books on the below",
+      "line": 71,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-077",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of two broccolis on the above and two surfboards on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "broccoli",
+          "count": 2,
+          "region": "above"
+        },
+        {
+          "class": "surfboard",
+          "count": 2,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of two broccolis on the above and two surfboards on the below",
+      "line": 77,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-079",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of two boats on the above and two skises on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "boat",
+          "count": 2,
+          "region": "above"
+        },
+        {
+          "class": "skis",
+          "count": 2,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of two boats on the above and two skises on the below",
+      "line": 79,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-080",
+    "bench": "genevalpp",
+    "category": "spatial_count_attr",
+    "prompt": "A photo of one toothbrushs on the above and three benchs on the below",
+    "source": null,
+    "meta": {
+      "tag": "spatial_count_attr",
+      "include": [
+        {
+          "class": "toothbrush",
+          "count": 1,
+          "region": "above"
+        },
+        {
+          "class": "bench",
+          "count": 3,
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of one toothbrushs on the above and three benchs on the below",
+      "line": 80,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-086",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of red handbag on the above and pink sandwich on the below",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "handbag",
+          "count": 1,
+          "color": "red",
+          "region": "above"
+        },
+        {
+          "class": "sandwich",
+          "count": 1,
+          "color": "pink",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of red handbag on the above and pink sandwich on the below",
+      "line": 86,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-087",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of red frisbee on the left and orange knife on the right",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "frisbee",
+          "count": 1,
+          "color": "red",
+          "region": "left"
+        },
+        {
+          "class": "knife",
+          "count": 1,
+          "color": "orange",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of red frisbee on the left and orange knife on the right",
+      "line": 87,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-089",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of brown computer mouse on the left and purple sports ball on the right",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "computer mouse",
+          "count": 1,
+          "color": "brown",
+          "region": "left"
+        },
+        {
+          "class": "sports ball",
+          "count": 1,
+          "color": "purple",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of brown computer mouse on the left and purple sports ball on the right",
+      "line": 89,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-090",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of green chair on the left and brown computer mouse on the right",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "chair",
+          "count": 1,
+          "color": "green",
+          "region": "left"
+        },
+        {
+          "class": "computer mouse",
+          "count": 1,
+          "color": "brown",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of green chair on the left and brown computer mouse on the right",
+      "line": 90,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-092",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of green clock on the left and purple dining table on the right",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "clock",
+          "count": 1,
+          "color": "green",
+          "region": "left"
+        },
+        {
+          "class": "dining table",
+          "count": 1,
+          "color": "purple",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of green clock on the left and purple dining table on the right",
+      "line": 92,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-093",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of purple cat on the above and blue snowboard on the below",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "cat",
+          "count": 1,
+          "color": "purple",
+          "region": "above"
+        },
+        {
+          "class": "snowboard",
+          "count": 1,
+          "color": "blue",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of purple cat on the above and blue snowboard on the below",
+      "line": 93,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-113",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of yellow spoon on the above and brown skateboard on the below",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "spoon",
+          "count": 1,
+          "color": "yellow",
+          "region": "above"
+        },
+        {
+          "class": "skateboard",
+          "count": 1,
+          "color": "brown",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of yellow spoon on the above and brown skateboard on the below",
+      "line": 113,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-115",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of white toilet on the above and orange cat on the below",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "toilet",
+          "count": 1,
+          "color": "white",
+          "region": "above"
+        },
+        {
+          "class": "cat",
+          "count": 1,
+          "color": "orange",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of white toilet on the above and orange cat on the below",
+      "line": 115,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-117",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of yellow cup on the above and orange hot dog on the below",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "cup",
+          "count": 1,
+          "color": "yellow",
+          "region": "above"
+        },
+        {
+          "class": "hot dog",
+          "count": 1,
+          "color": "orange",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of yellow cup on the above and orange hot dog on the below",
+      "line": 117,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-120",
+    "bench": "genevalpp",
+    "category": "color_spatial_attr",
+    "prompt": "A photo of pink horse on the left and orange teddy bear on the right",
+    "source": null,
+    "meta": {
+      "tag": "color_spatial_attr",
+      "include": [
+        {
+          "class": "horse",
+          "count": 1,
+          "color": "pink",
+          "region": "left"
+        },
+        {
+          "class": "teddy bear",
+          "count": 1,
+          "color": "orange",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of pink horse on the left and orange teddy bear on the right",
+      "line": 120,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-122",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of two orange clocks and one red skises",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "clock",
+          "count": 2,
+          "color": "orange"
+        },
+        {
+          "class": "skis",
+          "count": 1,
+          "color": "red"
+        }
+      ],
+      "prompt": "A photo of two orange clocks and one red skises",
+      "line": 122,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-126",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of three blue wine glasses and one black frisbees",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "wine glass",
+          "count": 3,
+          "color": "blue"
+        },
+        {
+          "class": "frisbee",
+          "count": 1,
+          "color": "black"
+        }
+      ],
+      "prompt": "A photo of three blue wine glasses and one black frisbees",
+      "line": 126,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-129",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of three orange apples and one green bowls",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "apple",
+          "count": 3,
+          "color": "orange"
+        },
+        {
+          "class": "bowl",
+          "count": 1,
+          "color": "green"
+        }
+      ],
+      "prompt": "A photo of three orange apples and one green bowls",
+      "line": 129,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-130",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of one green dogs and one white umbrellas",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "dog",
+          "count": 1,
+          "color": "green"
+        },
+        {
+          "class": "umbrella",
+          "count": 1,
+          "color": "white"
+        }
+      ],
+      "prompt": "A photo of one green dogs and one white umbrellas",
+      "line": 130,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-131",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of three green motorcycles and one orange horses",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "motorcycle",
+          "count": 3,
+          "color": "green"
+        },
+        {
+          "class": "horse",
+          "count": 1,
+          "color": "orange"
+        }
+      ],
+      "prompt": "A photo of three green motorcycles and one orange horses",
+      "line": 131,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-136",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of two orange spoons and two yellow cakes",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "spoon",
+          "count": 2,
+          "color": "orange"
+        },
+        {
+          "class": "cake",
+          "count": 2,
+          "color": "yellow"
+        }
+      ],
+      "prompt": "A photo of two orange spoons and two yellow cakes",
+      "line": 136,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-140",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of one purple tvs and two orange books",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "tv",
+          "count": 1,
+          "color": "purple"
+        },
+        {
+          "class": "book",
+          "count": 2,
+          "color": "orange"
+        }
+      ],
+      "prompt": "A photo of one purple tvs and two orange books",
+      "line": 140,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-156",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of two blue sheeps and one brown skises",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "sheep",
+          "count": 2,
+          "color": "blue"
+        },
+        {
+          "class": "skis",
+          "count": 1,
+          "color": "brown"
+        }
+      ],
+      "prompt": "A photo of two blue sheeps and one brown skises",
+      "line": 156,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-157",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of two purple oranges and two green bananas",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "orange",
+          "count": 2,
+          "color": "purple"
+        },
+        {
+          "class": "banana",
+          "count": 2,
+          "color": "green"
+        }
+      ],
+      "prompt": "A photo of two purple oranges and two green bananas",
+      "line": 157,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-158",
+    "bench": "genevalpp",
+    "category": "color_count_attr",
+    "prompt": "A photo of two brown toasters and one red kites",
+    "source": null,
+    "meta": {
+      "tag": "color_count_attr",
+      "include": [
+        {
+          "class": "toaster",
+          "count": 2,
+          "color": "brown"
+        },
+        {
+          "class": "kite",
+          "count": 1,
+          "color": "red"
+        }
+      ],
+      "prompt": "A photo of two brown toasters and one red kites",
+      "line": 158,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-164",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of one wine glass, two tv remotes, and three suitcases",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "wine glass",
+          "count": 1
+        },
+        {
+          "class": "tv remote",
+          "count": 2
+        },
+        {
+          "class": "suitcase",
+          "count": 3
+        }
+      ],
+      "prompt": "A photo of one wine glass, two tv remotes, and three suitcases",
+      "line": 164,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-166",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of one suitcase, three elephants, and one cat",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "suitcase",
+          "count": 1
+        },
+        {
+          "class": "elephant",
+          "count": 3
+        },
+        {
+          "class": "cat",
+          "count": 1
+        }
+      ],
+      "prompt": "A photo of one suitcase, three elephants, and one cat",
+      "line": 166,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-170",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of three couchs and two cakes",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "couch",
+          "count": 3
+        },
+        {
+          "class": "cake",
+          "count": 2
+        }
+      ],
+      "prompt": "A photo of three couchs and two cakes",
+      "line": 170,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-175",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of one bed, two couchs, and one frisbee",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "bed",
+          "count": 1
+        },
+        {
+          "class": "couch",
+          "count": 2
+        },
+        {
+          "class": "frisbee",
+          "count": 1
+        }
+      ],
+      "prompt": "A photo of one bed, two couchs, and one frisbee",
+      "line": 175,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-179",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of two benchs, two books, and three zebras",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "bench",
+          "count": 2
+        },
+        {
+          "class": "book",
+          "count": 2
+        },
+        {
+          "class": "zebra",
+          "count": 3
+        }
+      ],
+      "prompt": "A photo of two benchs, two books, and three zebras",
+      "line": 179,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-184",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of one backpack, two sinks, and two cows",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "backpack",
+          "count": 1
+        },
+        {
+          "class": "sink",
+          "count": 2
+        },
+        {
+          "class": "cow",
+          "count": 2
+        }
+      ],
+      "prompt": "A photo of one backpack, two sinks, and two cows",
+      "line": 184,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-189",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of three cups and two scissorses",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "cup",
+          "count": 3
+        },
+        {
+          "class": "scissors",
+          "count": 2
+        }
+      ],
+      "prompt": "A photo of three cups and two scissorses",
+      "line": 189,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-193",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of three sheeps, three skateboards, and three handbags",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "sheep",
+          "count": 3
+        },
+        {
+          "class": "skateboard",
+          "count": 3
+        },
+        {
+          "class": "handbag",
+          "count": 3
+        }
+      ],
+      "prompt": "A photo of three sheeps, three skateboards, and three handbags",
+      "line": 193,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-194",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of three ovens and three dogs",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "oven",
+          "count": 3
+        },
+        {
+          "class": "dog",
+          "count": 3
+        }
+      ],
+      "prompt": "A photo of three ovens and three dogs",
+      "line": 194,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-200",
+    "bench": "genevalpp",
+    "category": "multi_object_count_attr",
+    "prompt": "A photo of two forks, three traffic lights, and one horse",
+    "source": null,
+    "meta": {
+      "tag": "multi_object_count_attr",
+      "include": [
+        {
+          "class": "fork",
+          "count": 2
+        },
+        {
+          "class": "traffic light",
+          "count": 3
+        },
+        {
+          "class": "horse",
+          "count": 1
+        }
+      ],
+      "prompt": "A photo of two forks, three traffic lights, and one horse",
+      "line": 200,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-209",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger potted plant on the left and a smaller tv on the right",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "potted plant",
+          "count": 1,
+          "size": "larger",
+          "region": "left"
+        },
+        {
+          "class": "tv",
+          "count": 1,
+          "size": "smaller",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of a larger potted plant on the left and a smaller tv on the right",
+      "line": 209,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-210",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger toothbrush on the above and a smaller skis on the below",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "toothbrush",
+          "count": 1,
+          "size": "larger",
+          "region": "above"
+        },
+        {
+          "class": "skis",
+          "count": 1,
+          "size": "smaller",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of a larger toothbrush on the above and a smaller skis on the below",
+      "line": 210,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-218",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger cow on the above and a smaller scissors on the below",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "cow",
+          "count": 1,
+          "size": "larger",
+          "region": "above"
+        },
+        {
+          "class": "scissors",
+          "count": 1,
+          "size": "smaller",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of a larger cow on the above and a smaller scissors on the below",
+      "line": 218,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-220",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger clock on the above and a smaller scissors on the below",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "clock",
+          "count": 1,
+          "size": "larger",
+          "region": "above"
+        },
+        {
+          "class": "scissors",
+          "count": 1,
+          "size": "smaller",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of a larger clock on the above and a smaller scissors on the below",
+      "line": 220,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-225",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger microwave on the left and a smaller train on the right",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "microwave",
+          "count": 1,
+          "size": "larger",
+          "region": "left"
+        },
+        {
+          "class": "train",
+          "count": 1,
+          "size": "smaller",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of a larger microwave on the left and a smaller train on the right",
+      "line": 225,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-230",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger frisbee on the left and a smaller truck on the right",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "frisbee",
+          "count": 1,
+          "size": "larger",
+          "region": "left"
+        },
+        {
+          "class": "truck",
+          "count": 1,
+          "size": "smaller",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of a larger frisbee on the left and a smaller truck on the right",
+      "line": 230,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-232",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger cake on the left and a smaller sink on the right",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "cake",
+          "count": 1,
+          "size": "larger",
+          "region": "left"
+        },
+        {
+          "class": "sink",
+          "count": 1,
+          "size": "smaller",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of a larger cake on the left and a smaller sink on the right",
+      "line": 232,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-235",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger snowboard on the above and a smaller zebra on the below",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "snowboard",
+          "count": 1,
+          "size": "larger",
+          "region": "above"
+        },
+        {
+          "class": "zebra",
+          "count": 1,
+          "size": "smaller",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of a larger snowboard on the above and a smaller zebra on the below",
+      "line": 235,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-237",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger apple on the left and a smaller skis on the right",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "apple",
+          "count": 1,
+          "size": "larger",
+          "region": "left"
+        },
+        {
+          "class": "skis",
+          "count": 1,
+          "size": "smaller",
+          "region": "right"
+        }
+      ],
+      "prompt": "A photo of a larger apple on the left and a smaller skis on the right",
+      "line": 237,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-238",
+    "bench": "genevalpp",
+    "category": "size_spatial_attr",
+    "prompt": "A photo of a larger laptop on the above and a smaller airplane on the below",
+    "source": null,
+    "meta": {
+      "tag": "size_spatial_attr",
+      "include": [
+        {
+          "class": "laptop",
+          "count": 1,
+          "size": "larger",
+          "region": "above"
+        },
+        {
+          "class": "airplane",
+          "count": 1,
+          "size": "smaller",
+          "region": "below"
+        }
+      ],
+      "prompt": "A photo of a larger laptop on the above and a smaller airplane on the below",
+      "line": 238,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-242",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of seven chairs",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "chair",
+          "count": 7
+        }
+      ],
+      "exclude": [
+        {
+          "class": "chair",
+          "count": 8
+        }
+      ],
+      "prompt": "A photo of seven chairs",
+      "line": 242,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-243",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of five cows",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "cow",
+          "count": 5
+        }
+      ],
+      "exclude": [
+        {
+          "class": "cow",
+          "count": 6
+        }
+      ],
+      "prompt": "A photo of five cows",
+      "line": 243,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-247",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of six hair driers",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "hair drier",
+          "count": 6
+        }
+      ],
+      "exclude": [
+        {
+          "class": "hair drier",
+          "count": 7
+        }
+      ],
+      "prompt": "A photo of six hair driers",
+      "line": 247,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-248",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of five surfboards",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "surfboard",
+          "count": 5
+        }
+      ],
+      "exclude": [
+        {
+          "class": "surfboard",
+          "count": 6
+        }
+      ],
+      "prompt": "A photo of five surfboards",
+      "line": 248,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-261",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of five clocks",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "clock",
+          "count": 5
+        }
+      ],
+      "exclude": [
+        {
+          "class": "clock",
+          "count": 6
+        }
+      ],
+      "prompt": "A photo of five clocks",
+      "line": 261,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-262",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of seven sheeps",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "sheep",
+          "count": 7
+        }
+      ],
+      "exclude": [
+        {
+          "class": "sheep",
+          "count": 8
+        }
+      ],
+      "prompt": "A photo of seven sheeps",
+      "line": 262,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-264",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of seven apples",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "apple",
+          "count": 7
+        }
+      ],
+      "exclude": [
+        {
+          "class": "apple",
+          "count": 8
+        }
+      ],
+      "prompt": "A photo of seven apples",
+      "line": 264,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-265",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of seven kites",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "kite",
+          "count": 7
+        }
+      ],
+      "exclude": [
+        {
+          "class": "kite",
+          "count": 8
+        }
+      ],
+      "prompt": "A photo of seven kites",
+      "line": 265,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-277",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of five cats",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "cat",
+          "count": 5
+        }
+      ],
+      "exclude": [
+        {
+          "class": "cat",
+          "count": 6
+        }
+      ],
+      "prompt": "A photo of five cats",
+      "line": 277,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  },
+  {
+    "id": "ge-280",
+    "bench": "genevalpp",
+    "category": "counting",
+    "prompt": "A photo of five hot dogs",
+    "source": null,
+    "meta": {
+      "tag": "counting",
+      "include": [
+        {
+          "class": "hot dog",
+          "count": 5
+        }
+      ],
+      "exclude": [
+        {
+          "class": "hot dog",
+          "count": 6
+        }
+      ],
+      "prompt": "A photo of five hot dogs",
+      "line": 280,
+      "revision": "28f36d76558e5f53b9deceda78bf025ef0d0ea24"
+    }
+  }
+]

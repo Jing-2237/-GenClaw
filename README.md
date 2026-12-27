@@ -1,5 +1,7 @@
 # GenClaw · 图像生成与真实照片编辑的小规模复现
 
+**[GenEval++ 文生图 · 70 题、四组、280 张成片](docs/gen70.md)**　同题比较，原始指令通过 55/70，改写文字通过 69/70，初始草图和几何检查后草图均通过 45/70。使用替代图像后端和 Codex 匿名评审。详见[配对结果](gen70/analysis.md)、[逐图分数和理由](gen70/scores.csv)、[实验协议](gen70/protocol.md)。
+
 **[扩样验证 · 42 张新图，合计 60 对](docs/extend.md)**　新增三类各 14 对。代码组主评 3.69，直接组 3.43，差值 95% 区间 [−0.04, +0.55]，尚不能确认整体编辑优势。保留区 PSNR 在 41/42 对提高，中位数 +6.23 dB。另做 42 对固定素材的掩码控制。见[事先固定的方案](extend/protocol.md)、[分层程序](extend/edits.jsonl)、[逐项评分](extend/results.json)和[配对统计](extend/stats.json)。
 
 **[打开 60 组照片编辑对比看板](https://jing-2237.github.io/-GenClaw/)**　并排查看原图、直接编辑和代码分层编辑。可按改色、移除、替换和主评胜负筛选，点图查看原尺寸结果、补绘素材与掩码。每题附两轮评分和评语。[下载逐题评分 CSV](https://jing-2237.github.io/-GenClaw/scores.csv)

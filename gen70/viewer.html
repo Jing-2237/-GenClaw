@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>GenClaw · 70 道生成题对照</title>
+<style>
+:root{--ink:#152c31;--soft:#50666b;--line:#dbe3e3;--teal:#08695e;--green:#007462;--red:#a33c29;--paper:#f1f5f4;--sheet:#fff;--nav:68px}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--nav);scrollbar-gutter:stable}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+:where(button,a,input,select,summary):focus-visible{outline:3px solid #d99518;outline-offset:3px}
+:where(button,select,summary){cursor:pointer}
+:where(button,input,select){background:white;color:inherit;border:1px solid #cfdbda;font:inherit;border-radius:8px;padding:7px 11px;min-width:0;line-height:1.4}
+button:disabled{cursor:default;opacity:.42}
+button:not(:disabled):hover,select:hover{background:#e7f3ef;border-color:#87b4aa}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+main,header,footer,.wrap{width:min(1510px,94%);margin-inline:auto}
+p,h1,h2,h3,figure{margin:0}
+svg{height:1.1em;width:1.1em;vertical-align:-.18em;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+[hidden]{display:none!important}
+.kicker,.code,.num,.label,.metric .fraction{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.kicker,.label{font-size:12px;letter-spacing:.1em}
+header{padding:24px 0 18px}
+.mast,.title,.row,.cap,.meta,.tools,.zoombar,.foot,#pager{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mast,.title,.cap,.zoombar,.foot{justify-content:space-between}
+.kicker{font-weight:650;color:var(--teal);display:flex;gap:10px;align-items:center}
+.brand{display:grid;grid-template-columns:repeat(2,9px);gap:2px;transform:rotate(-10deg);margin-right:3px}
+.brand i{height:9px;background:currentColor;border-radius:2px}
+.brand i:nth-child(2){background:#cd913c}
+.brand i:nth-child(3){background:#5daca0}
+.kicker b{color:#aab9b8;font-weight:400}
+#files{font-size:13px;display:flex;gap:18px;flex-wrap:wrap}
+#files a{font-weight:500}
+.title{align-items:flex-end;margin:16px 0}
+h1{font-size:clamp(25px,2.2vw,36px);line-height:1.35;letter-spacing:-.025em;font-weight:720}
+.sub{margin-top:6px;color:var(--soft);font-size:14px}
+#progress{font-size:14px;color:var(--soft)}
+#progress strong{font-size:22px;color:var(--ink);font-weight:650}
+#progress i{display:inline-block;margin:0 10px;width:1px;background:#c3d0d0;height:.9rem}
+#metrics,.grid,.prompts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.metric{padding:13px 18px;background:#fff;border:1px solid var(--line);border-radius:13px}
+.code{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;color:#fff;background:var(--accent);font-size:15px;font-weight:bold;flex-shrink:0}
+.A{--accent:#4a6573}.B{--accent:#6b52a2}.C{--accent:#2567a3}.D{--accent:#007160}
+.armlabel{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:650;line-height:1.4}
+.rate{display:flex;gap:12px;align-items:baseline;margin:3px auto 4px;color:var(--ink);font-size:clamp(23px,2vw,31px);font-weight:650}
+.fraction{color:var(--soft);font-size:14px;font-weight:400}
+.realism{font-size:13px;color:var(--soft);margin-top:7px;display:block}
+.realism b{color:var(--ink);font-weight:650}
+.track{height:5px;background:#edf1f2;border-radius:9px;overflow:hidden}
+.track i{height:100%;display:block;background:var(--accent);border-radius:9px}
+#base{font-size:13px;line-height:1.6;color:var(--soft);margin-top:8px}
+summary{color:var(--teal);font-weight:600;list-style:none;display:flex;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"";width:.44em;height:.44em;display:inline-block;border:solid currentColor;border-width:0 1.7px 1.7px 0;transform:rotate(-45deg);margin-left:2px;flex-shrink:0}
+details[open]>summary:before{transform:rotate(45deg) translateY(-2px)}
+#method,#matrix{margin-top:10px}
+#method summary,#matrix summary{font-size:14px}
+.matrix{background:white;border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:8px}
+.matrix>p{font-size:13px;color:var(--soft);margin-bottom:7px}
+.matrix-row{display:grid;grid-template-columns:105px repeat(10,minmax(0,1fr));gap:6px;margin-top:6px}
+.matrix-row>strong{font-size:14px;align-self:center}
+.matrix-row button{padding:5px 2px;font:12px Consolas,monospace;line-height:1.2}
+.matrix-row b{display:flex;gap:2px;margin:4px auto 0;justify-content:center}
+.matrix-row i{width:17px;border-radius:3px;font-style:normal;font-weight:600;line-height:1.5}
+.method{background:white;border-radius:12px;padding:18px;margin-top:9px;border:1px solid var(--line);display:grid;gap:26px;grid-template-columns:1.1fr 1fr}
+.method h3{margin-bottom:5px;font-size:16px}
+.method p{font-size:14px;color:var(--soft);margin:0 0 10px;line-height:1.75}
+.method p:last-child{margin:0}
+.table{overflow:auto}
+table{width:100%;font-size:14px;border-collapse:collapse;text-align:right;white-space:nowrap}
+td,th{padding:5px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft)}
+th:first-child,td:first-child{text-align:left}
+.table button,.plain,.link{border:0;background:none;color:var(--teal);padding:0;font-size:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.table small{color:var(--soft);font-size:12px}
+nav{position:sticky;top:0;z-index:2;background:#f7faf9;border-block:1px solid #d3dfdd}
+.tools{padding:10px 0;gap:8px;font-size:14px}
+.tools select{padding-right:5px}
+.tools input{width:222px}
+#dailyToggle{font-weight:650;color:var(--teal);border-color:#80b6ac;background:#e3f4ee;white-space:nowrap}
+#dailyToggle[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+#dailyToggle:hover{box-shadow:0 0 0 2px #8cc9bb6b}
+#dailyNote{margin:15px 0 0;padding:12px 16px;border-radius:9px;background:#e0f2ec;font-size:14px;line-height:1.7}
+#dailyNote strong{color:var(--teal);margin-right:10px}
+#dailyScores{display:flex;gap:4px 16px;flex-wrap:wrap;margin-top:5px}
+#dailyScores b{font-family:Consolas,monospace}
+.tools .tail{display:flex;gap:8px;align-items:center;margin-left:auto}
+.tools .tail button,.zoombar button{min-width:38px;display:grid;place-items:center;min-height:36px}
+#hit{font-size:13px;color:var(--soft);white-space:nowrap}
+#hit b{color:var(--ink)}
+#jump{max-width:120px}
+#cases{padding:18px 0 0}
+article{padding:20px 22px 16px;background:#fff;border-radius:16px;border:1px solid var(--line);box-shadow:0 4px 13px rgba(36,58,55,.025);margin-bottom:20px}
+.meta{gap:10px;align-items:center}
+.meta .num{font-size:14px;font-weight:bold;letter-spacing:.02em;color:var(--teal);text-decoration:none;white-space:nowrap}
+.meta .num:hover{text-decoration:underline}
+.tag,.badge,.change{padding:2px 8px;border-radius:6px;font-size:12px;font-weight:600;white-space:nowrap}
+.tag{color:#4f6565;background:#edf2f1}
+h2{font-size:20px;line-height:1.4;overflow-wrap:anywhere}
+.en{font-size:16px;color:#3c545c;line-height:1.5;margin:6px 0 16px;font-family:"Segoe UI",Arial,sans-serif}
+.cap{gap:5px;margin-bottom:8px}
+.badge{line-height:1.55}
+.yes,.same{background:#e2f4ed;color:var(--green)}
+.no{background:#fcece7;color:var(--red)}
+.pending{background:#eef1f2;color:#54666d}
+.fixed{background:#fff1d9;color:#815112}
+.frame,.empty{width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#f0f3f3;position:relative;display:grid;place-items:center;border:1px solid #e1e7e7;color:var(--soft);padding:0}
+.frame{cursor:zoom-in}
+.frame img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}
+.frame>span{position:absolute;right:6px;bottom:6px;background:#132b34c9;color:white;padding:5px;border-radius:6px;display:grid;place-items:center;opacity:0}
+.frame:hover>span,.frame:focus-visible>span{opacity:1}
+figcaption,.info,.audit blockquote{font-size:14px;color:#42565a;overflow-wrap:anywhere;line-height:1.6}
+figcaption{margin:8px 0 0}
+.drafts{display:grid;grid-template-columns:1fr 1fr 2.05fr;gap:14px;border-top:1px solid var(--line);margin:15px 0 0;padding:15px 0;align-items:start}
+.draft{display:grid;grid-template-columns:minmax(86px,55%) auto;gap:11px;align-items:center}
+.draft .empty{font-size:13px}
+.draft p{font-size:14px;font-weight:650}
+.draft .plain{font-size:13px;margin:6px 0}
+.audit{align-self:center;background:#f5f8f7;border:1px solid #e5edeb;border-radius:10px;padding:10px 14px}
+.audit .row{gap:8px;font-weight:600;font-size:14px;margin-bottom:4px}
+.audit ul{padding-left:20px;margin:4px 0 0}
+.log{font-size:13px;margin:0 0 0 auto;white-space:nowrap}
+.more{border-top:1px solid var(--line);padding:13px 0 0}
+.more summary{font-size:14px}
+.prompts{padding-top:15px}
+.prompt{border-top:3px solid var(--accent);background:#f5f8f8;padding:13px;border-radius:8px}
+.prompt .cap{flex-wrap:wrap}
+.prompt p,.info{white-space:pre-line;overflow-wrap:anywhere}
+.prompt p{font-size:14px;line-height:1.6}
+.copy,.open{font-size:13px;padding:4px 8px;border-radius:6px}
+.open{text-decoration:none}
+details.checks{margin-top:13px;font-size:14px}
+.checks pre{margin-bottom:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0;background:#f1f5f5;border-radius:9px;padding:15px;font:13px/1.65 Consolas,"Liberation Mono",monospace}
+.nothing{text-align:center;padding:55px;color:var(--soft);font-size:16px}
+#pager{justify-content:center;gap:5px;flex-wrap:wrap}
+#pager button{font-size:14px;min-width:36px;padding:7px 9px}
+#pager button[aria-current=page]{background:var(--teal);border-color:var(--teal);color:#fff}
+.foot{font-size:13px;color:var(--soft);padding:22px 0 34px}
+dialog{padding:0;border:0;border-radius:15px;background:#fff;color:var(--ink);max-width:96vw;width:1060px;max-height:96vh;max-height:96dvh;overflow:hidden;box-shadow:0 15px 70px #0c212933}
+dialog::backdrop{background:#0b1c24ba;backdrop-filter:blur(4px)}
+dialog[open]{display:flex;flex-direction:column}
+html:has(dialog[open]){overflow:hidden}
+.zoombar{padding:12px 17px;gap:9px}
+.zoombar strong{flex:1;min-width:110px}
+.zoombar a{font-size:14px}
+#stage{overflow:auto;padding:0 18px 16px}
+#stage pre{margin:0}
+#stage img{width:100%;height:min(64vh,790px);object-fit:contain;background:#f1f4f4;display:block;border-radius:8px}
+#stage img.actual{width:auto;height:auto;max-width:none}
+#stage .info{padding-top:12px}
+#zoom{cursor:zoom-in;overflow:auto;max-height:68vh}
+#zoom:has(.actual){cursor:zoom-out}
+#copyNotice{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);padding:8px 16px;background:#173b3d;border-radius:10px;color:white;z-index:4}
+@media(max-width:1150px){
+ .tools input{width:180px}.tools{gap:6px}.tools .tail{gap:5px}
+ .metric{padding:12px}.armlabel{font-size:14px;gap:6px}
+ .draft{grid-template-columns:1fr;gap:5px}.draft p{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:13px}
+ .draft .plain{margin:0}.draft .frame,.draft .empty{aspect-ratio:1.75}
+ .audit{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+ #metrics,.grid,.prompts,.drafts{gap:10px}
+ .cap{gap:4px}
+ .badge{padding:2px 6px}
+}
+@media(max-width:960px){
+ .matrix-row{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .matrix-row strong{grid-column:1/-1;margin-top:4px}
+ .method{grid-template-columns:1fr;gap:16px}
+ .tools input{flex:1;min-width:138px}
+ .tools .tail{width:100%;justify-content:flex-end}
+ #hit{margin-right:auto}
+ .grid,.prompts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:17px}
+ .drafts{grid-template-columns:1fr 1fr}
+ .draft{grid-template-columns:1fr 1fr;gap:10px}
+ .draft .frame,.draft .empty{aspect-ratio:4/3}
+ .audit{grid-column:1/-1}
+ .title{gap:6px}
+ article{padding:17px}
+}
+@media(max-width:680px){
+ .matrix{padding:9px}.matrix-row{gap:4px}.matrix-row b{gap:1px}.matrix-row i{width:12px}
+ .matrix-row button{font-size:11px}
+ main,header,footer,.wrap{width:94%}
+ header{padding:18px 0 13px}.mast{gap:8px}
+ #files{gap:12px;font-size:12px}
+ .title{margin:12px 0}
+ .sub{font-size:13px}
+ #progress strong{font-size:18px}
+ .metric{padding:10px}.metric .armlabel{font-size:13px}
+ .rate{font-size:21px;gap:8px}.fraction{font-size:12px}
+ #metrics{grid-template-columns:1fr 1fr;gap:8px}
+ #base{font-size:12px}
+ .method{padding:12px}
+ td,th{padding:4px;font-size:12px}
+ .table small{font-size:11px}
+ .tools{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;padding:8px 0}
+ .tools select,.tools input,.tools button{padding:6px 8px;font-size:13px}
+ .tools input{grid-column:2;grid-row:2;width:100%;min-width:0}
+ #dailyToggle{grid-column:1;grid-row:2}
+ #dailyNote{font-size:13px;padding:10px 12px}
+ #dailyScores{gap:3px 10px}
+ #reset{grid-column:3;grid-row:2}
+ #status{grid-column:2/4}
+ .tools .tail{grid-column:1/-1}
+ .tools .tail button{min-width:32px;min-height:31px}
+ .tools #hit{font-size:12px}
+ #cases{padding-top:12px}
+ article{padding:14px 12px;margin-bottom:14px}
+ h2{font-size:18px;flex:1 0 100%}
+ .meta{gap:6px}
+ .en{font-size:14px;margin:6px 0 12px}
+ .armlabel{font-size:13px;gap:5px}
+ .code{width:20px;height:20px;font-size:13px}
+ .badge,.tag,.change{font-size:11px;padding:2px 5px}
+ .cap{margin-bottom:7px}
+ .grid,.prompts,.drafts{gap:14px 9px}
+ figcaption,.info{font-size:13px;margin-top:6px}
+ .drafts{gap:10px}
+ .draft{grid-template-columns:1fr;gap:6px}
+ .audit{padding:10px}
+ .prompts{grid-template-columns:1fr}
+ .prompt{padding:10px}
+ .zoombar{padding:9px 12px;gap:6px}
+ .zoombar strong{width:100%;flex-basis:100%;font-size:14px;order:2}
+ .zoombar :nth-child(2){margin-right:auto}
+ #stage{padding:0 12px 12px}
+ #stage img{height:auto;max-height:63vh}
+ #stage img.actual{max-height:none}
+}
+@media(max-width:455px){
+ .grid .cap{flex-direction:column;align-items:start}
+ .grid .badge{margin-left:0}
+ .tools select{max-width:100%}
+ .log{margin-left:0}
+}
+@media print{
+ nav,#files,#pager,dialog,footer,.copy,.plain,.frame span,#method,summary{display:none!important}
+ body{background:white}
+ article{break-before:page;break-inside:avoid;box-shadow:none}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+</style>
+</head>
+<body id="top">
+<header>
+ <div class="mast">
+   <div class="kicker"><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i></span>GENCLAW <b>/</b> GENEVAL++</div>
+   <div id="files"></div>
+ </div>
+ <div class="title">
+   <div><h1>70 道生成题，四种方法</h1>
+   <p class="sub">从原始提示词到可执行草图，逐题比较对象、数量与空间关系。</p></div>
+   <div id="progress"></div>
+ </div>
+ <div id="metrics"></div>
+ <p id="base"></p>
+ <details id="matrix">
+   <summary>70 道题逐题得分</summary>
+   <div class="matrix">
+     <p>每格下方按 A、B、C、D 排列。1 表示通过，0 表示未通过，短横线表示待评。点击题号查看完整对照。</p>
+     <div id="scoregrid"></div>
+   </div>
+ </details>
+ <details id="method">
+   <summary>七类分数与实验设置</summary>
+   <div class="method">
+     <section class="table" id="table"></section>
+     <section>
+       <h3>如何读分</h3>
+       <p>同一张照片须满足原题的全部约束，且场景自然、连贯，才能得 1 分。对象、颜色、位置、相对大小或计数出错，以及拼贴或插画风格，均记 0 分。写实度为辅助主观分，独立于官方通过判定，范围 1–5 分，越高越接近真实照片。</p>
+       <h3>抽样与对照</h3>
+       <p>从 GenEval++ 七类各 40 题中排除此前已测的每类第一题，以种子 20261226 每类随机抽 10 题。A 使用原文，B 由 Codex 扩写。C 和 D 使用相同引导文字，分别附上初稿和自动检查后的草图。无需修正时两组草图相同，各生成一次。</p>
+       <h3>与论文的差异</h3>
+       <p>本地实验使用内置图像工具，按公开清单由 Codex 匿名评审。论文使用 Claude Opus 4.6 与 Gemini 3.1 Flash Image，原基准使用 GPT-4.1 评分。D 检查渲染后的几何布局，未完整复现论文的多模态审图。小样本与论文全量结果不宜直接排名。</p>
+       <p><a href="https://arxiv.org/html/2605.30248v2#S3.T1" target="_blank" rel="noopener">论文表 1</a>　<a href="https://github.com/yejy53/GenClaw" target="_blank" rel="noopener">上游实现</a>　<a href="https://github.com/yejy53/Echo-4o/blob/28f36d76558e5f53b9deceda78bf025ef0d0ea24/Eval.md" target="_blank" rel="noopener">评分协议</a></p>
+     </section>
+   </div>
+ </details>
+</header>
+<nav aria-label="题目筛选">
+ <div class="tools wrap">
+   <select id="category" aria-label="按类别筛选"><option value="">所有类别</option></select>
+   <select id="status" aria-label="按结果筛选">
+     <option value="">所有结果</option>
+     <option value="diff">四组有分歧</option>
+     <option value="pos">D 通过，A 未通过</option>
+     <option value="neg">A 通过，D 未通过</option>
+     <option value="cd">C 和 D 分数不同</option>
+     <option value="fixed">D 修正了草图</option>
+     <option value="same">D 沿用草图</option>
+     <option value="pass">四组都通过</option>
+     <option value="fail">四组都未通过</option>
+     <option value="ready">四组已评分</option>
+     <option value="images">四张图已齐</option>
+     <option value="pending">尚未评完</option>
+   </select>
+   <button id="dailyToggle" aria-pressed="false" aria-controls="dailyNote cases">日常题 <span id="dailyCount"></span></button>
+   <input id="search" type="search" aria-label="搜索题号、中英文关键词" placeholder="题号或关键词">
+   <button id="reset">重置</button>
+   <div class="tail">
+     <span id="hit" aria-live="polite"></span>
+     <select id="jump" aria-label="跳转题号"></select>
+     <button id="prev" title="上一页" aria-label="上一页"></button>
+     <button id="next" title="下一页" aria-label="下一页"></button>
+   </div>
+ </div>
+</nav>
+<main>
+ <noscript>请使用支持 JavaScript 的浏览器打开本地文件。</noscript>
+ <section id="dailyNote" hidden>
+   <strong>日常场景</strong>按原始提示词人工归类。全部由文字出发生成，没有原始照片。此筛选不影响 70 题总分。
+   <div id="dailyScores"></div>
+ </section>
+ <div id="cases"></div>
+ <div id="pager" aria-label="分页"></div>
+</main>
+<footer class="foot"><span>点击图片查看原尺寸，用左右方向键切换本题图片。所有分数仅表示本次评审结果。</span><a href="#top">回到汇总 ↑</a></footer>
+<dialog id="modal" aria-labelledby="mtitle">
+ <div class="zoombar">
+   <strong id="mtitle"></strong>
+   <a id="openfile" href="" target="_blank" rel="noopener">打开原图 ↗</a>
+   <button id="copySource" hidden>复制</button>
+   <button id="back" title="上一张" aria-label="上一张"></button>
+   <button id="forward" title="下一张" aria-label="下一张"></button>
+   <button id="close" aria-label="关闭" title="关闭"></button>
+ </div>
+ <div id="stage"></div>
+</dialog>
+<div id="copyNotice" role="status" hidden>已复制</div>
+<script type="application/json" id="payload">/*DATA*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {rows,categories,links}=JSON.parse($('payload').textContent);
+const arms=['A','B','C','D'], titles=['原始提示','扩写提示','草图引导','草图自检'];
+const byId=Object.fromEntries(rows.map(r=>[r.id,r]));
+const label=a=>`<span class="armlabel ${a}"><span class="code">${a}</span>${titles[arms.indexOf(a)]}</span>`;
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const icons={prev:'m15 6-6 6 6 6',next:'m9 6 6 6-6 6',close:'M6 6l12 12M6 18 18 6',zoom:'M21 21l-5-5M9 11h4M11 9v4M18 11a7 7 0 1 1-14 0 7 7 0 1 1 14 0'};
+const icon=k=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[k]}"/></svg>`;
+for(const k of ['prev','next','close','back','forward']) $(k).innerHTML=icon(({back:'prev',forward:'next'})[k]||k);
+const scores=r=>arms.map(a=>r.arms[a].score);
+const done=r=>scores(r).every(v=>v!==null);
+const ready=r=>arms.every(a=>r.arms[a].full);
+const complete=rows.filter(done);
+const realismRows=rows.filter(r=>arms.every(a=>r.arms[a].realism!==null));
+const realismLabel=item=>item.realism===null?'':`<span class="realism">写实度 <b>${item.realism}</b> / 5</span>`;
+const total=rows.length*4;
+const sum=list=>list.reduce((t,v)=>t+v,0);
+const passes=(list,a)=>sum(list.map(r=>r.arms[a].score===1?1:0));
+// Fixed by the text of the source prompts, independently of scores and outputs.
+const dailyIDs=new Set('009 044 068 189 242 243 247 248 261 262 264 265 277 280'.split(' ').map(k=>'ge-'+k));
+const dailyRows=rows.filter(r=>dailyIDs.has(r.id));
+const dailyScored=dailyRows.filter(done);
+$('dailyCount').textContent='· '+dailyRows.length;
+$('dailyScores').innerHTML=`<span>日常题共 ${dailyRows.length} 题，以下为已评完的 ${dailyScored.length} 题通过数</span>`+
+  (dailyScored.length?arms.map(a=>`<b>${a} ${passes(dailyScored,a)}/${dailyScored.length}</b>`).join(''):'');
+const percent=(v,n)=>n?(v*100/n).toFixed(1)+'%':'—';
+const facts=rows.flatMap(r=>Object.values(r.arms));
+const judged=facts.filter(f=>f.score!==null).length;
+const n=complete.length;
+$('progress').innerHTML=`成片 <strong>${facts.filter(x=>x.full).length}</strong> / ${total}<i></i>已评 <strong>${judged}</strong> / ${total}`;
+$('metrics').innerHTML=arms.map(a=>{
+ const wins=passes(complete,a);
+ const partial=facts=>rows.filter(r=>facts(r.arms[a])).length;
+ return `<div class="metric ${a}">${label(a)}
+   <div class="rate">${percent(wins,n)}<span class="fraction">${n?wins+' / '+n:'等待评分'}</span></div>
+   <div class="track"><i style="width:${n?100*wins/n:0}%"></i></div>
+   ${realismRows.length?`<span class="realism">平均写实度 <b>${(sum(realismRows.map(r=>r.arms[a].realism))/realismRows.length).toFixed(2)}</b> / 5</span>`:''}
+   ${n===rows.length?'':`<p class="sub">成片 ${partial(x=>x.full)} 张 · 已评 ${partial(x=>x.score!==null)} 张</p>`}
+   </div>`;
+}).join('');
+const revised=rows.filter(r=>r.audit.changed===true).length;
+const audited=rows.filter(r=>typeof r.audit.changed==='boolean').length;
+$('base').textContent=`${n?'上方为通过率，分母只含四组都已评分的 '+n+' 题。':'四组评分全部完成后，该题才计入通过率。'}${n===rows.length?'':'缺失结果不记零分。'}${audited?'D 组已检查 '+audited+' 张草图，修正 '+revised+' 张。':''}筛选只改变下方题目。`;
+if(realismRows.length)$('base').textContent+=`写实度为辅助主观分，独立于官方通过判定，均值按四组写实度都已评完的 ${realismRows.length} 题计算。`;
+$('files').innerHTML=links.map(([name,url])=>`<a href="${esc(url)}" ${url.endsWith('.csv')?'download':'target="_blank" rel="noopener"'}>${esc(name)}</a>`).join('');
+const tags=Object.keys(categories);
+$('scoregrid').innerHTML=tags.map(t=>{
+ const cells=rows.filter(r=>r.tag===t).map(r=>{
+   const digits=scores(r).map(v=>`<i class="${v==null?'pending':v?'yes':'no'}">${v??'–'}</i>`).join('');
+   return `<button data-case="${r.id}" title="${esc(r.cn||r.prompt)}">${r.id}<b>${digits}</b></button>`;
+ });
+ return `<div class="matrix-row"><strong>${esc(categories[t])}</strong>${cells.join('')}</div>`;
+}).join('');
+$('table').innerHTML=`<h3>各类通过题数</h3>
+ <table><thead><tr><th>类别</th><th>已评完</th>${arms.map(a=>`<th>${a}</th>`).join('')}</tr></thead>
+ <tbody>${[...tags,''].map(t=>{
+ const group=complete.filter(r=>!t||r.tag===t);
+ return `<tr><td><button data-category="${t}">${esc(categories[t]||'全部')}</button></td><td>${group.length}<small> / ${rows.filter(r=>!t||r.tag===t).length}</small></td>${arms.map(a=>`<td>${group.length?passes(group,a):'—'}</td>`).join('')}</tr>`;
+ }).join('')}</tbody></table>`;
+for(const tag of tags)$('category').append(new Option(categories[tag],tag));
+function badge(v){
+ return v===null?'':v?'<span class="badge yes">1 · 通过</span>':'<span class="badge no">0 · 未通过</span>';
+}
+function frame(r,a,draft=false){
+ const img=(draft?r.drafts:r.arms)[a];
+ const title=`${r.id} · ${a} ${draft?'草图':'成片'}`;
+ if(!img.full)return `<div class="empty">${draft?'待渲染':'待生成'}</div>`;
+ return `<button class="frame" data-zoom="${draft?'sketch':''}${a}" aria-label="放大 ${title}"><img loading="lazy" decoding="async" src="${img.preview||img.full}" alt="${title}"><span>${icon('zoom')}</span></button>`;
+}
+function photo(r,a){
+ const item=r.arms[a];
+ const score=badge(item.score)||(item.full?'<span class="badge pending">待评分</span>':'<span class="badge pending">未生成</span>');
+ return `<figure class="${a}"><div class="cap">${label(a)}${score}</div>
+  ${frame(r,a)}
+  ${realismLabel(item)}
+  ${item.reason?`<figcaption>${esc(item.reason)}</figcaption>`:''}</figure>`;
+}
+function draft(r,a){
+ const view=r.drafts[a];
+ return `<div class="draft">${frame(r,a,true)}
+   <p>${a==='C'?'C 初始草图':'D 检查后草图'} ${view.source?`<button class="plain" data-svg="${a}">查看 SVG</button>`:''}</p>
+ </div>`;
+}
+function audit(r){
+ const c=r.audit;
+ const flag=typeof c.changed==='boolean'?(c.changed?'<span class="change fixed">已修正</span>':'<span class="change same">沿用初稿</span>'):'<span class="change pending">待检查</span>';
+ return `<div class="audit">
+  <div class="row">几何检查 ${flag} ${typeof c.changed==='boolean'?'<button class="plain log" data-audit>检查详情</button>':''}</div>
+  <div class="info">${esc(c.note||(c.issues||[]).join('、'))}</div>
+ </div>`;
+}
+function prompt(r,a){
+ const text=r.arms[a].prompt;
+ return `<div class="prompt ${a}"><div class="cap">${label(a)}${text?`<button class="copy" data-copy="${a}">复制</button>`:''}</div>
+   <p lang="en">${esc(text||'待记录')}</p></div>`;
+}
+function article(r){
+ return `<article id="${r.id}">
+  <div class="meta"><a class="num" href="#${r.id}" title="本题链接">${r.id}</a><span class="tag">${esc(categories[r.tag])}</span>
+   <h2>${esc(r.cn||r.prompt)}</h2></div>
+  ${r.cn?`<p lang="en" class="en">${esc(r.prompt)}</p>`:'<div class="en"></div>'}
+  <div class="grid">${arms.map(a=>photo(r,a)).join('')}</div>
+  <div class="drafts">${draft(r,'C')}${draft(r,'D')}${audit(r)}</div>
+  <details class="more"><summary>四组完整提示词与原题评分清单</summary>
+   <div class="prompts">${arms.map(a=>prompt(r,a)).join('')}</div>
+   <details class="checks" open><summary>GenEval++ 原题清单</summary><pre lang="en">${esc(r.checklist)}</pre></details>
+  </details>
+ </article>`;
+}
+const options={diff:r=>done(r)&&new Set(scores(r)).size>1,pos:r=>done(r)&&r.arms.D.score>r.arms.A.score,
+ neg:r=>done(r)&&r.arms.A.score>r.arms.D.score,cd:r=>done(r)&&r.arms.D.score!==r.arms.C.score,
+ fixed:r=>r.audit.changed===true,same:r=>r.audit.changed===false,pass:r=>done(r)&&sum(scores(r))===4,
+ fail:r=>done(r)&&sum(scores(r))===0,ready:done,images:ready,pending:r=>!done(r)};
+const size=5;
+let filtered=rows,index=0;
+const maxPage=()=>Math.ceil(filtered.length/size);
+function show(scroll=true,target=''){
+ const left=index*size,right=Math.min(filtered.length,left+size);
+ const display=filtered.slice(left,right);
+ $('cases').innerHTML=display.length?display.map(article).join(''):'<div class="nothing">没有符合条件的题目。<button data-clear>清除筛选</button></div>';
+ $('hit').innerHTML=filtered.length?`第 <b>${left+1}–${right}</b> 题，共 ${filtered.length} 题`:'共 0 题';
+ $('jump').replaceChildren(new Option('跳转题号',''),...filtered.map(r=>new Option(r.id,r.id)));
+ $('prev').disabled=index===0;
+ $('next').disabled=index+1>=maxPage();
+ $('pager').innerHTML=maxPage()>1?Array.from({length:maxPage()},(_,p)=>`<button data-page="${p}" ${p===index?'aria-current="page"':''} aria-label="第 ${p+1} 页">${p+1}</button>`).join(''):'';
+ if(scroll){
+   const node=target?$(target):$('dailyNote').hidden?$('cases'):$('dailyNote');
+   node.scrollIntoView({block:'start'});
+ }
+}
+function filter(){
+ const q=$('search').value.trim().toLowerCase(),tag=$('category').value,fn=options[$('status').value];
+ const pool=$('dailyNote').hidden?rows:dailyRows;
+ filtered=pool.filter(r=>(!tag||tag===r.tag)&&(!fn||fn(r))&&(!q||[r.id,r.cn,r.prompt].some(s=>s.toLowerCase().includes(q))));
+ index=0;
+ show();
+}
+function setDaily(active,sync=true){
+ $('dailyNote').hidden=!active;
+ $('dailyToggle').setAttribute('aria-pressed',String(active));
+ if(sync)history.replaceState(null,'',location.href.split('#')[0]+(active?'#daily':''));
+}
+function reset(t='',daily=false,sync=true){
+ setDaily(daily,sync);
+ $('category').value=t;
+ $('status').value='';
+ $('search').value='';
+ filter();
+}
+function jump(id,update=true){
+ if(!id||!Object.hasOwn(byId,id))return;
+ let n=filtered.findIndex(r=>r.id===id);
+ if(n===-1){reset('',false,false);n=filtered.findIndex(r=>r.id===id)}
+ index=Math.floor(n/size);
+ show(true,id);
+ if(update&&window.location.hash!=='#'+id)window.location.hash=id;
+}
+function onHash(){
+ const id=location.hash.slice(1);
+ if(id==='daily'){reset('',true,false);return}
+ if(id&&Object.hasOwn(byId,id)&&!$(id))jump(id,false);
+}
+$('category').onchange=filter;
+$('status').onchange=filter;
+$('search').oninput=filter;
+$('dailyToggle').onclick=()=>{setDaily($('dailyNote').hidden);filter()};
+$('reset').onclick=()=>reset();
+$('jump').onchange=e=>jump(e.target.value);
+$('prev').onclick=()=>{if(index>0){index--;show()}};
+$('next').onclick=()=>{if(index+1<maxPage()){index++;show()}};
+$('pager').onclick=e=>{const button=e.target.closest('[data-page]');if(button){index=Number(button.dataset.page);show()}};
+$('table').onclick=e=>{const button=e.target.closest('[data-category]');if(button){$('method').open=false;reset(button.dataset.category)}};
+$('scoregrid').onclick=e=>{const button=e.target.closest('[data-case]');if(button){$('matrix').open=false;jump(button.dataset.case)}};
+const updateNav=()=>document.documentElement.style.setProperty('--nav',(document.querySelector('nav').offsetHeight+9)+'px');
+new ResizeObserver(updateNav).observe(document.querySelector('nav'));
+show(false);
+updateNav();
+window.addEventListener('hashchange',onHash);
+requestAnimationFrame(onHash);
+const modal=$('modal');
+let current=null,files=[],position=0,clip='';
+function dialog(title,body,src,source='',zoom=false){
+ $('mtitle').textContent=title;
+ $('stage').innerHTML=body;
+ $('openfile').hidden=!src;
+ $('openfile').href=src||'';
+ $('openfile').textContent=zoom?'打开原图 ↗':'打开文件 ↗';
+ $('copySource').hidden=!source;
+ $('copySource').textContent='复制';
+ clip=source;
+ $('back').hidden=$('forward').hidden=!zoom||files.length<2;
+ if(!modal.open)modal.showModal();
+ $('stage').scrollTop=0;
+}
+function renderPhoto(){
+ const r=current;
+ const key=files[position];
+ const a=key.at(-1),isSketch=key.length>1;
+ const item=(isSketch?r.drafts:r.arms)[a];
+ const title=`${r.id} · ${a} ${isSketch?'草图':titles[arms.indexOf(a)]}`;
+ const body=`<div id="zoom" role="button" tabindex="0" aria-label="切换原尺寸和适应窗口"><img src="${item.full}" alt="${title}"></div>
+   <div class="info">${esc(r.cn||r.prompt)}　${isSketch?'':badge(item.score)} ${esc(isSketch?r.audit.note:item.reason)}${isSketch?'':realismLabel(item)}</div>`;
+ dialog(title,body,item.full,'',true);
+ const zoom=$('zoom');
+ zoom.onclick=()=>zoom.firstChild.classList.toggle('actual');
+ zoom.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom.click()}};
+}
+function step(inc){
+ if($('back').hidden)return;
+ position=(position+inc+files.length)%files.length;
+ renderPhoto();
+}
+$('back').onclick=()=>step(-1);
+$('forward').onclick=()=>step(1);
+$('close').onclick=()=>modal.close();
+modal.onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+modal.onclick=e=>{if(e.target!==modal)return;const d=modal.getBoundingClientRect();
+ if(e.clientX<d.left||e.clientX>d.right||e.clientY<d.top||e.clientY>d.bottom)modal.close()};
+async function copy(text,button){
+ const original=button.textContent;
+ try{
+  await navigator.clipboard.writeText(text);
+  button.textContent='已复制';
+ }catch{
+  const aux=document.createElement('textarea');
+  aux.value=text;
+  aux.style.position='fixed';
+  (modal.open?modal:document.body).append(aux);
+  aux.select();
+  button.textContent=document.execCommand('copy')?'已复制':'请手动复制';
+  aux.remove();
+ }
+ setTimeout(()=>button.textContent=original,1300);
+}
+$('copySource').onclick=e=>copy(clip,e.currentTarget);
+$('cases').onclick=e=>{
+ const button=e.target.closest('button');
+ if(!button)return;
+ const data=button.dataset;
+ if('clear' in data){reset();return}
+ const r=current=byId[button.closest('article').id];
+ if(data.zoom){
+   files=arms.filter(a=>r.arms[a].full).concat(['C','D'].filter(a=>r.drafts[a].full).map(a=>'sketch'+a));
+   position=files.indexOf(data.zoom);
+   renderPhoto();
+ }else if(data.svg){
+  const draft=r.drafts[data.svg];
+  dialog(`${r.id} · ${data.svg} 草图源码`,`<pre>${esc(draft.source)}</pre>`,draft.svg,draft.source);
+ }else if('audit' in data){
+  const detail=JSON.stringify(r.audit,null,2);
+  dialog(`${r.id} · 画布检查记录`,`<pre>${esc(detail)}</pre>`,'sketch/audit.json',detail);
+ }else if(data.copy)copy(r.arms[data.copy].prompt,button);
+};
+</script>
+</body>
+</html>
