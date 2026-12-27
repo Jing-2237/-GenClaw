@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四种生成方法的配对结果 · GenClaw</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f4;color:#172e31;margin:0;font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}
+main{width:min(960px,94vw);padding:clamp(16px,4vw,52px);margin:24px auto;background:#fff;border:1px solid #dce4e2;border-radius:14px;overflow-wrap:anywhere}
+h1{font-size:clamp(24px,4vw,34px);line-height:1.3}h2{margin:36px 0 10px;font-size:22px}
+a{color:#00695d;text-underline-offset:3px}.scroll,pre{overflow-x:auto}table{font-size:14px;width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:8px 12px;border-bottom:1px solid #d6e4e1;text-align:left}th,pre,aside{background:#eff6f4}
+pre,aside{padding:14px}aside{font-size:14px;color:#43605e}code{font-size:.91em}
+</style><!--gc-start--><style>
+#gc-suite{background:#fff;color:#142e30;border-bottom:1px solid #d0dedc;font:600 15px/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+#gc-suite .gc-inner{display:flex;align-items:center;gap:clamp(18px,3vw,48px);margin:auto;width:min(1320px,95vw)}
+#gc-suite .gc-brand,#gc-suite .gc-repo,#gc-suite .gc-tabs,#gc-suite .gc-tabs a{display:flex;align-items:center}
+#gc-suite .gc-brand{gap:10px;font-size:18px;letter-spacing:-.5px;white-space:nowrap}
+#gc-suite .gc-brand svg{width:30px;height:30px}
+#gc-suite .gc-tabs{gap:clamp(3px,1.5vw,26px)}
+#gc-suite a{color:#476063;text-decoration:none;font:inherit;white-space:nowrap}
+#gc-suite .gc-tabs a{gap:8px;padding:0 10px;height:62px;box-shadow:inset 0 -3px transparent}
+#gc-suite .gc-tabs span{display:inline-block;border-radius:6px;padding:2px 5px;color:#4a6262;background:#edf2f2;font:600 12px/1.35 Consolas,monospace}
+#gc-suite a:hover,#gc-suite .gc-tabs [aria-current]{color:#00665b}
+#gc-suite .gc-tabs [aria-current]{box-shadow:inset 0 -3px #007467}
+#gc-suite .gc-tabs [aria-current] span{color:#005b51;background:#d9f1e9}
+#gc-suite a:focus-visible{outline:3px solid #d49933;outline-offset:-3px}
+#gc-suite .gc-repo{margin-left:auto;font-size:14px;gap:6px}
+#gc-suite .gc-repo svg{width:16px;height:16px}
+@media(max-width:780px){
+ #gc-suite .gc-inner{flex-wrap:wrap;gap:0;width:94vw;padding-top:12px}
+ #gc-suite .gc-brand{font-size:16px;gap:7px}
+ #gc-suite .gc-brand svg{width:24px;height:24px}
+ #gc-suite .gc-tabs{order:3;justify-content:space-between;flex:0 0 100%;font-size:14px}
+ #gc-suite .gc-tabs a{padding:0 3px;gap:5px;height:48px}
+}
+@media(max-width:370px){
+ #gc-suite .gc-tabs a{padding:0;gap:3px;font-size:13px}
+ #gc-suite .gc-tabs span{padding:1px 3px;font-size:11px}
+}
+@media print{#gc-suite{display:none}}
+</style><!--gc-end--></head><body><!--gc-start--><div id="gc-suite" role="navigation" aria-label="切换评测">
+  <div class="gc-inner">
+    <div class="gc-brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><rect width="32" height="32" rx="8" fill="#08695e"/><g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v-9a3 3 0 0 1 3-3h9M12 24h9a3 3 0 0 0 3-3v-9"/><path d="m12 19 4-5 4 5"/></g></svg>GenClaw 评测</div>
+    <div class="gc-tabs"><a href="../index.html">照片编辑<span>60</span></a><a href="../geneval/index.html" aria-current="page">四组文生图<span>70</span></a><a href="../mindbench/index.html">地图生图<span>10</span></a></div>
+    <a class="gc-repo" href="https://github.com/Jing-2237/-GenClaw" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </div>
+</div>
+<script>
+if (location.protocol.startsWith('http')) {
+  document.querySelectorAll('#gc-suite .gc-tabs a').forEach(a => {
+    a.setAttribute('href',a.getAttribute('href').replace(/index\.html$/, ''));
+  });
+}
+</script>
+<!--gc-end--><main><a href="index.html">← 返回四组文生图看板</a>
+<h1>四种生成方法的配对结果</h1>
+<p>70 道新题，280 张原始成片，每题每组计入一张有回执的图片。主分由 Codex 按 GenEval++ 清单匿名判定，官方评审使用 GPT-4.1。详见 <a href="protocol.html">实验协议</a> 和 <a href="scores.csv">逐图记录</a>。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th style="text-align: right;">通过</th>
+<th style="text-align: right;">七类宏平均</th>
+<th style="text-align: right;">辅助写实度均值 / 5</th>
+<th style="text-align: right;">单次请求等待中位数（秒）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 原始指令</td>
+<td style="text-align: right;">55/70</td>
+<td style="text-align: right;">78.6%</td>
+<td style="text-align: right;">4.53</td>
+<td style="text-align: right;">23.1</td>
+</tr>
+<tr>
+<td>B 文字改写</td>
+<td style="text-align: right;">69/70</td>
+<td style="text-align: right;">98.6%</td>
+<td style="text-align: right;">4.77</td>
+<td style="text-align: right;">62.2</td>
+</tr>
+<tr>
+<td>C 初始草图</td>
+<td style="text-align: right;">45/70</td>
+<td style="text-align: right;">64.3%</td>
+<td style="text-align: right;">3.93</td>
+<td style="text-align: right;">71.7</td>
+</tr>
+<tr>
+<td>D 检查后草图</td>
+<td style="text-align: right;">45/70</td>
+<td style="text-align: right;">64.3%</td>
+<td style="text-align: right;">3.94</td>
+<td style="text-align: right;">99.6</td>
+</tr>
+</tbody>
+</table></div>
+<p>等待时间包含并发排队，不能据此估算模型推理速度。辅助写实度单独报告。</p>
+<h2>各类通过题数</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+<th style="text-align: right;">D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>颜色</td>
+<td style="text-align: right;">8/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">7/10</td>
+<td style="text-align: right;">8/10</td>
+</tr>
+<tr>
+<td>位置与数量</td>
+<td style="text-align: right;">6/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">5/10</td>
+<td style="text-align: right;">5/10</td>
+</tr>
+<tr>
+<td>颜色与位置</td>
+<td style="text-align: right;">8/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">8/10</td>
+<td style="text-align: right;">7/10</td>
+</tr>
+<tr>
+<td>颜色与数量</td>
+<td style="text-align: right;">7/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">8/10</td>
+</tr>
+<tr>
+<td>多对象计数</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">4/10</td>
+<td style="text-align: right;">4/10</td>
+</tr>
+<tr>
+<td>位置与大小</td>
+<td style="text-align: right;">6/10</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">5/10</td>
+<td style="text-align: right;">6/10</td>
+</tr>
+<tr>
+<td>单类计数</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">7/10</td>
+<td style="text-align: right;">7/10</td>
+</tr>
+</tbody>
+</table></div>
+<h2>同题配对差异</h2>
+<p>正值表示前组通过率更高。置信区间将同一道题的四组结果一起重抽，按类别分层，20,000 次，固定种子 77318。p 为双侧精确 McNemar 检验，另列六次比较的 Holm 校正。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>比较</th>
+<th style="text-align: right;">胜 / 平 / 负</th>
+<th style="text-align: right;">差值（百分点）</th>
+<th style="text-align: right;">95% 区间</th>
+<th style="text-align: right;">p</th>
+<th style="text-align: right;">校正后 p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B−A</td>
+<td style="text-align: right;">15 / 54 / 1</td>
+<td style="text-align: right;">+20.0</td>
+<td style="text-align: right;">[+10.0, +30.0]</td>
+<td style="text-align: right;">0.0005188</td>
+<td style="text-align: right;">0.0020752</td>
+</tr>
+<tr>
+<td>C−A</td>
+<td style="text-align: right;">6 / 48 / 16</td>
+<td style="text-align: right;">-14.3</td>
+<td style="text-align: right;">[-25.7, -2.9]</td>
+<td style="text-align: right;">0.052479</td>
+<td style="text-align: right;">0.12417</td>
+</tr>
+<tr>
+<td>D−A</td>
+<td style="text-align: right;">5 / 50 / 15</td>
+<td style="text-align: right;">-14.3</td>
+<td style="text-align: right;">[-25.7, -2.9]</td>
+<td style="text-align: right;">0.041389</td>
+<td style="text-align: right;">0.12417</td>
+</tr>
+<tr>
+<td>C−B</td>
+<td style="text-align: right;">0 / 46 / 24</td>
+<td style="text-align: right;">-34.3</td>
+<td style="text-align: right;">[-44.3, -24.3]</td>
+<td style="text-align: right;">1.1921e-07</td>
+<td style="text-align: right;">7.1526e-07</td>
+</tr>
+<tr>
+<td>D−B</td>
+<td style="text-align: right;">1 / 44 / 25</td>
+<td style="text-align: right;">-34.3</td>
+<td style="text-align: right;">[-45.7, -22.9]</td>
+<td style="text-align: right;">8.0466e-07</td>
+<td style="text-align: right;">4.0233e-06</td>
+</tr>
+<tr>
+<td>D−C</td>
+<td style="text-align: right;">3 / 64 / 3</td>
+<td style="text-align: right;">+0.0</td>
+<td style="text-align: right;">[-7.1, +7.1]</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div>
+<h2>检查草图的影响及歧义题敏感性</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>子集</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+<th style="text-align: right;">D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D 实际调整了布局</td>
+<td style="text-align: right;">49/64</td>
+<td style="text-align: right;">63/64</td>
+<td style="text-align: right;">41/64</td>
+<td style="text-align: right;">40/64</td>
+</tr>
+<tr>
+<td>C、D 输入相同，独立出图</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">4/6</td>
+<td style="text-align: right;">5/6</td>
+</tr>
+<tr>
+<td>另排除 5 道雪板单复数歧义题</td>
+<td style="text-align: right;">55/65</td>
+<td style="text-align: right;">64/65</td>
+<td style="text-align: right;">42/65</td>
+<td style="text-align: right;">43/65</td>
+</tr>
+</tbody>
+</table></div>
+<p>原题 skises 的单复数不规范，主评分把一块雪板作为一个对象。上表最后一行是描述性复核，仍以 70 题为主。</p>
+<h2>日常题浏览分组</h2>
+<p>这个额外分组依据题目内容选择，以单类计数题为主，不代表真实世界照片分布。它也不同于随机复评的 14 题。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>浏览分组</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+<th style="text-align: right;">D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>日常题</td>
+<td style="text-align: right;">14/14</td>
+<td style="text-align: right;">14/14</td>
+<td style="text-align: right;">11/14</td>
+<td style="text-align: right;">11/14</td>
+</tr>
+</tbody>
+</table></div>
+<h2>可直接复核的差异题</h2>
+<p>以下列出每次对比所有不一致的题号，未从结果中挑选样例。</p>
+<ul>
+<li>
+<p>B 通过、A 未通过（15）　ge-014、ge-029、ge-042、ge-048、ge-079、ge-080、ge-092、ge-120、ge-122、ge-131、ge-156、ge-210、ge-218、ge-235、ge-237</p>
+</li>
+<li>
+<p>A 通过、B 未通过（1）　ge-238</p>
+</li>
+<li>
+<p>C 通过、A 未通过（6）　ge-014、ge-079、ge-092、ge-131、ge-156、ge-210</p>
+</li>
+<li>
+<p>A 通过、C 未通过（16）　ge-005、ge-015、ge-067、ge-070、ge-115、ge-164、ge-166、ge-179、ge-184、ge-193、ge-200、ge-225、ge-238、ge-243、ge-262、ge-277</p>
+</li>
+<li>
+<p>D 通过、A 未通过（5）　ge-014、ge-079、ge-092、ge-131、ge-210</p>
+</li>
+<li>
+<p>A 通过、D 未通过（15）　ge-015、ge-067、ge-070、ge-090、ge-115、ge-164、ge-166、ge-179、ge-184、ge-193、ge-200、ge-225、ge-242、ge-243、ge-262</p>
+</li>
+<li>
+<p>C 通过、B 未通过（0）</p>
+</li>
+<li>
+<p>B 通过、C 未通过（24）　ge-005、ge-015、ge-029、ge-042、ge-048、ge-067、ge-070、ge-080、ge-115、ge-120、ge-122、ge-164、ge-166、ge-179、ge-184、ge-193、ge-200、ge-218、ge-225、ge-235、ge-237、ge-243、ge-262、ge-277</p>
+</li>
+<li>
+<p>D 通过、B 未通过（1）　ge-238</p>
+</li>
+<li>
+<p>B 通过、D 未通过（25）　ge-015、ge-029、ge-042、ge-048、ge-067、ge-070、ge-080、ge-090、ge-115、ge-120、ge-122、ge-156、ge-164、ge-166、ge-179、ge-184、ge-193、ge-200、ge-218、ge-225、ge-235、ge-237、ge-242、ge-243、ge-262</p>
+</li>
+<li>
+<p>D 通过、C 未通过（3）　ge-005、ge-238、ge-277</p>
+</li>
+<li>
+<p>C 通过、D 未通过（3）　ge-090、ge-156、ge-242</p>
+</li>
+</ul>
+<h2>独立复评 · 14 题 56 张</h2>
+<p>在首批结果出现后，额外按每类固定随机抽 2 题（Python Random 7014），每题四张均纳入。将匿名顺序再随机打散，交由另一场相同模型家族的会话，使用同一份检查清单独立复判。复评只估计对判官的敏感性，未改动主评分。</p>
+<p>两次二元判断一致 51/56（91.1%）。相同模型家族仍可能有共同偏差。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>14 题子集</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+<th style="text-align: right;">D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主评</td>
+<td style="text-align: right;">11/14</td>
+<td style="text-align: right;">14/14</td>
+<td style="text-align: right;">8/14</td>
+<td style="text-align: right;">10/14</td>
+</tr>
+<tr>
+<td>复评</td>
+<td style="text-align: right;">10/14</td>
+<td style="text-align: right;">14/14</td>
+<td style="text-align: right;">9/14</td>
+<td style="text-align: right;">9/14</td>
+</tr>
+</tbody>
+</table></div>
+<p>分歧图片为 ge-005/D、ge-035/D、ge-067/D、ge-200/A、ge-277/C。逐张见 <a href="repeat.json">复评记录</a>。</p><aside>网页成片为原尺寸 WebP（质量 90）。评分依据为转换前的 PNG。</aside></main></body></html>

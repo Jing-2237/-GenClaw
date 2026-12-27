@@ -69,7 +69,49 @@ dialog img{margin-inline:auto}dialog:not(.zoom) img{width:min(89vw,78vh)}
   .lead th,.lead td{padding:6px 2px}
   dialog{padding:8px}dialog .tools button{font-size:12px;padding:6px 8px}
 }
-</style></head><body>
+</style><!--gc-start--><style>
+#gc-suite{background:#fff;color:#142e30;border-bottom:1px solid #d0dedc;font:600 15px/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+#gc-suite .gc-inner{display:flex;align-items:center;gap:clamp(18px,3vw,48px);margin:auto;width:min(1320px,95vw)}
+#gc-suite .gc-brand,#gc-suite .gc-repo,#gc-suite .gc-tabs,#gc-suite .gc-tabs a{display:flex;align-items:center}
+#gc-suite .gc-brand{gap:10px;font-size:18px;letter-spacing:-.5px;white-space:nowrap}
+#gc-suite .gc-brand svg{width:30px;height:30px}
+#gc-suite .gc-tabs{gap:clamp(3px,1.5vw,26px)}
+#gc-suite a{color:#476063;text-decoration:none;font:inherit;white-space:nowrap}
+#gc-suite .gc-tabs a{gap:8px;padding:0 10px;height:62px;box-shadow:inset 0 -3px transparent}
+#gc-suite .gc-tabs span{display:inline-block;border-radius:6px;padding:2px 5px;color:#4a6262;background:#edf2f2;font:600 12px/1.35 Consolas,monospace}
+#gc-suite a:hover,#gc-suite .gc-tabs [aria-current]{color:#00665b}
+#gc-suite .gc-tabs [aria-current]{box-shadow:inset 0 -3px #007467}
+#gc-suite .gc-tabs [aria-current] span{color:#005b51;background:#d9f1e9}
+#gc-suite a:focus-visible{outline:3px solid #d49933;outline-offset:-3px}
+#gc-suite .gc-repo{margin-left:auto;font-size:14px;gap:6px}
+#gc-suite .gc-repo svg{width:16px;height:16px}
+@media(max-width:780px){
+ #gc-suite .gc-inner{flex-wrap:wrap;gap:0;width:94vw;padding-top:12px}
+ #gc-suite .gc-brand{font-size:16px;gap:7px}
+ #gc-suite .gc-brand svg{width:24px;height:24px}
+ #gc-suite .gc-tabs{order:3;justify-content:space-between;flex:0 0 100%;font-size:14px}
+ #gc-suite .gc-tabs a{padding:0 3px;gap:5px;height:48px}
+}
+@media(max-width:370px){
+ #gc-suite .gc-tabs a{padding:0;gap:3px;font-size:13px}
+ #gc-suite .gc-tabs span{padding:1px 3px;font-size:11px}
+}
+@media print{#gc-suite{display:none}}
+</style><!--gc-end--></head><body><!--gc-start--><div id="gc-suite" role="navigation" aria-label="切换评测">
+  <div class="gc-inner">
+    <div class="gc-brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><rect width="32" height="32" rx="8" fill="#08695e"/><g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v-9a3 3 0 0 1 3-3h9M12 24h9a3 3 0 0 0 3-3v-9"/><path d="m12 19 4-5 4 5"/></g></svg>GenClaw 评测</div>
+    <div class="gc-tabs"><a href="./index.html" aria-current="page">照片编辑<span>60</span></a><a href="./geneval/index.html">四组文生图<span>70</span></a><a href="./mindbench/index.html">地图生图<span>10</span></a></div>
+    <a class="gc-repo" href="https://github.com/Jing-2237/-GenClaw" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </div>
+</div>
+<script>
+if (location.protocol.startsWith('http')) {
+  document.querySelectorAll('#gc-suite .gc-tabs a').forEach(a => {
+    a.setAttribute('href',a.getAttribute('href').replace(/index\.html$/, ''));
+  });
+}
+</script>
+<!--gc-end-->
 <header><div class="kicker">GENCLAW &nbsp;/&nbsp; IMGEDIT BASIC　·　60 对评测</div>
 <div class="lead"><div><h1>照片编辑对照实验</h1>
 <div id="bar"><button value="new">新增 42 对</button><button value="old">首轮 18 对</button><button value="combined">合并 60 对</button></div>

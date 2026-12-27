@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+<rect x="0" y="270" width="576" height="162" rx="0" fill="#ded3c0" stroke="none"/>
+<g id="p0" data-object="plant" transform="translate(140.3190 197.0000) rotate(0) scale(2.635253) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#885732"><path d="M50 69V12M50 55L28 32M50 42L75 20" stroke="#41844a" fill="none" stroke-width="4"/><path d="M45 50Q4 52 11 18Q41 17 45 50Z M50 38Q45 8 85 7Q87 37 50 38Z M51 59Q61 35 95 40Q85 65 51 59Z M48 30Q20 23 27 5Q50 2 48 30Z" fill="#41844a"/><path d="M19 61H81L72 96H28Z"/><rect x="17" y="60" width="66" height="9" rx="2"/></g>
+<g id="p1" data-object="tv" transform="translate(431.1635 279.0000) rotate(0) scale(1.669200) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#202326"><rect x="42" y="65" width="16" height="18" rx="2"/><rect x="26" y="81" width="48" height="5" rx="2"/><rect x="3" y="15" width="94" height="59" rx="4"/><rect x="11" y="22" width="78" height="43" rx="2" fill="#344458"/><path d="M26 50L47 30M34 55L47 42" stroke="#a7b4b9" fill="none" stroke-width="2"/></g>
+</svg>

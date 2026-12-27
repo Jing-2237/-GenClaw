@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+<rect x="0" y="252" width="576" height="180" rx="0" fill="#ded3c0" stroke="none"/>
+<g id="p0" data-object="chair" transform="translate(145.9860 204.0000) rotate(0) scale(2.890000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#20913b"><path d="M20 51V95M77 51V95M12 58V89M68 58V89" stroke="#20913b" fill="none" stroke-width="5"/><rect x="14" y="9" width="61" height="41" rx="6"/><path d="M14 47H75L89 64H26Z"/><rect x="26" y="64" width="63" height="6" rx="2"/><path d="M28 66V96M86 67V96" stroke="#20913b" fill="none" stroke-width="5"/></g>
+<g id="p1" data-object="mouse" transform="translate(431.0000 296.0000) rotate(-12) scale(1.370000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#885732"><rect x="18" y="6" width="64" height="88" rx="29"/><path d="M50 6V43M19 43H81" stroke="#a7b4b9" fill="none" stroke-width="2"/><rect x="47" y="18" width="6" height="15" rx="3" fill="#a7b4b9"/></g>
+</svg>

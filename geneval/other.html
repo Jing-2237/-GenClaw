@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>换一个角度看 GenClaw 的生成题 · GenClaw</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f4;color:#172e31;margin:0;font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}
+main{width:min(960px,94vw);padding:clamp(16px,4vw,52px);margin:24px auto;background:#fff;border:1px solid #dce4e2;border-radius:14px;overflow-wrap:anywhere}
+h1{font-size:clamp(24px,4vw,34px);line-height:1.3}h2{margin:36px 0 10px;font-size:22px}
+a{color:#00695d;text-underline-offset:3px}.scroll,pre{overflow-x:auto}table{font-size:14px;width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:8px 12px;border-bottom:1px solid #d6e4e1;text-align:left}th,pre,aside{background:#eff6f4}
+pre,aside{padding:14px}aside{font-size:14px;color:#43605e}code{font-size:.91em}
+</style><!--gc-start--><style>
+#gc-suite{background:#fff;color:#142e30;border-bottom:1px solid #d0dedc;font:600 15px/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+#gc-suite .gc-inner{display:flex;align-items:center;gap:clamp(18px,3vw,48px);margin:auto;width:min(1320px,95vw)}
+#gc-suite .gc-brand,#gc-suite .gc-repo,#gc-suite .gc-tabs,#gc-suite .gc-tabs a{display:flex;align-items:center}
+#gc-suite .gc-brand{gap:10px;font-size:18px;letter-spacing:-.5px;white-space:nowrap}
+#gc-suite .gc-brand svg{width:30px;height:30px}
+#gc-suite .gc-tabs{gap:clamp(3px,1.5vw,26px)}
+#gc-suite a{color:#476063;text-decoration:none;font:inherit;white-space:nowrap}
+#gc-suite .gc-tabs a{gap:8px;padding:0 10px;height:62px;box-shadow:inset 0 -3px transparent}
+#gc-suite .gc-tabs span{display:inline-block;border-radius:6px;padding:2px 5px;color:#4a6262;background:#edf2f2;font:600 12px/1.35 Consolas,monospace}
+#gc-suite a:hover,#gc-suite .gc-tabs [aria-current]{color:#00665b}
+#gc-suite .gc-tabs [aria-current]{box-shadow:inset 0 -3px #007467}
+#gc-suite .gc-tabs [aria-current] span{color:#005b51;background:#d9f1e9}
+#gc-suite a:focus-visible{outline:3px solid #d49933;outline-offset:-3px}
+#gc-suite .gc-repo{margin-left:auto;font-size:14px;gap:6px}
+#gc-suite .gc-repo svg{width:16px;height:16px}
+@media(max-width:780px){
+ #gc-suite .gc-inner{flex-wrap:wrap;gap:0;width:94vw;padding-top:12px}
+ #gc-suite .gc-brand{font-size:16px;gap:7px}
+ #gc-suite .gc-brand svg{width:24px;height:24px}
+ #gc-suite .gc-tabs{order:3;justify-content:space-between;flex:0 0 100%;font-size:14px}
+ #gc-suite .gc-tabs a{padding:0 3px;gap:5px;height:48px}
+}
+@media(max-width:370px){
+ #gc-suite .gc-tabs a{padding:0;gap:3px;font-size:13px}
+ #gc-suite .gc-tabs span{padding:1px 3px;font-size:11px}
+}
+@media print{#gc-suite{display:none}}
+</style><!--gc-end--></head><body><!--gc-start--><div id="gc-suite" role="navigation" aria-label="切换评测">
+  <div class="gc-inner">
+    <div class="gc-brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><rect width="32" height="32" rx="8" fill="#08695e"/><g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v-9a3 3 0 0 1 3-3h9M12 24h9a3 3 0 0 0 3-3v-9"/><path d="m12 19 4-5 4 5"/></g></svg>GenClaw 评测</div>
+    <div class="gc-tabs"><a href="../index.html">照片编辑<span>60</span></a><a href="../geneval/index.html" aria-current="page">四组文生图<span>70</span></a><a href="../mindbench/index.html">地图生图<span>10</span></a></div>
+    <a class="gc-repo" href="https://github.com/Jing-2237/-GenClaw" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </div>
+</div>
+<script>
+if (location.protocol.startsWith('http')) {
+  document.querySelectorAll('#gc-suite .gc-tabs a').forEach(a => {
+    a.setAttribute('href',a.getAttribute('href').replace(/index\.html$/, ''));
+  });
+}
+</script>
+<!--gc-end--><main><a href="index.html">← 返回四组文生图看板</a>
+<h1>换一个角度看 GenClaw 的生成题</h1>
+<h2>哪些任务涉及真实世界</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>数据与输入</th>
+<th>适合判断什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数量、颜色和位置能否听懂</td>
+<td><a href="https://arxiv.org/html/2508.09987v1#S4.SS1">GenEval++</a> 给文字和评分标注，不提供实拍原图。此次抽了 70 道</td>
+<td>能否在一张自然、连贯的图里同时满足所有约束</td>
+</tr>
+<tr>
+<td>给地图能否还原真实地点</td>
+<td><a href="https://arxiv.org/html/2605.30248v2#S4.F7">GenClaw 图 7</a> 展示从地图推断地点，检索真实街景后再生成的流程</td>
+<td>地点识别、搜索和参考图生成的整套能力</td>
+</tr>
+<tr>
+<td>真实日常场景还会发生什么</td>
+<td><a href="https://arxiv.org/html/2602.01756v1">Mind-Bench 原始论文附录</a> 的 Life Reasoning 和 Geo Understanding 各 50 题，均以图片作为输入</td>
+<td>借助生活场景图推断结果，或者根据地图与空间线索生成地点</td>
+</tr>
+<tr>
+<td>一张已有照片如何局部改动</td>
+<td><a href="https://arxiv.org/html/2605.30248v2#S4.T3">GenClaw 表 3</a> 的 ImgEdit，用源图和指令</td>
+<td>编辑执行和未编辑区域保留</td>
+</tr>
+<tr>
+<td>自然场景文字能否还原照片内容</td>
+<td>另选 <a href="https://arxiv.org/abs/1405.0312">COCO</a> 的<a href="https://arxiv.org/abs/1504.00325">人工图像描述</a>，以描述生成，原图仅供验收</td>
+<td>这是后续建议，本轮未跑，也不属于论文表 1 的原实验</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://github.com/yejy53/GenClaw/blob/main/assets/mind_bench.jpg">作者的 Mind-Bench 结果图</a>　·　<a href="https://huggingface.co/datasets/PicoTrex/Mind-Brush">Mind-Bench 官方数据入口</a>　·　<a href="index.html#daily">本轮 14 道偏日常题</a></p>
+<h2>本轮没有抽中的其他日常题</h2>
+<p>已按 GenEval++ 原始行号查看其余 210 道。下表从中按文字选取 20 道，给出中文意译。它们没有加入这次 70 题的分母，也没有额外生成或打分。题号可在<a href="https://github.com/yejy53/Echo-4o/blob/28f36d76558e5f53b9deceda78bf025ef0d0ea24/test_scripts/Geneval%2B%2B.txt">官方题库</a>按行核对。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>原题号</th>
+<th>中文题意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ge-023</td>
+<td>蓝色雨伞、棕色玩具熊和黄色花瓶</td>
+</tr>
+<tr>
+<td>ge-061</td>
+<td>两只猫在左，三个背包在右</td>
+</tr>
+<tr>
+<td>ge-072</td>
+<td>左边三张披萨，右边三个杯子</td>
+</tr>
+<tr>
+<td>ge-082</td>
+<td>橘猫在画面上方，黑色手机在下方</td>
+</tr>
+<tr>
+<td>ge-103</td>
+<td>粉色手提包在上，白床在下</td>
+</tr>
+<tr>
+<td>ge-116</td>
+<td>棕色牛在左，蓝汽车在右</td>
+</tr>
+<tr>
+<td>ge-145</td>
+<td>一个白色钟，三盆黄色盆栽</td>
+</tr>
+<tr>
+<td>ge-167</td>
+<td>三只碗、两个苹果</td>
+</tr>
+<tr>
+<td>ge-174</td>
+<td>一只猫和一个行李箱</td>
+</tr>
+<tr>
+<td>ge-182</td>
+<td>三个橙子和两把叉子</td>
+</tr>
+<tr>
+<td>ge-191</td>
+<td>三台笔记本电脑和三把椅子</td>
+</tr>
+<tr>
+<td>ge-196</td>
+<td>两个葡萄酒杯、两把叉子和一个人</td>
+</tr>
+<tr>
+<td>ge-215</td>
+<td>一只较大的猫在上，一台较小的笔记本电脑在下</td>
+</tr>
+<tr>
+<td>ge-226</td>
+<td>较大的盆栽在左，较小的鼠标在右</td>
+</tr>
+<tr>
+<td>ge-244</td>
+<td>四只狗</td>
+</tr>
+<tr>
+<td>ge-251</td>
+<td>七匹马</td>
+</tr>
+<tr>
+<td>ge-270</td>
+<td>七辆公交车</td>
+</tr>
+<tr>
+<td>ge-272</td>
+<td>六条船</td>
+</tr>
+<tr>
+<td>ge-274</td>
+<td>四头大象</td>
+</tr>
+<tr>
+<td>ge-278</td>
+<td>四辆自行车</td>
+</tr>
+</tbody>
+</table></div>
+<h2>跟乾清门研究的关系</h2>
+<p>若想测“根据真实地点生成”，优先看地图到街景。若想测“照片逆转录为可编辑代码”，需要另设照片输入、重建、改写代码和重渲染的环节。只测组合题通过率，回答不了门洞和匾额是否可定位、改动后未编辑部分是否保留。</p><aside>网页成片为原尺寸 WebP（质量 90）。评分依据为转换前的 PNG。</aside></main></body></html>

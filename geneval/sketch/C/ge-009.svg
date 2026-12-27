@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+<rect x="0" y="276" width="576" height="156" rx="0" fill="#ded3c0" stroke="none"/>
+<g id="p0" data-object="chair" transform="translate(147.0000 215.0000) rotate(0) scale(2.900000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#883eb6"><path d="M20 51V95M77 51V95M12 58V89M68 58V89" stroke="#883eb6" fill="none" stroke-width="5"/><rect x="14" y="9" width="61" height="41" rx="6"/><path d="M14 47H75L89 64H26Z"/><rect x="26" y="64" width="63" height="6" rx="2"/><path d="M28 66V96M86 67V96" stroke="#883eb6" fill="none" stroke-width="5"/></g>
+<g id="p1" data-object="bottle" transform="translate(346.0000 281.0000) rotate(0) scale(1.620000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#1d66db"><path d="M38 10H62V33Q71 37 71 47V88Q71 94 63 94H36Q29 94 29 88V47Q29 36 38 33Z"/><rect x="36" y="6" width="28" height="10" rx="2"/><path d="M38 47V80" stroke="#f8f6ea" fill="none" stroke-width="3"/></g>
+<g id="p2" data-object="vase" transform="translate(468.0000 242.0000) rotate(0) scale(2.480000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#fffdf8"><path d="M32 10H68Q51 43 76 52Q91 65 69 91H30Q8 65 24 52Q49 43 32 10Z"/><ellipse cx="50" cy="10" rx="18" ry="4" fill="#a7b4b9"/></g>
+</svg>

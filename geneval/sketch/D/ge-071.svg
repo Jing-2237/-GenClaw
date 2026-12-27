@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+
+<g id="p0" data-object="carrot" transform="translate(281.0000 108.0575) rotate(35) scale(1.426858) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#f77b12"><path d="M13 91Q22 35 51 25Q81 22 75 49Q68 77 13 91Z"/><path d="M64 29L64 5L75 17L90 7L82 25L96 30L74 41Z" fill="#41844a"/><path d="M31 52L42 61M45 38L53 45M51 75L45 69" stroke="#253140" fill="none" stroke-width="2"/></g>
+<g id="p1" data-object="book" transform="translate(278.0000 326.8920) rotate(-5) scale(2.060000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#1d66db"><path d="M17 17H86V85H17Q9 82 17 72Z"/><rect x="14" y="72" width="69" height="9" rx="2" fill="#f8f6ea"/><rect x="12" y="14" width="74" height="57" rx="4"/><path d="M23 15V70" stroke="#253140" fill="none" stroke-width="2"/><rect x="34" y="30" width="41" height="13" rx="1" fill="#f8f6ea"/></g>
+</svg>

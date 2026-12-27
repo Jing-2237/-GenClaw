@@ -1,0 +1,82 @@
+[
+  {
+    "key": "m05",
+    "prompt": "Generate an image of the real-world content seen from the red arrow",
+    "size": [
+      1399,
+      987
+    ]
+  },
+  {
+    "key": "m08",
+    "prompt": "Generate an image of the real-world content viewed from the red arrow.",
+    "size": [
+      1472,
+      987
+    ]
+  },
+  {
+    "key": "m15",
+    "prompt": "Draw the real-world content seen from the red arrow",
+    "size": [
+      1625,
+      945
+    ]
+  },
+  {
+    "key": "m17",
+    "prompt": "Draw the real-world content as seen from the red arrow.",
+    "size": [
+      1305,
+      929
+    ]
+  },
+  {
+    "key": "m18",
+    "prompt": "Draw the real-world content seen from the red arrow.",
+    "size": [
+      1579,
+      946
+    ]
+  },
+  {
+    "key": "m24",
+    "prompt": "Draw the real-world content as seen from the red arrow",
+    "size": [
+      1392,
+      884
+    ]
+  },
+  {
+    "key": "m27",
+    "prompt": "Draw the real-world content seen from the red arrow",
+    "size": [
+      1704,
+      1010
+    ]
+  },
+  {
+    "key": "m38",
+    "prompt": "Generate an image of the real-world content seen from the red arrow",
+    "size": [
+      1501,
+      994
+    ]
+  },
+  {
+    "key": "m46",
+    "prompt": "Generate an image of the real-world content seen from the red arrow.",
+    "size": [
+      1857,
+      1025
+    ]
+  },
+  {
+    "key": "m49",
+    "prompt": "Draw the real-world content seen from the red arrow.",
+    "size": [
+      1340,
+      855
+    ]
+  }
+]

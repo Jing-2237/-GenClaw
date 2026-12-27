@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+
+<g id="p0" data-object="bag" transform="translate(285.0000 113.9855) rotate(0) scale(2.106124) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#dc252a"><path d="M28 48Q31 1 50 10Q70 2 73 48" stroke="#dc252a" fill="none" stroke-width="6"/><path d="M17 35H83L94 88H6Z"/><rect x="39" y="43" width="22" height="8" rx="2" fill="#d8b567"/><path d="M15 53H85" stroke="#253140" fill="none" stroke-width="1.5"/></g>
+<g id="p1" data-object="sandwich" transform="translate(281.0000 319.0000) rotate(0) scale(2.860000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#eb69ad"><path d="M4 48L51 24L95 45V70L9 77Z"/><path d="M4 48L51 24L95 45L55 61Z"/><path d="M8 58L53 68L93 57" stroke="#41844a" fill="none" stroke-width="4"/><path d="M8 66L52 73L93 64" stroke="#bc5443" fill="none" stroke-width="4"/></g>
+</svg>

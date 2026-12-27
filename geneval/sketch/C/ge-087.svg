@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+
+<g id="p0" data-object="disc" transform="translate(148.0000 207.0000) rotate(0) scale(2.520000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#dc252a"><ellipse cx="50" cy="51" rx="46" ry="35"/><ellipse cx="50" cy="51" rx="37" ry="27"/><path d="M28 34Q51 23 69 33" stroke="#f8f6ea" fill="none" stroke-width="2"/></g>
+<g id="p1" data-object="knife" transform="translate(431.0000 212.0000) rotate(58) scale(3.100000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#f77b12"><path d="M5 36H62V62Q19 62 5 36Z"/><rect x="60" y="34" width="36" height="15" rx="4"/><ellipse cx="68" cy="41" rx="2" ry="2" fill="#a7b4b9"/><ellipse cx="87" cy="41" rx="2" ry="2" fill="#a7b4b9"/></g>
+</svg>

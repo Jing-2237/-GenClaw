@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+
+<g id="p0" data-object="mouse" transform="translate(132.0000 206.0000) rotate(14) scale(2.340000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#885732"><rect x="18" y="6" width="64" height="88" rx="29"/><path d="M50 6V43M19 43H81" stroke="#a7b4b9" fill="none" stroke-width="2"/><rect x="47" y="18" width="6" height="15" rx="3" fill="#a7b4b9"/></g>
+<g id="p1" data-object="ball" transform="translate(438.0000 211.0000) rotate(0) scale(2.620000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#883eb6"><ellipse cx="50" cy="50" rx="44" ry="44"/><path d="M8 39Q54 65 93 44M39 8Q66 48 46 94M17 21Q37 35 12 71M80 19Q60 30 83 77" stroke="#253140" fill="none" stroke-width="2"/></g>
+</svg>

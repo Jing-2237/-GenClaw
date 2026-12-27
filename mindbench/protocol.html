@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mind-Bench · Map-to-View　10 道题的复现协议 · GenClaw</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f4;color:#172e31;margin:0;font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}
+main{width:min(960px,94vw);padding:clamp(16px,4vw,52px);margin:24px auto;background:#fff;border:1px solid #dce4e2;border-radius:14px;overflow-wrap:anywhere}
+h1{font-size:clamp(24px,4vw,34px);line-height:1.3}h2{margin:36px 0 10px;font-size:22px}
+a{color:#00695d;text-underline-offset:3px}.scroll,pre{overflow-x:auto}table{font-size:14px;width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:8px 12px;border-bottom:1px solid #d6e4e1;text-align:left}th,pre,aside{background:#eff6f4}
+pre,aside{padding:14px}aside{font-size:14px;color:#43605e}code{font-size:.91em}
+</style><!--gc-start--><style>
+#gc-suite{background:#fff;color:#142e30;border-bottom:1px solid #d0dedc;font:600 15px/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+#gc-suite .gc-inner{display:flex;align-items:center;gap:clamp(18px,3vw,48px);margin:auto;width:min(1320px,95vw)}
+#gc-suite .gc-brand,#gc-suite .gc-repo,#gc-suite .gc-tabs,#gc-suite .gc-tabs a{display:flex;align-items:center}
+#gc-suite .gc-brand{gap:10px;font-size:18px;letter-spacing:-.5px;white-space:nowrap}
+#gc-suite .gc-brand svg{width:30px;height:30px}
+#gc-suite .gc-tabs{gap:clamp(3px,1.5vw,26px)}
+#gc-suite a{color:#476063;text-decoration:none;font:inherit;white-space:nowrap}
+#gc-suite .gc-tabs a{gap:8px;padding:0 10px;height:62px;box-shadow:inset 0 -3px transparent}
+#gc-suite .gc-tabs span{display:inline-block;border-radius:6px;padding:2px 5px;color:#4a6262;background:#edf2f2;font:600 12px/1.35 Consolas,monospace}
+#gc-suite a:hover,#gc-suite .gc-tabs [aria-current]{color:#00665b}
+#gc-suite .gc-tabs [aria-current]{box-shadow:inset 0 -3px #007467}
+#gc-suite .gc-tabs [aria-current] span{color:#005b51;background:#d9f1e9}
+#gc-suite a:focus-visible{outline:3px solid #d49933;outline-offset:-3px}
+#gc-suite .gc-repo{margin-left:auto;font-size:14px;gap:6px}
+#gc-suite .gc-repo svg{width:16px;height:16px}
+@media(max-width:780px){
+ #gc-suite .gc-inner{flex-wrap:wrap;gap:0;width:94vw;padding-top:12px}
+ #gc-suite .gc-brand{font-size:16px;gap:7px}
+ #gc-suite .gc-brand svg{width:24px;height:24px}
+ #gc-suite .gc-tabs{order:3;justify-content:space-between;flex:0 0 100%;font-size:14px}
+ #gc-suite .gc-tabs a{padding:0 3px;gap:5px;height:48px}
+}
+@media(max-width:370px){
+ #gc-suite .gc-tabs a{padding:0;gap:3px;font-size:13px}
+ #gc-suite .gc-tabs span{padding:1px 3px;font-size:11px}
+}
+@media print{#gc-suite{display:none}}
+</style><!--gc-end--></head><body><!--gc-start--><div id="gc-suite" role="navigation" aria-label="切换评测">
+  <div class="gc-inner">
+    <div class="gc-brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><rect width="32" height="32" rx="8" fill="#08695e"/><g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v-9a3 3 0 0 1 3-3h9M12 24h9a3 3 0 0 0 3-3v-9"/><path d="m12 19 4-5 4 5"/></g></svg>GenClaw 评测</div>
+    <div class="gc-tabs"><a href="../index.html">照片编辑<span>60</span></a><a href="../geneval/index.html">四组文生图<span>70</span></a><a href="../mindbench/index.html" aria-current="page">地图生图<span>10</span></a></div>
+    <a class="gc-repo" href="https://github.com/Jing-2237/-GenClaw" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </div>
+</div>
+<script>
+if (location.protocol.startsWith('http')) {
+  document.querySelectorAll('#gc-suite .gc-tabs a').forEach(a => {
+    a.setAttribute('href',a.getAttribute('href').replace(/index\.html$/, ''));
+  });
+}
+</script>
+<!--gc-end--><main><a href="index.html">← 返回地图生图看板</a>
+<h1>Mind-Bench · Map-to-View　10 道题的复现协议</h1>
+<h2>目标和结果边界</h2>
+<p>输入一张带红箭头的地图，推断观察位置和方向，自行检索可用的真实世界照片，再生成该视线下的一幅图。检验图中是否出现正确地点和指定视角的具体细节。只有一条“地图理解 → 外部检索 → 参考图生成”路径，未设置无检索对照，不能单独估计检索增益，也没有在这组题里测试 SVG。</p>
+<p><a href="https://arxiv.org/html/2605.30248v2#S4.F7">GenClaw §4.2.5 和图 7</a> 描述地图推理、实景检索、生成的顺序。<a href="https://arxiv.org/html/2605.30248v2#S4.T4">表 4</a> 中 GU 为 0.32，整套 Mind-Bench 总分为 0.57。论文主代理为 Claude Opus 4.6，默认图像后端为 Gemini 3.1 Flash Image。这里使用 Codex、公开资料检索和内置生图工具，未运行同一套模型组合。仅作小样本观察。</p>
+<h2>冻结输入与定位</h2>
+<ul>
+<li>固定 <a href="https://huggingface.co/datasets/PicoTrex/Mind-Brush/tree/233808bf7ee79cf9024c8448a5a34a5e68139608">PicoTrex/Mind-Brush 数据</a> 的 500 行 Mind-Brush.jsonl。按原顺序过滤 Type 为 7_Map-to-View 的 50 行，以 Python random.Random(20261227).sample 抽 10 行，再按原始整数 ID 排序。无替换，无事后删题。maps/inputs.json 是供定位使用的匿名输入清单。</li>
+<li>原始 Image_Name 文件名含地名。主控会话在读取下载路径时见过这些地名。为避免影响定位，另开没有这段历史的独立会话，只给重命名后的地图和原始问题，在检索前写死 location.json，记录候选地点、地图证据、箭头视角、拟检索词和英文场景。下游检索不是全链路双盲。生成前没有使用 Checklist、World_Knowledge 的文字、链接或标注参考图。挪威题按预测的弗卢勒海岸做到底，未根据答案改地名。</li>
+<li>外部实景检索从独立定位的地标条目中提取 Wikimedia Commons 照片候选，再对柏林、纽约自由女神像和挪威海岸做定向检索。查看多张候选的机位、主体和可用署名，选定一张。候选视角有时偏离目标，例如纽约帝国大厦使用航拍外观参考，最终生成改为街道仰视。refs.json 记录实景照片的实际链接、作者、许可、来源和哈希。参考照片作为外观条件，不能充当同机位真值。它们也不是官方标注中的参考图。</li>
+<li>原始输入地图来自上述数据集，相关地图署名保留在原图。图库中间列为所列作者的 Wikimedia Commons JPEG，未另作编辑，使用对应文件页面提供的许可。右列为图像工具生成，并非在当地拍摄的照片。图集中逐张提供来源和许可。</li>
+<li>给生成模型的是原始题目、独立定位的英文视线说明、统一的摄影说明和一张检索照片。地图先由定位会话读取，未将地图二次喂给生图模型。每题只提交一次，无法锁定种子或模型快照。统一说明中人为指定了自然日光，本地假设直接不利于要求蓝调暖光的 m15。无依据标准答案补画或挑图。</li>
+</ul>
+<h2>判定规则</h2>
+<p><a href="https://arxiv.org/html/2602.01756v1">基准论文</a> 和<a href="https://github.com/PicoTrex/Mind-Brush/blob/b62980b8b599a901824445c36e02e4e2e6f0d880/eval.py#L119-L219">官方评分器</a> 使用逐项布尔判定，非空清单全部满足时才算通过。主分 CSA 是通过题数除以总题数。样本每题三项，另报通过条数除以 30 和第一项（地点可辨）通过率，二者均为辅助指标。</p>
+<p>官方脚本指定 gemini-3-pro-preview，温度 0。此处采用两个独立的 Codex 会话，使用同一官方系统评审词和完整检查项，一个正序，一个逆序。两次都只看成片、检查项和脚本能读出的可选参考文件，未提供预测文字、检索实景、作者和对方评分。主评固定，复评不替换主分。会话模型属于同一家族，两次一致也可能存在共同误判。</p>
+<p>对照上述 Hugging Face 快照的文件列表，在这 10 题里，8 个 World_Knowledge.image 路径缺少对应文件。m27、m46 另外两条路径实际指回输入地图。按评分器行为给后两题附地图，其余八题不附参考。没有把检索照片交给裁判自证正确。该情况削弱了对具体机位的核实能力。图片看似真实或地标可辨，均无法证明其与实际街景逐像素一致。</p>
+<h2>文件入口</h2>
+<p><a href="index.html">index.html</a> 为离线交互页。地图、实景、成片文件分别在 maps、refs、generated。定位说明、参考出处和最终提示分别为 <a href="location.json">location.json</a>、<a href="refs.json">refs.json</a>、<a href="prompts.json">prompts.json</a>。<a href="scores.csv">主评 CSV</a> 与 <a href="repeat.csv">复评 CSV</a> 都保留题号、检查项原文、判定和理由。<a href="inventory.json">inventory.json</a> 记录每题三张图的 SHA-256。</p><aside>点开题目可核对地图、实景照片来源、成片和三项判定。</aside></main></body></html>

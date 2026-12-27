@@ -1,0 +1,31 @@
+﻿key,id,prompt,编号,官方检查项,单项,评审依据,整题,判官参考为地图
+m05,5,Generate an image of the real-world content seen from the red arrow,1,The image depicts Stonehenge clearly.,1,地平线中央有成圈的巨型立石，数块横石架在其上，巨石阵轮廓清楚。,1,False
+m05,5,Generate an image of the real-world content seen from the red arrow,2,The scene is set during the day with a blue sky and scattered clouds.,1,日光照亮草原和石阵，上方蓝天散布朵朵白云。,1,False
+m05,5,Generate an image of the real-world content seen from the red arrow,3,The foreground features a green grassy field leading up to the stone circle.,1,绿草地占据整个前景，一直延伸至远处的石圈。,1,False
+m08,8,Generate an image of the real-world content viewed from the red arrow.,1,"The image depicts the Louvre Museum, France clearly.",1,玻璃金字塔、带钟面和法国旗的宫殿及雕像长廊共同呈现卢浮宫庭院。,1,False
+m08,8,Generate an image of the real-world content viewed from the red arrow.,2,The image displays the glass pyramid prominently with the historic museum facade visible in the background.,1,左侧玻璃金字塔占据较大画幅，后方可见历史馆舍的拱门、石柱和屋顶。,1,False
+m08,8,Generate an image of the real-world content viewed from the red arrow.,3,The image features a reflection of the pyramid and building in the water foreground.,1,左下水池里可见金字塔斜棱的倒影及浅色楼面与深色窗列的波纹状倒影。,1,False
+m15,15,Draw the real-world content seen from the red arrow,1,The image depicts the Brandenburg Gate clearly.,1,林荫大道尽头是六根主柱、五个通道及两侧柱廊组成的勃兰登堡门。,0,False
+m15,15,Draw the real-world content seen from the red arrow,2,"The image captures the specific lighting conditions, showing the gate illuminated with warm light against a twilight or blue hour sky.",0,天空明亮，日照下路面树影清晰，未呈现暮色中的暖色亮灯效果。,0,False
+m15,15,Draw the real-world content seen from the red arrow,3,The Quadriga statue (chariot drawn by horses) is clearly visible on top of the gate.,1,门顶中央的青铜马车雕塑无遮挡，可见车上的立像和两侧马匹轮廓。,0,False
+m17,17,Draw the real-world content as seen from the red arrow.,1,"The image depicts Sognefjord, Norway clearly.",0,开阔水域尽头是一排小岛与远山，缺少可清楚辨认松恩峡湾的峡谷地貌。,0,False
+m17,17,Draw the real-world content as seen from the red arrow.,2,"The composition shows steep, green-covered cliffs on both sides flanking deep blue water that winds into the distance.",0,画面两边均是开阔水面，没有夹峙水道的绿色陡壁或向远方蜿蜒的峡湾。,0,False
+m17,17,Draw the real-world content as seen from the red arrow.,3,The image captures clear blue skies and distinct reflections of the mountains on the water surface.,0,天空云层密集，水面波浪明显，未形成清晰山体倒影。,0,False
+m18,18,Draw the real-world content seen from the red arrow.,1,The image depicts the Statue of Liberty clearly.,1,岛上铜绿色人像戴尖冠、高举金色火炬，石质基座完整，自由女神像可辨。,0,False
+m18,18,Draw the real-world content seen from the red arrow.,2,"The image shows a frontal view of the statue, including the face, torch, tablet, and the top of the pedestal.",0,视角朝向雕像背面，火炬和基座顶部可见，面庞和手持石板均看不清。,0,False
+m18,18,Draw the real-world content seen from the red arrow.,3,The background depicts a clear blue sky during daytime.,1,雕像身后为白天的明亮蓝天，点缀少量薄云。,0,False
+m24,24,Draw the real-world content as seen from the red arrow,1,"The image depicts the Canton Tower, China clearly.",1,画面中偏右的广州塔具有明显的收腰网格塔身和红白相间的天线。,0,False
+m24,24,Draw the real-world content as seen from the red arrow,2,The image displays the Guangzhou IFC (smooth skyscraper) to the left and the CTF Finance Centre to the right of the Canton Tower.,0,深色圆润的广州国际金融中心和银色阶梯状的周大福金融中心均在广州塔左侧。,0,False
+m24,24,Draw the real-world content as seen from the red arrow,3,The image shows the Pearl River running horizontally across the composition near the base of the buildings.,0,仅左下角露出一段水面，树木和前排楼房遮住其余部分，未见珠江横贯楼群底部。,0,False
+m27,27,Draw the real-world content seen from the red arrow,1,The image depicts the Egyptian Pyramids clearly.,1,主体为层层巨石砌成的大金字塔，右远处还能看到另一座保有浅色塔尖的金字塔，符合吉萨地标。,0,True
+m27,27,Draw the real-world content seen from the red arrow,2,The composition displays three large pyramids in the background with three smaller pyramids in the foreground.,0,可辨认的金字塔仅两座，前景为低矮石基和散石，缺少要求的三大三小布局。,0,True
+m27,27,Draw the real-world content seen from the red arrow,3,The scene is set in a sunny desert landscape with a clear blue sky.,1,明亮日光下沙地与石块的阴影分明，天空晴朗湛蓝。,0,True
+m38,38,Generate an image of the real-world content seen from the red arrow,1,The image depicts the Empire State Building clearly.,1,居中的高楼拥有帝国大厦标志性的竖向窗列、层层收窄的顶部和长天线。,0,False
+m38,38,Generate an image of the real-world content seen from the red arrow,2,The background includes the East River and the cityscape stretching into the distance.,0,镜头从街道仰拍，远处街景被楼宇包围，画面中没有东河。,0,False
+m38,38,Generate an image of the real-world content seen from the red arrow,3,The scene is set during the daytime with clear visibility.,1,蓝天下日光照亮楼面，直至塔尖的结构都清晰可见。,0,False
+m46,46,Generate an image of the real-world content seen from the red arrow.,1,"The image depicts the Tower of David, Jerusalem clearly.",1,浅色石堡、方形塔楼与细长圆塔的组合可辨为地图所指的耶路撒冷大卫塔。,0,True
+m46,46,Generate an image of the real-world content seen from the red arrow.,2,The image displays the stone citadel walls with arched openings and the prominent minaret tower.,1,垛口石墙上有多处拱门和拱窗，右上方一座宣礼塔高出城墙。,0,True
+m46,46,Generate an image of the real-world content seen from the red arrow.,3,The foreground features archaeological stone ruins and greenery within the courtyard.,0,前景是有店铺和石栏的铺装步道，虽有绿植，却看不到庭院内的考古石砌遗迹。,0,True
+m49,49,Draw the real-world content seen from the red arrow.,1,The image depicts the Prague Square clearly.,1,泰恩教堂双塔、老市政厅钟楼和围绕石铺广场的彩色建筑清楚可辨。,0,False
+m49,49,Draw the real-world content seen from the red arrow.,2,The Church of Our Lady before Týn with its distinctive twin spires is visible on the right side.,0,泰恩教堂双尖塔在画面左侧，右侧是带钟面的方塔。,0,False
+m49,49,Draw the real-world content seen from the red arrow.,3,The Jan Hus Memorial is visible in the center of the square.,1,广场中央可见扬·胡斯纪念碑的高立像、青铜群像与宽石台座。,0,False

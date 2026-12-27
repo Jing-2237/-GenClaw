@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="432" viewBox="0 0 576 432">
+<rect width="576" height="432" fill="#f5f0e6"/>
+<rect x="0" y="264" width="576" height="168" rx="0" fill="#ded3c0" stroke="none"/>
+<g id="p0" data-object="apple" transform="translate(148.6905 197.0000) rotate(0) scale(2.819618) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#dc252a"><path d="M49 21C89 3 101 53 76 85Q65 98 49 90Q31 99 20 81C-3 48 15 4 49 21Z"/><path d="M52 16Q54 2 79 5Q65 20 52 16Z" fill="#41844a"/><path d="M50 25L44 7" stroke="#674529" fill="none" stroke-width="4"/><path d="M23 44Q24 32 32 30" stroke="#f8f6ea" fill="none" stroke-width="4"/></g>
+<g id="p1" data-object="ski" transform="translate(424.0000 249.0000) rotate(43) scale(1.677000) translate(-50 -50)" stroke="#293340" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="#42a5ac"><path d="M42 95L42 13Q42 3 56 3L57 94Z"/><rect x="40" y="40" width="19" height="9" rx="2" fill="#253140"/><rect x="40" y="57" width="19" height="10" rx="2" fill="#a7b4b9"/><path d="M43 23H56M43 29H56" stroke="#f8f6ea" fill="none" stroke-width="3"/></g>
+</svg>

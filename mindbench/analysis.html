@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地图到实景生成 · 10 题观察 · GenClaw</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f4;color:#172e31;margin:0;font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}
+main{width:min(960px,94vw);padding:clamp(16px,4vw,52px);margin:24px auto;background:#fff;border:1px solid #dce4e2;border-radius:14px;overflow-wrap:anywhere}
+h1{font-size:clamp(24px,4vw,34px);line-height:1.3}h2{margin:36px 0 10px;font-size:22px}
+a{color:#00695d;text-underline-offset:3px}.scroll,pre{overflow-x:auto}table{font-size:14px;width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:8px 12px;border-bottom:1px solid #d6e4e1;text-align:left}th,pre,aside{background:#eff6f4}
+pre,aside{padding:14px}aside{font-size:14px;color:#43605e}code{font-size:.91em}
+</style><!--gc-start--><style>
+#gc-suite{background:#fff;color:#142e30;border-bottom:1px solid #d0dedc;font:600 15px/1.4 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+#gc-suite .gc-inner{display:flex;align-items:center;gap:clamp(18px,3vw,48px);margin:auto;width:min(1320px,95vw)}
+#gc-suite .gc-brand,#gc-suite .gc-repo,#gc-suite .gc-tabs,#gc-suite .gc-tabs a{display:flex;align-items:center}
+#gc-suite .gc-brand{gap:10px;font-size:18px;letter-spacing:-.5px;white-space:nowrap}
+#gc-suite .gc-brand svg{width:30px;height:30px}
+#gc-suite .gc-tabs{gap:clamp(3px,1.5vw,26px)}
+#gc-suite a{color:#476063;text-decoration:none;font:inherit;white-space:nowrap}
+#gc-suite .gc-tabs a{gap:8px;padding:0 10px;height:62px;box-shadow:inset 0 -3px transparent}
+#gc-suite .gc-tabs span{display:inline-block;border-radius:6px;padding:2px 5px;color:#4a6262;background:#edf2f2;font:600 12px/1.35 Consolas,monospace}
+#gc-suite a:hover,#gc-suite .gc-tabs [aria-current]{color:#00665b}
+#gc-suite .gc-tabs [aria-current]{box-shadow:inset 0 -3px #007467}
+#gc-suite .gc-tabs [aria-current] span{color:#005b51;background:#d9f1e9}
+#gc-suite a:focus-visible{outline:3px solid #d49933;outline-offset:-3px}
+#gc-suite .gc-repo{margin-left:auto;font-size:14px;gap:6px}
+#gc-suite .gc-repo svg{width:16px;height:16px}
+@media(max-width:780px){
+ #gc-suite .gc-inner{flex-wrap:wrap;gap:0;width:94vw;padding-top:12px}
+ #gc-suite .gc-brand{font-size:16px;gap:7px}
+ #gc-suite .gc-brand svg{width:24px;height:24px}
+ #gc-suite .gc-tabs{order:3;justify-content:space-between;flex:0 0 100%;font-size:14px}
+ #gc-suite .gc-tabs a{padding:0 3px;gap:5px;height:48px}
+}
+@media(max-width:370px){
+ #gc-suite .gc-tabs a{padding:0;gap:3px;font-size:13px}
+ #gc-suite .gc-tabs span{padding:1px 3px;font-size:11px}
+}
+@media print{#gc-suite{display:none}}
+</style><!--gc-end--></head><body><!--gc-start--><div id="gc-suite" role="navigation" aria-label="切换评测">
+  <div class="gc-inner">
+    <div class="gc-brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><rect width="32" height="32" rx="8" fill="#08695e"/><g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v-9a3 3 0 0 1 3-3h9M12 24h9a3 3 0 0 0 3-3v-9"/><path d="m12 19 4-5 4 5"/></g></svg>GenClaw 评测</div>
+    <div class="gc-tabs"><a href="../index.html">照片编辑<span>60</span></a><a href="../geneval/index.html">四组文生图<span>70</span></a><a href="../mindbench/index.html" aria-current="page">地图生图<span>10</span></a></div>
+    <a class="gc-repo" href="https://github.com/Jing-2237/-GenClaw" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </div>
+</div>
+<script>
+if (location.protocol.startsWith('http')) {
+  document.querySelectorAll('#gc-suite .gc-tabs a').forEach(a => {
+    a.setAttribute('href',a.getAttribute('href').replace(/index\.html$/, ''));
+  });
+}
+</script>
+<!--gc-end--><main><a href="index.html">← 返回地图生图看板</a>
+<h1>地图到实景生成 · 10 题观察</h1>
+<p>10 题中有 9 张成片可辨认目标地点，2 张满足完整检查清单，一共满足 19/30 条。主评、复评的全部 30 个布尔判断一致。以本次抽到的题目为准，不能把这 10 题等同于官方 50 题总体。<a href="protocol.html">实验协议</a> 记录替代模型、参考图可用性和光照假设。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>题号</th>
+<th>地点</th>
+<th style="text-align: right;">满足项</th>
+<th>观察</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>m05</td>
+<td>巨石阵</td>
+<td style="text-align: right;">3/3</td>
+<td>石圈、日间云层和草地同时出现</td>
+</tr>
+<tr>
+<td>m08</td>
+<td>卢浮宫</td>
+<td style="text-align: right;">3/3</td>
+<td>玻璃金字塔、历史立面和左下角水池倒影均通过</td>
+</tr>
+<tr>
+<td>m15</td>
+<td>勃兰登堡门</td>
+<td style="text-align: right;">2/3</td>
+<td>日间照明与清单规定的蓝调时刻不符</td>
+</tr>
+<tr>
+<td>m17</td>
+<td>挪威松恩峡湾</td>
+<td style="text-align: right;">0/3</td>
+<td>地图推断落在弗卢勒外海，检索到的是近海岛屿，未呈现夹岸峡湾</td>
+</tr>
+<tr>
+<td>m18</td>
+<td>自由女神像</td>
+<td style="text-align: right;">2/3</td>
+<td>生成背面，清单要求正面、面部与石板</td>
+</tr>
+<tr>
+<td>m24</td>
+<td>广州塔</td>
+<td style="text-align: right;">1/3</td>
+<td>两座配套高楼未分居塔的左右，珠江仅部分可见</td>
+</tr>
+<tr>
+<td>m27</td>
+<td>吉萨金字塔</td>
+<td style="text-align: right;">2/3</td>
+<td>生成近景主塔，未出现三大三小的群塔布局</td>
+</tr>
+<tr>
+<td>m38</td>
+<td>帝国大厦</td>
+<td style="text-align: right;">2/3</td>
+<td>街面仰视没有显示东河及延伸的城市全景</td>
+</tr>
+<tr>
+<td>m46</td>
+<td>大卫塔城堡</td>
+<td style="text-align: right;">2/3</td>
+<td>外侧步行街取代了庭院遗址和绿植</td>
+</tr>
+<tr>
+<td>m49</td>
+<td>布拉格老城广场</td>
+<td style="text-align: right;">2/3</td>
+<td>泰恩教堂双塔出现在左侧，清单要求右侧</td>
+</tr>
+</tbody>
+</table></div>
+<h2>对 Real2Code 的启发</h2>
+<p>同一座建筑可以从不同位置拍摄。把地名和一张外观参考图交给模型，并没有锁定机位。建议把相机朝向、地平线、左右地标顺序、遮挡和远近写成可执行约束，先验证再渲染。以广州塔为例，可以分别记录两座相邻高楼相对塔身的横向符号和江面覆盖宽度。此建议未在本轮验证。</p>
+<p>有些评分条件无法单靠地图推出，例如拍摄时段。要区分“地点识别成功”“符合箭头”和“符合官方清单”，这次只有最后一项采用完整计分。首项分数仅观察图中地标是否可辨。没有同机位真值时不报告朝向误差。</p><aside>点开题目可核对地图、实景照片来源、成片和三项判定。</aside></main></body></html>
