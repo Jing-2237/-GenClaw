@@ -38,11 +38,11 @@ def savepng(path, data):
     path.write_bytes(base64.b64decode(data.split(",",1)[1], validate=True))
 
 
-def crops():
+def crops(items=None, base=BASE):
     with sync_playwright() as p:
         browser = p.chromium.launch(channel=os.getenv("GC_CHANNEL") or None, args=["--disable-gpu"])
         page = browser.new_page()
-        for item in plans():
+        for item in (plans() if items is None else items):
             if item["roi"] is None:
                 continue
             url = page.evaluate("""async ([src, box]) => {
@@ -51,21 +51,21 @@ def crops():
               const c=document.createElement('canvas'); c.width=x2-x; c.height=y2-y;
               c.getContext('2d').drawImage(img,-x,-y); return c.toDataURL();
             }""", [datauri(source(item)), item["roi"]])
-            savepng(BASE / "inputs" / (item["id"]+".png"), url)
+            savepng(base / "inputs" / (item["id"]+".png"), url)
         browser.close()
 
 
-def masks(target=False):
+def masks(target=False, items=None, base=BASE, object_file=HERE/"new_objects.json"):
     if target:
-        objects = json.loads((HERE/"new_objects.json").read_bytes())
-    for item in plans():
+        objects = json.loads(object_file.read_bytes())
+    for item in (plans() if items is None else items):
         k = item["id"]
         if target and k not in objects:
             continue
-        path = BASE / "plates" / (k+".png") if target else source(item)
+        path = base / "plates" / (k+".png") if target else source(item)
         boxes = objects[k] if target else item["boxes"]
         for i, box in enumerate(boxes):
-            file = BASE/"masks"/k/(("new" if target else "old")+str(i)+".png")
+            file = base/"masks"/k/(("new" if target else "old")+str(i)+".png")
             info = segment(path, box, file)
             file.with_suffix(".json").write_text(json.dumps(dict(info, box=box), indent=2),encoding="utf8")
             print(k, i, round(info["predicted_iou"], 3), info["bbox_xyxy"], flush=True)

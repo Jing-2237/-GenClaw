@@ -1,0 +1,1952 @@
+{
+  "summary": {
+    "all": {
+      "primary": {
+        "n": 18,
+        "direct": 3.3155555555555556,
+        "code": 3.6661111111111113,
+        "delta": 0.35055555555555556,
+        "wins": 10,
+        "ties": 3,
+        "losses": 5
+      },
+      "second": {
+        "n": 18,
+        "direct": 3.371111111111111,
+        "code": 3.7783333333333333,
+        "delta": 0.4072222222222222,
+        "wins": 9,
+        "ties": 5,
+        "losses": 4
+      },
+      "pixels": {
+        "psnr": {
+          "n": 18,
+          "direct": 20.491478858272718,
+          "code": 30.5901591512892,
+          "delta": 10.09868029301648,
+          "wins": 18,
+          "ties": 0,
+          "losses": 0
+        },
+        "ssim": {
+          "n": 18,
+          "direct": 0.5840123679714392,
+          "code": 0.8177084496572977,
+          "delta": 0.23369608168585854,
+          "wins": 18,
+          "ties": 0,
+          "losses": 0
+        },
+        "ssim_masked": {
+          "n": 18,
+          "direct": 0.6362969327102076,
+          "code": 0.9234706839674097,
+          "delta": 0.28717375125720224,
+          "wins": 18,
+          "ties": 0,
+          "losses": 0
+        },
+        "preserved_fraction": {
+          "n": 18,
+          "direct": 0.8047847747802734,
+          "code": 0.8047847747802734,
+          "delta": 0.0,
+          "wins": 0,
+          "ties": 18,
+          "losses": 0
+        },
+        "unchanged": {
+          "n": 18,
+          "direct": 0.0005900882718858422,
+          "code": 0.8391296870301801,
+          "delta": 0.8385395987582942,
+          "wins": 18,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "agreement": {
+        "n": 36,
+        "equal": 17,
+        "mean_absolute_difference": 0.3427777777777778
+      }
+    },
+    "by_category": {
+      "remove": {
+        "primary": {
+          "n": 9,
+          "direct": 3.7422222222222223,
+          "code": 3.851111111111111,
+          "delta": 0.10888888888888894,
+          "wins": 4,
+          "ties": 1,
+          "losses": 4
+        },
+        "second": {
+          "n": 9,
+          "direct": 3.631111111111111,
+          "code": 3.7422222222222223,
+          "delta": 0.1111111111111111,
+          "wins": 3,
+          "ties": 2,
+          "losses": 4
+        },
+        "pixels": {
+          "psnr": {
+            "n": 9,
+            "direct": 20.687914900998393,
+            "code": 27.952836990356445,
+            "delta": 7.264922089358054,
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          },
+          "ssim": {
+            "n": 9,
+            "direct": 0.6009104191959572,
+            "code": 0.8296328657170647,
+            "delta": 0.22872244652110754,
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          },
+          "ssim_masked": {
+            "n": 9,
+            "direct": 0.6856161108726585,
+            "code": 0.9625331788897811,
+            "delta": 0.27691706801712257,
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          },
+          "preserved_fraction": {
+            "n": 9,
+            "direct": 0.8438730239868164,
+            "code": 0.8438730239868164,
+            "delta": 0.0,
+            "wins": 0,
+            "ties": 9,
+            "losses": 0
+          },
+          "unchanged": {
+            "n": 9,
+            "direct": 0.0004156434476246681,
+            "code": 0.8584901164739203,
+            "delta": 0.8580744730262956,
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "agreement": {
+          "n": 18,
+          "equal": 8,
+          "mean_absolute_difference": 0.26
+        }
+      },
+      "adjust": {
+        "primary": {
+          "n": 8,
+          "direct": 2.75,
+          "code": 3.375,
+          "delta": 0.625,
+          "wins": 5,
+          "ties": 2,
+          "losses": 1
+        },
+        "second": {
+          "n": 8,
+          "direct": 3.125,
+          "code": 3.75,
+          "delta": 0.625,
+          "wins": 5,
+          "ties": 3,
+          "losses": 0
+        },
+        "pixels": {
+          "psnr": {
+            "n": 8,
+            "direct": 21.15993261658794,
+            "code": 35.225974917411804,
+            "delta": 14.066042300823863,
+            "wins": 8,
+            "ties": 0,
+            "losses": 0
+          },
+          "ssim": {
+            "n": 8,
+            "direct": 0.5971544514543431,
+            "code": 0.8306432608132027,
+            "delta": 0.2334888093588596,
+            "wins": 8,
+            "ties": 0,
+            "losses": 0
+          },
+          "ssim_masked": {
+            "n": 8,
+            "direct": 0.6104711928109512,
+            "code": 0.8882954314677695,
+            "delta": 0.2778242386568182,
+            "wins": 8,
+            "ties": 0,
+            "losses": 0
+          },
+          "preserved_fraction": {
+            "n": 8,
+            "direct": 0.7792482376098633,
+            "code": 0.7792482376098633,
+            "delta": 0.0,
+            "wins": 0,
+            "ties": 8,
+            "losses": 0
+          },
+          "unchanged": {
+            "n": 8,
+            "direct": 0.0008504872922728363,
+            "code": 0.8343371819576425,
+            "delta": 0.8334866946653697,
+            "wins": 8,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "agreement": {
+          "n": 16,
+          "equal": 8,
+          "mean_absolute_difference": 0.41625
+        }
+      },
+      "replace": {
+        "primary": {
+          "n": 1,
+          "direct": 4.0,
+          "code": 4.33,
+          "delta": 0.33000000000000007,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "second": {
+          "n": 1,
+          "direct": 3.0,
+          "code": 4.33,
+          "delta": 1.33,
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "pixels": {
+          "psnr": {
+            "n": 1,
+            "direct": 13.37592440721987,
+            "code": 17.239532470703125,
+            "delta": 3.8636080634832553,
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "ssim": {
+            "n": 1,
+            "direct": 0.32679323908754454,
+            "code": 0.6069102158721537,
+            "delta": 0.2801169767846091,
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "ssim_masked": {
+            "n": 1,
+            "direct": 0.3990302484421992,
+            "code": 0.8533102496631901,
+            "delta": 0.45428000122099094,
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "preserved_fraction": {
+            "n": 1,
+            "direct": 0.657282829284668,
+            "code": 0.657282829284668,
+            "delta": 0.0,
+            "wins": 0,
+            "ties": 1,
+            "losses": 0
+          },
+          "unchanged": {
+            "n": 1,
+            "direct": 7.68995271404548e-05,
+            "code": 0.7032258626168184,
+            "delta": 0.703148963089678,
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "agreement": {
+          "n": 2,
+          "equal": 1,
+          "mean_absolute_difference": 0.5
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "ie-1103",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "4cc422d299c9eb2a1d809653f52b6e6104a9637374b8df468b11799e47fd5dca",
+      "mask_sha256": "e3ce76258fa00fa786b77fcce36884050bbfc8ef06ff2b8126f6e5d1dc71f7e4",
+      "inputs": {
+        "before.jpg": "0f9d5cb8170f72754de9e53592614a42cbb3c53f832ec0950650768677f00c1c",
+        "after.png": "4cc422d299c9eb2a1d809653f52b6e6104a9637374b8df468b11799e47fd5dca",
+        "rubric.txt": "7920af46e8fa64282f88eb501e34e3401abc7907d3440d13301f273ae952b3c4"
+      },
+      "label": "s31",
+      "category": "adjust",
+      "original_prompt": "Change the bicycle's color to red.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The red frame retains its lettering and convincing reflections. The basket weave, spokes and brick texture also change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Red paint follows the frame, rack and fenders cleanly. Highlights are a little intense, but the lettering remains legible.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 25.305067722080068,
+        "ssim": 0.7004275713695947,
+        "ssim_masked": 0.7453696721088133,
+        "preserved_fraction": 0.6652116775512695,
+        "valid_windows": 629419,
+        "unchanged": 0.0011497795777929106
+      }
+    },
+    {
+      "id": "ie-1103",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "5520d0321efb16e5efc730d5fc49310e3bd69c0cad27510387ea5d7230341059",
+      "mask_sha256": "e3ce76258fa00fa786b77fcce36884050bbfc8ef06ff2b8126f6e5d1dc71f7e4",
+      "inputs": {
+        "before.jpg": "0f9d5cb8170f72754de9e53592614a42cbb3c53f832ec0950650768677f00c1c",
+        "after.png": "5520d0321efb16e5efc730d5fc49310e3bd69c0cad27510387ea5d7230341059",
+        "rubric.txt": "7920af46e8fa64282f88eb501e34e3401abc7907d3440d13301f273ae952b3c4"
+      },
+      "label": "s12",
+      "category": "adjust",
+      "original_prompt": "Change the bicycle's color to red.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The frame and fenders turn glossy red. The basket weave changes visibly and the wheel spokes look smoother.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: The frame, fenders and rack turn red with clean edges and plausible reflections. The basket weave looks slightly different.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 33.8066520690918,
+        "ssim": 0.8353347905960469,
+        "ssim_masked": 0.9841331316942812,
+        "preserved_fraction": 0.6652116775512695,
+        "valid_windows": 629419,
+        "unchanged": 0.852349378158489
+      }
+    },
+    {
+      "id": "ie-1111",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "e517a617fd6b3737ca45087eb95aeeebc48ba9d7250e583e9ae6f73015042cfe",
+      "mask_sha256": "a596fbb8c28f567973c9cb63d76db8956f0564b054c04db84420582c8e5e6649",
+      "inputs": {
+        "before.jpg": "4f565a3ed1ecf5b2b83c5ba8e54d93fd51673f8b082ba5fc85e988aac9da8c25",
+        "after.png": "e517a617fd6b3737ca45087eb95aeeebc48ba9d7250e583e9ae6f73015042cfe",
+        "rubric.txt": "98989dbb2b6cbb96b982467b1914ee6adb9d57220119f735eebcdd0ac3860dc8"
+      },
+      "label": "s36",
+      "category": "adjust",
+      "original_prompt": "Change the wall color to light blue.",
+      "judgments": {
+        "primary": {
+          "score": 2.0,
+          "ratings": {
+            "Prompt Compliance": 2,
+            "Visual Seamlessness": 2,
+            "Physical & Detail Fidelity": 2
+          },
+          "raw": "Brief reasoning: The walls turn light blue, but the door hardware, hose, window details and vegetation are visibly redrawn.\nPrompt Compliance: 2\nVisual Seamlessness: 2\nPhysical & Detail Fidelity: 2"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: Both walls look convincingly light blue, but door hardware, window trim and surrounding foliage also changed.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 21.25422690678947,
+        "ssim": 0.5342286897146599,
+        "ssim_masked": 0.5646743409747922,
+        "preserved_fraction": 0.7758235931396484,
+        "valid_windows": 775917,
+        "unchanged": 0.00010079777753192954
+      }
+    },
+    {
+      "id": "ie-1111",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "a4c64628b2bcb055b5223a89b5091961a175cc746c7af44e233200b5ba32bf26",
+      "mask_sha256": "a596fbb8c28f567973c9cb63d76db8956f0564b054c04db84420582c8e5e6649",
+      "inputs": {
+        "before.jpg": "4f565a3ed1ecf5b2b83c5ba8e54d93fd51673f8b082ba5fc85e988aac9da8c25",
+        "after.png": "a4c64628b2bcb055b5223a89b5091961a175cc746c7af44e233200b5ba32bf26",
+        "rubric.txt": "98989dbb2b6cbb96b982467b1914ee6adb9d57220119f735eebcdd0ac3860dc8"
+      },
+      "label": "s21",
+      "category": "adjust",
+      "original_prompt": "Change the wall color to light blue.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: Both walls turn light blue, but the side wall loses deep shade and details around the windows and hose change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Light blue follows the log walls cleanly, although the shaded side looks unusually bright beneath the eaves.\nPrompt Compliance: 4\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 46.852699279785156,
+        "ssim": 0.904022333401998,
+        "ssim_masked": 0.9999868093045029,
+        "preserved_fraction": 0.7758235931396484,
+        "valid_windows": 775917,
+        "unchanged": 0.9946773856498383
+      }
+    },
+    {
+      "id": "ie-504",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "6bd780aa1808511c4079bdc6bf293ac55478f98e1668648d2fbb183d30f2a7b1",
+      "mask_sha256": "56b2018bfed80bc7ae9120e8a51f1c1822b2c295ea7a394db06b3a7b231d34f0",
+      "inputs": {
+        "before.jpg": "252219528e42b56836069d5a2984c4d01e18636299297ca0b229da927e71b081",
+        "after.png": "6bd780aa1808511c4079bdc6bf293ac55478f98e1668648d2fbb183d30f2a7b1",
+        "rubric.txt": "8fbd16c584f27ff9d4de0945a6067f947c98a9efa77b45d173d86e96001cec55"
+      },
+      "label": "s26",
+      "category": "remove",
+      "original_prompt": "Remove the camper van in the image and make the surrounding forest more seamless.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The forest fills the van area convincingly, but the folding chair and small camping table also disappear.\nPrompt Compliance: 3\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: Continuous trunks and leaves fill the camper area naturally, but the separate folding chair and small table also disappear.\nPrompt Compliance: 3\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 19.447424476323146,
+        "ssim": 0.5454456332946984,
+        "ssim_masked": 0.6053034974051144,
+        "preserved_fraction": 0.8961591720581055,
+        "valid_windows": 908929,
+        "unchanged": 0.00025965982434651393
+      }
+    },
+    {
+      "id": "ie-504",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "54838c918e56b2b549351f0e3fd5861bd5ede12b9c557348ee24345551414fa4",
+      "mask_sha256": "56b2018bfed80bc7ae9120e8a51f1c1822b2c295ea7a394db06b3a7b231d34f0",
+      "inputs": {
+        "before.jpg": "252219528e42b56836069d5a2984c4d01e18636299297ca0b229da927e71b081",
+        "after.png": "54838c918e56b2b549351f0e3fd5861bd5ede12b9c557348ee24345551414fa4",
+        "rubric.txt": "8fbd16c584f27ff9d4de0945a6067f947c98a9efa77b45d173d86e96001cec55"
+      },
+      "label": "s10",
+      "category": "remove",
+      "original_prompt": "Remove the camper van in the image and make the surrounding forest more seamless.",
+      "judgments": {
+        "primary": {
+          "score": 5.0,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 5
+          },
+          "raw": "Brief reasoning: Forest trunks and leaf litter continue naturally through the van and awning area. The campsite furniture and foreground remain intact.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 5"
+        },
+        "second": {
+          "score": 5.0,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 5
+          },
+          "raw": "Brief reasoning: The camper and awning disappear completely. Trunks, fallen leaves and canopy lighting continue seamlessly around the untouched camping furniture.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 5"
+        }
+      },
+      "pixels": {
+        "psnr": 30.159000396728516,
+        "ssim": 0.880239470321146,
+        "ssim_masked": 0.9811736425193519,
+        "preserved_fraction": 0.8961591720581055,
+        "valid_windows": 908929,
+        "unchanged": 0.906853423093336
+      }
+    },
+    {
+      "id": "ie-1050",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "eeb7e9132f65bfffec70bd64cb18b2e602e40a7464a5d745913930eeac1db56f",
+      "mask_sha256": "aa387031b5436ab97d1ce964732c46e368e5f2685de476d80693c4b329573fe9",
+      "inputs": {
+        "before.jpg": "9e1b9625710e06a6767f6ac1f1cbfaf5e9cd2f2374606065b403cd4b9cf2b774",
+        "after.png": "eeb7e9132f65bfffec70bd64cb18b2e602e40a7464a5d745913930eeac1db56f",
+        "rubric.txt": "3aebf2ff57db00a0dd268f5b3e50576a3624526816eac830733d442acb5f3067"
+      },
+      "label": "s05",
+      "category": "adjust",
+      "original_prompt": "Change the color of the person's shirt to blue.",
+      "judgments": {
+        "primary": {
+          "score": 2.0,
+          "ratings": {
+            "Prompt Compliance": 2,
+            "Visual Seamlessness": 2,
+            "Physical & Detail Fidelity": 2
+          },
+          "raw": "Brief reasoning: The inner collar turns blue, but the face, shoes and lantern lettering also change visibly.\nPrompt Compliance: 2\nVisual Seamlessness: 2\nPhysical & Detail Fidelity: 2"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The visible inner shirt becomes blue, but facial features, sleeve folds and ground texture also change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 23.823643189094618,
+        "ssim": 0.6943315203233311,
+        "ssim_masked": 0.6875445553478016,
+        "preserved_fraction": 0.9498987197875977,
+        "valid_windows": 968187,
+        "unchanged": 0.0005220668627094668
+      }
+    },
+    {
+      "id": "ie-1050",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "2710ff47241b51ba9f796d08a4720b0f5cd5d8ab607345c6c10a712dcd0ac15d",
+      "mask_sha256": "aa387031b5436ab97d1ce964732c46e368e5f2685de476d80693c4b329573fe9",
+      "inputs": {
+        "before.jpg": "9e1b9625710e06a6767f6ac1f1cbfaf5e9cd2f2374606065b403cd4b9cf2b774",
+        "after.png": "2710ff47241b51ba9f796d08a4720b0f5cd5d8ab607345c6c10a712dcd0ac15d",
+        "rubric.txt": "3aebf2ff57db00a0dd268f5b3e50576a3624526816eac830733d442acb5f3067"
+      },
+      "label": "s03",
+      "category": "adjust",
+      "original_prompt": "Change the color of the person's shirt to blue.",
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Only the outer garment turns vivid blue. Its folds and shadows remain convincing despite slightly smoother fabric.\nPrompt Compliance: 5\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        },
+        "second": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Blue covers the upper garment cleanly without affecting the face or trousers. The sleeve folds retain plausible shading.\nPrompt Compliance: 5\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 49.384910583496094,
+        "ssim": 0.9892020104133347,
+        "ssim_masked": 0.9999616144036773,
+        "preserved_fraction": 0.9498987197875977,
+        "valid_windows": 968187,
+        "unchanged": 0.9919732219858419
+      }
+    },
+    {
+      "id": "ie-479",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "07f33e017e9102918bd9c0bb39cda31f0f70b62c5a16d58e45b4e99a1e030817",
+      "mask_sha256": "cd012cf6f69e01e27a32e46a83fb670fa95763b52f924c2a89b9fa533ec62a7a",
+      "inputs": {
+        "before.jpg": "8a7dbdf2bd03fc9e1c6be4f0e927a3eedfa01971e27f0b36b59a0c6702dc7bdc",
+        "after.png": "07f33e017e9102918bd9c0bb39cda31f0f70b62c5a16d58e45b4e99a1e030817",
+        "rubric.txt": "057a93cf70c466589583379813624b3bf384fbd3db760f9240679e08d3f9ecb1"
+      },
+      "label": "s06",
+      "category": "remove",
+      "original_prompt": "Remove the bird in the foreground.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The bird vanishes cleanly among plausible fallen apples. Nearby fruit gains sharp detail and several foreground twigs disappear.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The bird is gone and fruit fills the gap naturally, though foreground apples and twigs change focus and lighting.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 20.26187276076048,
+        "ssim": 0.6601073188057264,
+        "ssim_masked": 0.7583228360841558,
+        "preserved_fraction": 0.846674919128418,
+        "valid_windows": 851243,
+        "unchanged": 0.0005406604843642114
+      }
+    },
+    {
+      "id": "ie-479",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "49fc8e2d3e315fd542f0fc43058c1b031ac6306a98252d881c338229f2f23333",
+      "mask_sha256": "cd012cf6f69e01e27a32e46a83fb670fa95763b52f924c2a89b9fa533ec62a7a",
+      "inputs": {
+        "before.jpg": "8a7dbdf2bd03fc9e1c6be4f0e927a3eedfa01971e27f0b36b59a0c6702dc7bdc",
+        "after.png": "49fc8e2d3e315fd542f0fc43058c1b031ac6306a98252d881c338229f2f23333",
+        "rubric.txt": "057a93cf70c466589583379813624b3bf384fbd3db760f9240679e08d3f9ecb1"
+      },
+      "label": "s22",
+      "category": "remove",
+      "original_prompt": "Remove the bird in the foreground.",
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The bird disappears completely. The exposed apples match the surrounding blur, though the restored ground looks slightly soft.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 4.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The bird disappears completely. Soft fruit outlines and increasingly sharp ground texture match the original depth of field.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 29.266319274902344,
+        "ssim": 0.8526103621202777,
+        "ssim_masked": 0.982976974427333,
+        "preserved_fraction": 0.846674919128418,
+        "valid_windows": 851243,
+        "unchanged": 0.8824761799633477
+      }
+    },
+    {
+      "id": "ie-624",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "c5608337fa7131a16d649755b95741bbb3001f366a9f2bcb3c4101fc3b6b3c35",
+      "mask_sha256": "ebd623446114f993d1dd47e100f7be9734e7dccbc1520341c37af78552459fe9",
+      "inputs": {
+        "before.jpg": "b30c5b33401a151ef1bed50a6cb4aeadd50148f82147d000b07521cad111a2de",
+        "after.png": "c5608337fa7131a16d649755b95741bbb3001f366a9f2bcb3c4101fc3b6b3c35",
+        "rubric.txt": "7f1f1f2d8a291ed5dfbabba0206be833bb3a1bcb6beda4b0af0248260d1764c8"
+      },
+      "label": "s04",
+      "category": "replace",
+      "original_prompt": "Replace the brown suitcase in the image with a large potted plant.",
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The large potted hydrangea fully replaces the suitcase and casts a convincing shadow. Nearby weeds and gravel change slightly.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: A large hydrangea replaces the suitcase with convincing shadows. Surrounding weeds, stone texture and gravel are also redrawn.\nPrompt Compliance: 3\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 13.37592440721987,
+        "ssim": 0.32679323908754454,
+        "ssim_masked": 0.3990302484421992,
+        "preserved_fraction": 0.657282829284668,
+        "valid_windows": 656926,
+        "unchanged": 7.68995271404548e-05
+      }
+    },
+    {
+      "id": "ie-624",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "88eab54df8554a4191d3ea26ee008e0a263da7155677f6a72c06e6274d56f296",
+      "mask_sha256": "ebd623446114f993d1dd47e100f7be9734e7dccbc1520341c37af78552459fe9",
+      "inputs": {
+        "before.jpg": "b30c5b33401a151ef1bed50a6cb4aeadd50148f82147d000b07521cad111a2de",
+        "after.png": "88eab54df8554a4191d3ea26ee008e0a263da7155677f6a72c06e6274d56f296",
+        "rubric.txt": "7f1f1f2d8a291ed5dfbabba0206be833bb3a1bcb6beda4b0af0248260d1764c8"
+      },
+      "label": "s13",
+      "category": "replace",
+      "original_prompt": "Replace the brown suitcase in the image with a large potted plant.",
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: A large leafy plant fully replaces the suitcase. The pot feels grounded, though its shadow looks slightly strong.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: A large potted plant fully replaces the suitcase. The pot sits firmly, though leaves look sharper than nearby weeds.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 17.239532470703125,
+        "ssim": 0.6069102158721537,
+        "ssim_masked": 0.8533102496631901,
+        "preserved_fraction": 0.657282829284668,
+        "valid_windows": 656926,
+        "unchanged": 0.7032258626168184
+      }
+    },
+    {
+      "id": "ie-1122",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "3f2be151db6026a0e5876181ec5b3f38800625d8eaa306da1fe89d8a47b08f69",
+      "mask_sha256": "8d18edb3fe932326168df0debf0d81fc9ef42f191f3fe6c94e8ade1a3b6fb4d1",
+      "inputs": {
+        "before.jpg": "bb38aa61f3495789094f6a63f579d3874d56ac3f7de96f166413f407f4ccafb1",
+        "after.png": "3f2be151db6026a0e5876181ec5b3f38800625d8eaa306da1fe89d8a47b08f69",
+        "rubric.txt": "01154af91fdff0115fd0112f37b30f9ed873c90b2db09824a7075c798f8d27b8"
+      },
+      "label": "s01",
+      "category": "adjust",
+      "original_prompt": "Change the color of the telephone booth to blue.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The booth is convincingly blue with realistic chipped paint, though the crowns and surrounding foliage have been redrawn.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The blue booth retains its shape and legible signs, but glass wear, branches and surrounding grass also change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 22.342939578251272,
+        "ssim": 0.55550654445517,
+        "ssim_masked": 0.6200897113300706,
+        "preserved_fraction": 0.6734809875488281,
+        "valid_windows": 672440,
+        "unchanged": 0.0020051090632062485
+      }
+    },
+    {
+      "id": "ie-1122",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "46e546321475a58a3e561c9fe8f43103c79d2f971bf8943e6b23eb2cbf76e81f",
+      "mask_sha256": "8d18edb3fe932326168df0debf0d81fc9ef42f191f3fe6c94e8ade1a3b6fb4d1",
+      "inputs": {
+        "before.jpg": "bb38aa61f3495789094f6a63f579d3874d56ac3f7de96f166413f407f4ccafb1",
+        "after.png": "46e546321475a58a3e561c9fe8f43103c79d2f971bf8943e6b23eb2cbf76e81f",
+        "rubric.txt": "01154af91fdff0115fd0112f37b30f9ed873c90b2db09824a7075c798f8d27b8"
+      },
+      "label": "s32",
+      "category": "adjust",
+      "original_prompt": "Change the color of the telephone booth to blue.",
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Blue paint covers the booth cleanly and preserves its weathered look. The trim appears slightly sharper than the surroundings.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: The booth is fully blue with intact lettering, but unusually crisp paint chips contrast with the softer surroundings.\nPrompt Compliance: 4\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 33.673988342285156,
+        "ssim": 0.8125198532579062,
+        "ssim_masked": 0.9991594367389144,
+        "preserved_fraction": 0.6734809875488281,
+        "valid_windows": 672440,
+        "unchanged": 0.9619383287359317
+      }
+    },
+    {
+      "id": "ie-521",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "7ac938c2c96238437a98d5e8537069807f69153b3af7b70228870e791b29540a",
+      "mask_sha256": "e6aa8f0c18149c224d41080286ee634bb36d36665c0144904a9a854d2c4da77b",
+      "inputs": {
+        "before.jpg": "3cfff6618163403f60635360311de58d7792dad0fecf52b99268f5ef7eb8e3ac",
+        "after.png": "7ac938c2c96238437a98d5e8537069807f69153b3af7b70228870e791b29540a",
+        "rubric.txt": "7174ed6ad921574ce1208370459a1e1adf44aa7ae86be95721e7c585ee02f180"
+      },
+      "label": "s25",
+      "category": "remove",
+      "original_prompt": "Remove the house in the image.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The main house disappears into a plausible lawn, but neighboring buildings vanish too and the flower bed changes substantially.\nPrompt Compliance: 3\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 2.67,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 2
+          },
+          "raw": "Brief reasoning: The main house vanishes into a convincing lawn, but both neighboring structures disappear and the flowerbed changes extensively.\nPrompt Compliance: 3\nVisual Naturalness: 3\nPhysical & Detail Integrity: 2"
+        }
+      },
+      "pixels": {
+        "psnr": 17.792161301268205,
+        "ssim": 0.46615298543546907,
+        "ssim_masked": 0.6321239755414475,
+        "preserved_fraction": 0.7124423980712891,
+        "valid_windows": 699630,
+        "unchanged": 0.00040827253865203134
+      }
+    },
+    {
+      "id": "ie-521",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "b7d0cd2c8045fdc695a38312358de951b1934aafdd2209c033f1cb5bda72e1a6",
+      "mask_sha256": "e6aa8f0c18149c224d41080286ee634bb36d36665c0144904a9a854d2c4da77b",
+      "inputs": {
+        "before.jpg": "3cfff6618163403f60635360311de58d7792dad0fecf52b99268f5ef7eb8e3ac",
+        "after.png": "b7d0cd2c8045fdc695a38312358de951b1934aafdd2209c033f1cb5bda72e1a6",
+        "rubric.txt": "7174ed6ad921574ce1208370459a1e1adf44aa7ae86be95721e7c585ee02f180"
+      },
+      "label": "s35",
+      "category": "remove",
+      "original_prompt": "Remove the house in the image.",
+      "judgments": {
+        "primary": {
+          "score": 4.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: Only the main house vanishes. Both neighboring buildings remain, and the exposed trees, sky and lawn blend naturally.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The house disappears convincingly. Reconstructed trees look slightly soft, and the neighboring blue roof changes shape.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 24.23541259765625,
+        "ssim": 0.6864934579707952,
+        "ssim_masked": 0.933078527296824,
+        "preserved_fraction": 0.7124423980712891,
+        "valid_windows": 699630,
+        "unchanged": 0.6818111237534301
+      }
+    },
+    {
+      "id": "ie-472",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "7aae12745a45309e1a0171267e740955363c47bded52032e388d79c33e82a340",
+      "mask_sha256": "e4bcafca384b9eaa96b2346744c74b1bce66f9b0ff2c441b4e80025a8fbf5148",
+      "inputs": {
+        "before.jpg": "6ed4f2e605cf583f2c84c4fddc02273f346c922bbf5bc446b16fc203121b52c5",
+        "after.png": "7aae12745a45309e1a0171267e740955363c47bded52032e388d79c33e82a340",
+        "rubric.txt": "a7ee35546e48068571fd82de464fd4f3af7c299ec78d614a9308b2cfe3501984"
+      },
+      "label": "s23",
+      "category": "remove",
+      "original_prompt": "Remove the child standing near the edge of the water.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The child vanishes into continuous ripples and shoreline rocks. Distant buildings and foreground grass look sharper and more saturated.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: Ripples and rocks continue naturally where the child stood. Distant hillside details and overall saturation also change.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 22.20006044644293,
+        "ssim": 0.7029623118417492,
+        "ssim_masked": 0.7247490676983599,
+        "preserved_fraction": 0.9698543548583984,
+        "valid_windows": 990413,
+        "unchanged": 5.8999022582859215e-06
+      }
+    },
+    {
+      "id": "ie-472",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "0d331b0f6ced54546e310923a1dc66944fa2c46464a66ccec0f2a4feceda3e98",
+      "mask_sha256": "e4bcafca384b9eaa96b2346744c74b1bce66f9b0ff2c441b4e80025a8fbf5148",
+      "inputs": {
+        "before.jpg": "6ed4f2e605cf583f2c84c4fddc02273f346c922bbf5bc446b16fc203121b52c5",
+        "after.png": "0d331b0f6ced54546e310923a1dc66944fa2c46464a66ccec0f2a4feceda3e98",
+        "rubric.txt": "a7ee35546e48068571fd82de464fd4f3af7c299ec78d614a9308b2cfe3501984"
+      },
+      "label": "s15",
+      "category": "remove",
+      "original_prompt": "Remove the child standing near the edge of the water.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The child and shadow are gone, but unusually regular ripples and sharper rock textures reveal the repaired area.\nPrompt Compliance: 5\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 2,
+            "Physical & Detail Integrity": 2
+          },
+          "raw": "Brief reasoning: The child is fully removed, but sharply bounded patches of finer ripples and streaked rocks reveal the edit.\nPrompt Compliance: 5\nVisual Naturalness: 2\nPhysical & Detail Integrity: 2"
+        }
+      },
+      "pixels": {
+        "psnr": 30.46151351928711,
+        "ssim": 0.9551527465534234,
+        "ssim_masked": 0.9863519244731708,
+        "preserved_fraction": 0.9698543548583984,
+        "valid_windows": 990413,
+        "unchanged": 0.939520101950311
+      }
+    },
+    {
+      "id": "ie-1085",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "0f05571fd5bf43a117a99a5773750c0be4a762869d9020921cccefbaecd430ab",
+      "mask_sha256": "a4f6f33f7d638eb894ab7b51cb18003250a2b925b5fc6aa39f3d1b0add2cf0f3",
+      "inputs": {
+        "before.jpg": "09cca7b3e5d873aeee6c8317b86db8306d3c43f56cc375e41f7f18dae8df8dc8",
+        "after.png": "0f05571fd5bf43a117a99a5773750c0be4a762869d9020921cccefbaecd430ab",
+        "rubric.txt": "aaae0b6869f744f172aba51505e328d0e872d836fbfe8f6db00fb321a361572a"
+      },
+      "label": "s29",
+      "category": "adjust",
+      "original_prompt": "Change the motorcycle's body color to matte black.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: Matte black panels show realistic diffuse highlights, but the engine details, hedge texture and paving also change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The tank and fenders read as matte black. Changes to paving, foliage and engine details reduce preservation.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 22.08670928366853,
+        "ssim": 0.6291000496704439,
+        "ssim_masked": 0.6195611594280985,
+        "preserved_fraction": 0.762476921081543,
+        "valid_windows": 757857,
+        "unchanged": 0.0001325803768534674
+      }
+    },
+    {
+      "id": "ie-1085",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "bb1fa43a7f3196f939e8cb8ed4b66398746e272303fcd5cc3fff4a5d3132dc81",
+      "mask_sha256": "a4f6f33f7d638eb894ab7b51cb18003250a2b925b5fc6aa39f3d1b0add2cf0f3",
+      "inputs": {
+        "before.jpg": "09cca7b3e5d873aeee6c8317b86db8306d3c43f56cc375e41f7f18dae8df8dc8",
+        "after.png": "bb1fa43a7f3196f939e8cb8ed4b66398746e272303fcd5cc3fff4a5d3132dc81",
+        "rubric.txt": "aaae0b6869f744f172aba51505e328d0e872d836fbfe8f6db00fb321a361572a"
+      },
+      "label": "s34",
+      "category": "adjust",
+      "original_prompt": "Change the motorcycle's body color to matte black.",
+      "judgments": {
+        "primary": {
+          "score": 2.0,
+          "ratings": {
+            "Prompt Compliance": 2,
+            "Visual Seamlessness": 2,
+            "Physical & Detail Fidelity": 2
+          },
+          "raw": "Brief reasoning: The matte finish looks convincing, but the rear light disappears, the fender changes contour and the tire tread changes.\nPrompt Compliance: 2\nVisual Seamlessness: 2\nPhysical & Detail Fidelity: 2"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The matte black finish catches light naturally, though the rear fender outline and tire tread change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 33.71317672729492,
+        "ssim": 0.876243042215469,
+        "ssim_masked": 0.9960460291440233,
+        "preserved_fraction": 0.762476921081543,
+        "valid_windows": 757857,
+        "unchanged": 0.9328080148590083
+      }
+    },
+    {
+      "id": "ie-539",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "6d154b9c389d71fd9a93e0fe46e8ba37b942e72312761b576aa427de67fa120e",
+      "mask_sha256": "ce8571f7f328af083ea737a9c58c7f1c0bd545d66403d22fdf0080a4fa180b03",
+      "inputs": {
+        "before.jpg": "b0a57a1fe9429a3a96fe84ee9b11ae5a5f52b5eebe6dfd5f5b7e80baff82b6a4",
+        "after.png": "6d154b9c389d71fd9a93e0fe46e8ba37b942e72312761b576aa427de67fa120e",
+        "rubric.txt": "ac7e3651d34b5aef73a3b483e2a7419804796e648ceeb8a7d6171d9505c4d484"
+      },
+      "label": "s09",
+      "category": "remove",
+      "original_prompt": "Remove the table and the flower vase in the foreground.",
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: Both targets disappear. The chairs and floor look convincing, though the wicker sliver at the left edge vanishes too.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The table and vase are fully removed. Reconstructed chairs cast convincing shadows, though wicker and distant foliage details change.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 17.664698760856265,
+        "ssim": 0.6486094591925357,
+        "ssim_masked": 0.6563051161258797,
+        "preserved_fraction": 0.9874000549316406,
+        "valid_windows": 1010462,
+        "unchanged": 0.00037088405623529505
+      }
+    },
+    {
+      "id": "ie-539",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "bbc436f55cac505f208194b7d7ab9d206878d56cfb2a644aa86bb227fc300951",
+      "mask_sha256": "ce8571f7f328af083ea737a9c58c7f1c0bd545d66403d22fdf0080a4fa180b03",
+      "inputs": {
+        "before.jpg": "b0a57a1fe9429a3a96fe84ee9b11ae5a5f52b5eebe6dfd5f5b7e80baff82b6a4",
+        "after.png": "bbc436f55cac505f208194b7d7ab9d206878d56cfb2a644aa86bb227fc300951",
+        "rubric.txt": "ac7e3651d34b5aef73a3b483e2a7419804796e648ceeb8a7d6171d9505c4d484"
+      },
+      "label": "s28",
+      "category": "remove",
+      "original_prompt": "Remove the table and the flower vase in the foreground.",
+      "judgments": {
+        "primary": {
+          "score": 3.33,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The table and vase vanish. Floor perspective holds, but the wicker texture changes abruptly across the central chair.\nPrompt Compliance: 4\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The table and vase are gone. Chair shadows look natural, but the floor grid shifts and a wicker edge disappears.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 19.16228485107422,
+        "ssim": 0.8561490914333572,
+        "ssim_masked": 0.8678918937757619,
+        "preserved_fraction": 0.9874000549316406,
+        "valid_windows": 1010462,
+        "unchanged": 0.7868633639956576
+      }
+    },
+    {
+      "id": "ie-1140",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "09b87f0fe13d8226262abbf8ab4029d53385be0c6258a0a981605bff42efc981",
+      "mask_sha256": "16ddd770694b67728695ab8848462639e0779b1dac79869cc9890932b645ab81",
+      "inputs": {
+        "before.jpg": "1ba4068f585ac2c5f04eac893a09d72b99e3bdb8c0beab8db0298284519fff96",
+        "after.png": "09b87f0fe13d8226262abbf8ab4029d53385be0c6258a0a981605bff42efc981",
+        "rubric.txt": "97aca74f0d981f6f3ab85eec3967b646f405b73c0167f52fcfebeca66b44d2e1"
+      },
+      "label": "s17",
+      "category": "adjust",
+      "original_prompt": "Change the surface color of the object to a solid shade of blue.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The entire dress becomes solid blue, though the waist gathers, edge stitching and original creases have been redrawn.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The dress is uniformly blue, but extra stitching, more regular gathers and softened wrinkles change the original fabric details.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 7.2637094402744715,
+        "ssim": 0.2285601637969217,
+        "ssim_masked": 0.10334685952429644,
+        "preserved_fraction": 0.7112665176391602,
+        "valid_windows": 724158,
+        "unchanged": 0.0
+      }
+    },
+    {
+      "id": "ie-1140",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "bece1e217b512cedde6947cb3849d4a7ce79b97a9196f10db5043749f57b4655",
+      "mask_sha256": "16ddd770694b67728695ab8848462639e0779b1dac79869cc9890932b645ab81",
+      "inputs": {
+        "before.jpg": "1ba4068f585ac2c5f04eac893a09d72b99e3bdb8c0beab8db0298284519fff96",
+        "after.png": "bece1e217b512cedde6947cb3849d4a7ce79b97a9196f10db5043749f57b4655",
+        "rubric.txt": "97aca74f0d981f6f3ab85eec3967b646f405b73c0167f52fcfebeca66b44d2e1"
+      },
+      "label": "s19",
+      "category": "adjust",
+      "original_prompt": "Change the surface color of the object to a solid shade of blue.",
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Both prints become solid blue while the silhouette, backdrop and shading remain convincing. Some fabric folds look slightly smoother.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Solid blue replaces both prints cleanly. The silhouette holds and the shading is plausible, though several pleats are smoother.\nPrompt Compliance: 4\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 7.699244499206543,
+        "ssim": 0.37104440876512546,
+        "ssim_masked": 0.13081245255844562,
+        "preserved_fraction": 0.7112665176391602,
+        "valid_windows": 724158,
+        "unchanged": 3.8883533091897876e-05
+      }
+    },
+    {
+      "id": "ie-1100",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "497f9c6cce78a4f04dbb59cd33898e6d61dd70fd0599c727444dd456783289b4",
+      "mask_sha256": "8f6c3bafea63beae867dfedfc33acd4f14d6adc2a63f30c13d035f657347ce7e",
+      "inputs": {
+        "before.jpg": "81101fe41b0093cc47c4a34ca5ea3de5e894d78b1e50d6f7c3c86ed8e03b24d9",
+        "after.png": "497f9c6cce78a4f04dbb59cd33898e6d61dd70fd0599c727444dd456783289b4",
+        "rubric.txt": "716973b37e70dfb55126bb89a98d01d20ecc4df9b62e28ad5e59322c1b784d78"
+      },
+      "label": "s11",
+      "category": "adjust",
+      "original_prompt": "Change the color of the bicycle to red.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The red frame has convincing highlights, but the branding, crank details and surrounding grass change.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The frame turns red, but the brand changes from Giant to Specialized and the crank position shifts.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 22.003109481758976,
+        "ssim": 0.6937526905982611,
+        "ssim_masked": 0.715625783954513,
+        "preserved_fraction": 0.9212474822998047,
+        "valid_windows": 931326,
+        "unchanged": 0.002775368064944234
+      }
+    },
+    {
+      "id": "ie-1100",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "27c7cfb7d409ff2d517a1766a493acd520c1a4b37ccf6341e481523c84650350",
+      "mask_sha256": "8f6c3bafea63beae867dfedfc33acd4f14d6adc2a63f30c13d035f657347ce7e",
+      "inputs": {
+        "before.jpg": "81101fe41b0093cc47c4a34ca5ea3de5e894d78b1e50d6f7c3c86ed8e03b24d9",
+        "after.png": "27c7cfb7d409ff2d517a1766a493acd520c1a4b37ccf6341e481523c84650350",
+        "rubric.txt": "716973b37e70dfb55126bb89a98d01d20ecc4df9b62e28ad5e59322c1b784d78"
+      },
+      "label": "s02",
+      "category": "adjust",
+      "original_prompt": "Change the color of the bicycle to red.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The frame turns bright red, but lettering disappears and the crankset changes. The new paint looks unusually smooth.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: Red covers the frame and fork cleanly, but the original lettering vanishes and the crank changes position.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 35.56850051879883,
+        "ssim": 0.9556356064965629,
+        "ssim_masked": 0.9964562831960683,
+        "preserved_fraction": 0.9212474822998047,
+        "valid_windows": 931326,
+        "unchanged": 0.9633819117637925
+      }
+    },
+    {
+      "id": "ie-530",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "da72aa20689806c9459d82acd3204357097e7f18d0f18b3c59fc0e2792899593",
+      "mask_sha256": "477b752618bcf37b38f1b150df39314812676f72fa57023a2cf9ca7943ea4f0e",
+      "inputs": {
+        "before.jpg": "d4e34a9aadd317599d7afd24686dc4a6210d491857d6bfa4cada7fd4c2bb450f",
+        "after.png": "da72aa20689806c9459d82acd3204357097e7f18d0f18b3c59fc0e2792899593",
+        "rubric.txt": "6b478dcee02e0db44ed4fc83a6ae3d1892085bfb19d6179f0bf82ec41bc1e909"
+      },
+      "label": "s18",
+      "category": "remove",
+      "original_prompt": "Remove the footprint in the sand.",
+      "judgments": {
+        "primary": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The footprint disappears into evenly lit sand. Focus falls off naturally, though a few small dark grains disappear too.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The footprint vanishes into evenly lit sand. Focus falls off naturally, though several surrounding specks and grain patterns change.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 25.959368523967356,
+        "ssim": 0.695068326189943,
+        "ssim_masked": 0.7459669069768676,
+        "preserved_fraction": 0.9054784774780273,
+        "valid_windows": 919246,
+        "unchanged": 0.00038442782920450824
+      }
+    },
+    {
+      "id": "ie-530",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "ef7323a58fc563ba2c3edcb89fec1ef2d515fe72c8362db793adcc9b92eed955",
+      "mask_sha256": "477b752618bcf37b38f1b150df39314812676f72fa57023a2cf9ca7943ea4f0e",
+      "inputs": {
+        "before.jpg": "d4e34a9aadd317599d7afd24686dc4a6210d491857d6bfa4cada7fd4c2bb450f",
+        "after.png": "ef7323a58fc563ba2c3edcb89fec1ef2d515fe72c8362db793adcc9b92eed955",
+        "rubric.txt": "6b478dcee02e0db44ed4fc83a6ae3d1892085bfb19d6179f0bf82ec41bc1e909"
+      },
+      "label": "s07",
+      "category": "remove",
+      "original_prompt": "Remove the footprint in the sand.",
+      "judgments": {
+        "primary": {
+          "score": 3.33,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The footprint disappears, but nearby dark specks vanish and the filled sand shows a conspicuously uniform grain pattern.\nPrompt Compliance: 4\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.33,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The footprint disappears, but nearby dark flecks vanish too. A patch of unusually uniform sand marks the former impression.\nPrompt Compliance: 4\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 30.95479965209961,
+        "ssim": 0.873534265481357,
+        "ssim_masked": 0.9588784359424061,
+        "preserved_fraction": 0.9054784774780273,
+        "valid_windows": 919246,
+        "unchanged": 0.8462573054452885
+      }
+    },
+    {
+      "id": "ie-531",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "14c53009d519b97aaedc61581d553e24d52e50da0a8cd9521493aa74c7c4a73b",
+      "mask_sha256": "e1b7566112365ce9550cd764287c35fd8a26ee62239ae3dd96597b34ee87564f",
+      "inputs": {
+        "before.jpg": "e3ac5d7ed1747517551e845b5fcd82f8543e15f1428130493459652ad64a92d3",
+        "after.png": "14c53009d519b97aaedc61581d553e24d52e50da0a8cd9521493aa74c7c4a73b",
+        "rubric.txt": "7613a6b599012497f9bb671128bffdb6b219f99566442b9a4962751ecb94198a"
+      },
+      "label": "s16",
+      "category": "remove",
+      "original_prompt": "Remove the Adidas sneakers in the foreground, maintaining the focus on the embroidered traditional outfit.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: Both sneakers disappear and the embroidery remains prominent, but the lower ruffles change and the pendant gains an extra bell.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: Both sneakers and shadows are gone. The embroidery stands out, although the gold hem and extended tassel change its design.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 15.858710136293242,
+        "ssim": 0.5090870066338518,
+        "ssim_masked": 0.6039996606145471,
+        "preserved_fraction": 0.8410377502441406,
+        "valid_windows": 846283,
+        "unchanged": 0.000526141522998281
+      }
+    },
+    {
+      "id": "ie-531",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "bdaa114194c6fa50c324a74ed232232f598d6bf66570985e98f5d1a2f6b659a8",
+      "mask_sha256": "e1b7566112365ce9550cd764287c35fd8a26ee62239ae3dd96597b34ee87564f",
+      "inputs": {
+        "before.jpg": "e3ac5d7ed1747517551e845b5fcd82f8543e15f1428130493459652ad64a92d3",
+        "after.png": "bdaa114194c6fa50c324a74ed232232f598d6bf66570985e98f5d1a2f6b659a8",
+        "rubric.txt": "7613a6b599012497f9bb671128bffdb6b219f99566442b9a4962751ecb94198a"
+      },
+      "label": "s27",
+      "category": "remove",
+      "original_prompt": "Remove the Adidas sneakers in the foreground, maintaining the focus on the embroidered traditional outfit.",
+      "judgments": {
+        "primary": {
+          "score": 2.33,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Naturalness": 2,
+            "Physical & Detail Integrity": 2
+          },
+          "raw": "Brief reasoning: The embroidery remains intact, but two dark sole shadows and shoe-shaped patches leave obvious removal marks on the floor.\nPrompt Compliance: 3\nVisual Naturalness: 2\nPhysical & Detail Integrity: 2"
+        },
+        "second": {
+          "score": 2.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 2,
+            "Physical & Detail Integrity": 2
+          },
+          "raw": "Brief reasoning: Both sneakers disappear and embroidery remains prominent, but two distinct shoe shadows and abrupt rectangular floor patches remain.\nPrompt Compliance: 4\nVisual Naturalness: 2\nPhysical & Detail Integrity: 2"
+        }
+      },
+      "pixels": {
+        "psnr": 25.333585739135742,
+        "ssim": 0.823507043403699,
+        "ssim_masked": 0.9789300446773694,
+        "preserved_fraction": 0.8410377502441406,
+        "valid_windows": 846283,
+        "unchanged": 0.9310278356079883
+      }
+    },
+    {
+      "id": "ie-483",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "3210b33af90b68460c819ad8f54cce24fe70f3e9b879d638b5ff05aa1f18e7d7",
+      "mask_sha256": "01d1a867a18268c7ee626ef8a078c31eefb15ae0843cb2b64bd8712d86e8e192",
+      "inputs": {
+        "before.jpg": "4a06e05a36eae057f4cdd9add9a7af8973eb76a30db5b6478699d6ddde2cfce6",
+        "after.png": "3210b33af90b68460c819ad8f54cce24fe70f3e9b879d638b5ff05aa1f18e7d7",
+        "rubric.txt": "503ac809ba95f841054ccaf314f336fc91e9d6c55e66527187b74ea47a381b11"
+      },
+      "label": "s33",
+      "category": "remove",
+      "original_prompt": "Remove the dog wearing goggles sitting in the vehicle.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The dog and goggles vanish, revealing a convincingly sunlit seat. The steering wheel and nearby hardware change slightly.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The dog and goggles vanish completely. Sunlight falls naturally across the seat, though nearby bolts and scratches change slightly.\nPrompt Compliance: 4\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 21.86449484254977,
+        "ssim": 0.6956887489177322,
+        "ssim_masked": 0.7862783835626713,
+        "preserved_fraction": 0.8215694427490234,
+        "valid_windows": 826100,
+        "unchanged": 0.000971586041663281
+      }
+    },
+    {
+      "id": "ie-483",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "f16e1497d86ecb5ecc591823a1871946382489d8f4b7d5b9506af9cf034ce1c4",
+      "mask_sha256": "01d1a867a18268c7ee626ef8a078c31eefb15ae0843cb2b64bd8712d86e8e192",
+      "inputs": {
+        "before.jpg": "4a06e05a36eae057f4cdd9add9a7af8973eb76a30db5b6478699d6ddde2cfce6",
+        "after.png": "f16e1497d86ecb5ecc591823a1871946382489d8f4b7d5b9506af9cf034ce1c4",
+        "rubric.txt": "503ac809ba95f841054ccaf314f336fc91e9d6c55e66527187b74ea47a381b11"
+      },
+      "label": "s08",
+      "category": "remove",
+      "original_prompt": "Remove the dog wearing goggles sitting in the vehicle.",
+      "judgments": {
+        "primary": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The dog and goggles disappear completely. The restored seat and box align well, though their edges look slightly sharper.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        },
+        "second": {
+          "score": 4.0,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The dog and goggles are gone. The seat and box align well, but their detail exceeds the surrounding interior.\nPrompt Compliance: 5\nVisual Naturalness: 3\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 29.853740692138672,
+        "ssim": 0.8642124942007069,
+        "ssim_masked": 0.9903428243346625,
+        "preserved_fraction": 0.8215694427490234,
+        "valid_windows": 826100,
+        "unchanged": 0.9298798112081794
+      }
+    },
+    {
+      "id": "ie-1133",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "359986e92c00df9c434e79d7551d4adfc77b519c1d837ac4b8f8e916ee089845",
+      "mask_sha256": "7976981a66ad1dcd724345cfa7b9385c990f7bc5404beb79fa4ae44da6587c5c",
+      "inputs": {
+        "before.jpg": "44d7031d62303143518a74797a79e557533ee61482c6da5983e4d2a7e656559c",
+        "after.png": "359986e92c00df9c434e79d7551d4adfc77b519c1d837ac4b8f8e916ee089845",
+        "rubric.txt": "df3f145d808eaa840470d2d7bc657c646728bbea6843cabf508c9d89bbc845a8"
+      },
+      "label": "s14",
+      "category": "adjust",
+      "original_prompt": "Change the color of the sliced steak to red.",
+      "judgments": {
+        "primary": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The steak turns red with a convincing charred crust, but the sauce and side dish also gain saturation and gloss.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        },
+        "second": {
+          "score": 3.0,
+          "ratings": {
+            "Prompt Compliance": 3,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 3
+          },
+          "raw": "Brief reasoning: The slices are distinctly red, but the sauce and side dish also gain saturation and stronger highlights.\nPrompt Compliance: 3\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 25.200055330786128,
+        "ssim": 0.7413283817063624,
+        "ssim_masked": 0.8275574598192241,
+        "preserved_fraction": 0.7745800018310547,
+        "valid_windows": 778858,
+        "unchanged": 0.0001181966151444338
+      }
+    },
+    {
+      "id": "ie-1133",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "a4edd9aa3216eba3490a5257b9ce8a4efa417eb454daa5f584e4dcfc8610c6a2",
+      "mask_sha256": "7976981a66ad1dcd724345cfa7b9385c990f7bc5404beb79fa4ae44da6587c5c",
+      "inputs": {
+        "before.jpg": "44d7031d62303143518a74797a79e557533ee61482c6da5983e4d2a7e656559c",
+        "after.png": "a4edd9aa3216eba3490a5257b9ce8a4efa417eb454daa5f584e4dcfc8610c6a2",
+        "rubric.txt": "df3f145d808eaa840470d2d7bc657c646728bbea6843cabf508c9d89bbc845a8"
+      },
+      "label": "s30",
+      "category": "adjust",
+      "original_prompt": "Change the color of the sliced steak to red.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 4,
+            "Visual Seamlessness": 3,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Red interiors and browned edges look plausible. The steak appears noticeably sharper and glossier than the accompanying food.\nPrompt Compliance: 4\nVisual Seamlessness: 3\nPhysical & Detail Fidelity: 4"
+        },
+        "second": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Seamlessness": 4,
+            "Physical & Detail Fidelity": 4
+          },
+          "raw": "Brief reasoning: Red interiors blend into the seared crust without spill. Moisture highlights are convincing, though sharper than the surrounding food.\nPrompt Compliance: 5\nVisual Seamlessness: 4\nPhysical & Detail Fidelity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 41.10862731933594,
+        "ssim": 0.9011440413591784,
+        "ssim_masked": 0.9998076947022428,
+        "preserved_fraction": 0.7745800018310547,
+        "valid_windows": 778858,
+        "unchanged": 0.9775303309751467
+      }
+    },
+    {
+      "id": "ie-533",
+      "arm": "direct",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "ab48e5869e215711f74c5c1252b252cb3d75f4e7d9f92c14d25b1ddd73cbc89f",
+      "mask_sha256": "35c7ddd32164a1bf7144e241716fabc280047541e5e6923d2393d31aaf1650a8",
+      "inputs": {
+        "before.jpg": "c5f47e1eb404b2dd0acbfe840c8c9cb07d591bef6a0e84d9b5d85fd23716fe9a",
+        "after.png": "ab48e5869e215711f74c5c1252b252cb3d75f4e7d9f92c14d25b1ddd73cbc89f",
+        "rubric.txt": "e0844c70a5bf207e38be3cdb1fd58ce01dcc5037aef83c8edd8e41922e791722"
+      },
+      "label": "s20",
+      "category": "remove",
+      "original_prompt": "Remove the white baby onesie from the image.",
+      "judgments": {
+        "primary": {
+          "score": 5.0,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 5,
+            "Physical & Detail Integrity": 5
+          },
+          "raw": "Brief reasoning: The onesie and its shadow vanish. Continuous plank seams, varied grain and realistic knots make the restoration undetectable.\nPrompt Compliance: 5\nVisual Naturalness: 5\nPhysical & Detail Integrity: 5"
+        },
+        "second": {
+          "score": 4.33,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 4,
+            "Physical & Detail Integrity": 4
+          },
+          "raw": "Brief reasoning: The onesie leaves no trace. Wood grain and seams flow naturally across the gap, with minor contrast changes elsewhere.\nPrompt Compliance: 5\nVisual Naturalness: 4\nPhysical & Detail Integrity: 4"
+        }
+      },
+      "pixels": {
+        "psnr": 25.142442860524135,
+        "ssim": 0.4850719824519096,
+        "ssim_masked": 0.6574955538448833,
+        "preserved_fraction": 0.6142406463623047,
+        "valid_windows": 607161,
+        "unchanged": 0.00027325882889960533
+      }
+    },
+    {
+      "id": "ie-533",
+      "arm": "code",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "89edef355b5efd00fed9f4f7ab0fe47972cba6f40d9755f501c05acbf52e4e05",
+      "mask_sha256": "35c7ddd32164a1bf7144e241716fabc280047541e5e6923d2393d31aaf1650a8",
+      "inputs": {
+        "before.jpg": "c5f47e1eb404b2dd0acbfe840c8c9cb07d591bef6a0e84d9b5d85fd23716fe9a",
+        "after.png": "89edef355b5efd00fed9f4f7ab0fe47972cba6f40d9755f501c05acbf52e4e05",
+        "rubric.txt": "e0844c70a5bf207e38be3cdb1fd58ce01dcc5037aef83c8edd8e41922e791722"
+      },
+      "label": "s24",
+      "category": "remove",
+      "original_prompt": "Remove the white baby onesie from the image.",
+      "judgments": {
+        "primary": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The onesie disappears completely, but a darker central patch with different wood grain still outlines its former position.\nPrompt Compliance: 5\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        },
+        "second": {
+          "score": 3.67,
+          "ratings": {
+            "Prompt Compliance": 5,
+            "Visual Naturalness": 3,
+            "Physical & Detail Integrity": 3
+          },
+          "raw": "Brief reasoning: The onesie is completely gone. Plank seams align, but smoother, warmer grain forms a visible patch in the center.\nPrompt Compliance: 5\nVisual Naturalness: 3\nPhysical & Detail Integrity: 3"
+        }
+      },
+      "pixels": {
+        "psnr": 32.14887619018555,
+        "ssim": 0.6747968599688207,
+        "ssim_masked": 0.9831743425611504,
+        "preserved_fraction": 0.6142406463623047,
+        "valid_windows": 607161,
+        "unchanged": 0.8217219032477433
+      }
+    }
+  ]
+}

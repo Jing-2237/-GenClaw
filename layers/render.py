@@ -13,10 +13,11 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def execute(base=BASE, destination=BASE, script=HERE/"plans.jsonl", only=None):
+def execute(base=BASE, destination=BASE, script=HERE/"plans.jsonl", only=None,
+            object_file=HERE/"new_objects.json"):
     plans = [json.loads(s) for s in script.read_text(encoding="utf8").splitlines() if s.strip()]
     names = set()
-    new_objects = json.loads((HERE/"new_objects.json").read_bytes())
+    new_objects = json.loads(object_file.read_bytes())
     with sync_playwright() as p:
         browser = p.chromium.launch(channel=os.getenv("GC_CHANNEL") or None, args=["--disable-gpu"])
         page = browser.new_page()

@@ -72,6 +72,11 @@ async ({assets, plan, stack}) => {
     matte.fillStyle='black'; matte.fillRect(0,0,W,H);
     matte.fillStyle='white'; matte.fill(new Path2D(plan.polygon));
   }
+  // Optional small additions such as bird legs or the tip of a roof.
+  if (plan.include) {
+    matte.fillStyle='white';
+    matte.fill(new Path2D(plan.include));
+  }
   // Union the old and new silhouettes so the new object may extend outside the original.
   if(plan.op==='replace') {
     matte.globalCompositeOperation='lighten';

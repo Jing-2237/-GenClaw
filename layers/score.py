@@ -1,10 +1,11 @@
-"""Blind, collect and replay the 12 paired ImgEdit layer edits."""
+"""Blind, collect and replay an ImgEdit paired experiment."""
 from __future__ import annotations
 
 import argparse
 import json
 import secrets
 import sys
+from collections import Counter
 from pathlib import Path
 from statistics import mean
 
@@ -22,7 +23,19 @@ ARMS = ("direct", "code")
 JUDGES = ("primary", "second")
 METRICS = ("psnr", "ssim", "ssim_masked", "preserved_fraction", "unchanged")
 CATEGORIES = {"erase": "remove", "replace": "replace", "background": "background", "tint": "adjust"}
+COUNTS = dict.fromkeys(CATEGORIES.values(), 3)
+SCRIPT = "plans.jsonl"
 LABELS = tuple(f"s{i:02d}" for i in range(1, 25))
+
+
+def use_photos():
+    """Select the independent photographic sample for this CLI process."""
+    global HERE, BASE, CATEGORIES, COUNTS, LABELS, SCRIPT
+    HERE, BASE = ROOT / "photos", ROOT / "runs/photos"
+    CATEGORIES = {"erase": "remove", "adjust": "adjust", "replace": "replace"}
+    COUNTS = {"remove": 9, "adjust": 8, "replace": 1}
+    LABELS = tuple(f"s{i:02d}" for i in range(1, 1 + sum(COUNTS.values()) * len(ARMS)))
+    SCRIPT = "edits.jsonl"
 
 
 def read(path):
@@ -34,12 +47,11 @@ def read(path):
 
 
 def plan():
-    lines = (HERE / "plans.jsonl").read_text(encoding="utf8").splitlines()
+    lines = (HERE / SCRIPT).read_text(encoding="utf8").splitlines()
     tasks = [json.loads(line) for line in lines]
     ids = {t["id"]: CATEGORIES[t["op"]] for t in tasks}
-    if len(tasks) != 12 or len(ids) != 12 or any(
-            list(ids.values()).count(cat) != 3 for cat in CATEGORIES.values()):
-        raise ValueError("Expected 12 unique tasks, three per category")
+    if len(tasks) != len(ids) or Counter(ids.values()) != COUNTS:
+        raise ValueError(f"Expected unique tasks with counts {COUNTS}")
     return ids
 
 
@@ -207,17 +219,21 @@ def replay(base):
         rows.append(row)
     data = {"summary": report(rows), "rows": rows}
     evaluate.compare_archive(saved["summary"], data["summary"])
-    print("Verified 24 PNGs, 48 recorded judgments and 24 preservation measurements.")
+    print(f"Verified {len(rows)} PNGs, {len(rows)*len(JUDGES)} recorded judgments "
+          f"and {len(rows)} preservation measurements.")
     return data
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--photos", action="store_true")
     sub = parser.add_subparsers(dest="cmd", required=True)
     for command in ("blind", "collect"):
         sub.add_parser(command).add_argument("folder", type=Path)
     sub.add_parser("replay").add_argument("base", type=Path)
     args = parser.parse_args()
+    if args.photos:
+        use_photos()
     if args.cmd == "blind":
         blind(args.folder)
     else:

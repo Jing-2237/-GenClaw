@@ -1,4 +1,4 @@
-"""Export the 12 frozen pairs for CoCoEdit, then check its separately produced scores."""
+"""Export frozen pairs for CoCoEdit, then check its separately produced scores."""
 from __future__ import annotations
 
 import argparse
@@ -59,7 +59,7 @@ def compare(base, dest, cases):
         scores = read(dest / "results_score" / arm / "psnr_ssim.json")
         rows = {row["key"]: row for row in scores}
         if len(rows) != len(scores) or set(rows) != expected:
-            raise ValueError(f"{arm}: expected 12 unique task scores and the mean")
+            raise ValueError(f"{arm}: expected {len(cases)} unique task scores and the mean")
         maxima = dict.fromkeys(METRICS, 0.0)
         for task, case in cases.items():
             ours = imgedit.preservation(ROOT, case, base / arm / (task + ".png"))
@@ -75,10 +75,19 @@ def compare(base, dest, cases):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--photos", action="store_true")
     parser.add_argument("action", choices=("export", "compare"))
     parser.add_argument("base", type=Path, nargs="?", default=BASE)
     parser.add_argument("--dest", type=Path, default=DEST)
     args = parser.parse_args()
+    if args.photos:
+        from layers import score
+        score.use_photos()
+        HERE = score.HERE
+        if args.base == BASE:
+            args.base = score.BASE
+        if args.dest == DEST:
+            args.dest = ROOT / "runs/photos-coco"
     cases = inputs(args.base, args.dest, export=args.action == "export")
     if args.action == "export":
         print(f"Ready in {args.dest}. Run CoCoEdit separately for direct and code.")

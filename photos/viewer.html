@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>18 张照片的编辑对照 · GenClaw</title>
+<style>
+:root{--ink:#182831;--teal:#02685e;--copper:#9b4d24;--muted:#586975;--line:#d7dedf;--paper:#f1f4f3}
+*{box-sizing:border-box}body{font:16px/1.58 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);margin:0;font-variant-numeric:tabular-nums}
+header,main,nav>div,footer{width:min(1320px,95vw);margin:auto}
+header{padding:42px 3px 20px}h1,h2,p,figure{margin:0}h1{font-size:clamp(28px,3vw,42px);line-height:1.28;letter-spacing:-1px;margin:9px 0 11px}
+.lead{display:grid;grid-template-columns:1fr 1.2fr;gap:38px;align-items:center}
+.kicker{letter-spacing:2.5px;font:bold 13px/1.5 "Segoe UI",sans-serif;color:var(--teal)}
+small,.muted,footer{color:var(--muted)}.muted{font-size:14px}.lead p{max-width:42em}
+table{font-size:15px;border-collapse:collapse;width:100%;text-align:right}th,td{padding:6px 9px;border-bottom:1px solid var(--line)}th{font-weight:500;color:var(--muted)}th:first-child,td:first-child{text-align:left}td:nth-child(2){color:var(--copper)}td:nth-child(3){color:var(--teal)}td:nth-child(2),td:nth-child(3){font-weight:bold}
+nav{position:sticky;top:0;background:#f1f4f3f7;z-index:5;border-bottom:1px solid var(--line)}
+nav>div,.line,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+nav>div{padding:11px 0}.spacer{flex:1}
+button,select,a{color:inherit;font:inherit;cursor:pointer}
+button,select,.export{border-radius:7px;background:white;padding:6px 12px;border:1px solid var(--line);font-size:14px;text-decoration:none}
+button.active,button:hover,.export:hover{background:var(--ink);color:white}
+article{background:white;padding:20px 24px;margin:19px auto;scroll-margin-top:79px;border-radius:13px;box-shadow:0 1px 4px #152d3020}
+.line{margin-bottom:12px;gap:13px}.line h2{font-size:22px;line-height:1.4}.mark{font:600 15px 'Segoe UI',sans-serif;color:var(--teal);letter-spacing:1px}
+.tag{font-size:13px;font-weight:600;background:#eaf0ef;padding:3px 9px;border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+figcaption{display:flex;align-items:center;min-height:51px;gap:8px;border-top:2px solid;padding:6px 0;font-weight:650;font-size:18px}
+figcaption b{font-size:23px;margin-left:auto}figcaption small{font-size:13px;font-weight:400}
+figure:nth-child(2) figcaption{color:var(--copper)}figure:nth-child(3) figcaption{color:var(--teal)}
+.image{cursor:zoom-in;display:block;width:100%;padding:0;border:0;border-radius:2px;overflow:hidden;background:#eef2f3}
+.image img{width:100%;display:block;aspect-ratio:1;object-fit:contain}
+.metrics{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px;font-size:14px;line-height:1.55;margin-top:7px}
+.metrics strong{font-size:16px}.prompt{font-size:15px;line-height:1.5;padding-top:8px;overflow-wrap:anywhere}
+.note{padding:10px 13px;background:#f3f6f5;margin-top:12px;font-size:15px;border-left:3px solid #9aafaa}
+details{margin-top:13px;font-size:14px}summary{cursor:pointer;color:var(--teal);font-weight:600}
+details p{padding-top:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;font-family:inherit;font-size:14px;margin:8px 0}
+.tools{margin-top:12px}.tools button{font-size:13px}
+footer{padding:16px 0 42px;font-size:14px}
+dialog{color:white;background:#122026;border:0;padding:12px;max-width:98vw;max-height:99vh;border-radius:8px}dialog::backdrop{background:#0c161bea}
+dialog img{display:block;max-width:92vw;height:min(78vh,91vw);object-fit:contain;margin:6px auto;cursor:zoom-in}
+dialog .tools{margin:0;justify-content:center}dialog button{background:#25393d;border-color:#597476;color:white}dialog button.active{background:white;color:#122026}
+dialog.zoom img{max-width:none;height:auto;cursor:zoom-out}dialog .tools{position:sticky;top:0;background:#122026;padding:4px}
+.sheet header,.sheet nav,.sheet footer,.sheet details,.sheet .tools,.sheet .help{display:none}
+.sheet main{width:1360px;padding:0 6px}.sheet article{margin:0;border-radius:0;border-bottom:5px solid #cbd8d7;box-shadow:none}
+.sheet .line h2{font-size:24px}.sheet .prompt,.sheet .metrics,.sheet .note{font-size:16px}
+.detailrow{margin-top:5px;font-size:14px;color:var(--muted)}
+.printonly{display:none}
+@page{size:1360px 850px;margin:0}
+@media print{
+  body.sheet{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .sheet main{padding:0 14px}
+  .sheet article{break-inside:avoid;break-after:page;border:0;padding:21px 22px}
+  .sheet article:last-child{break-after:auto}
+  .sheet .printonly{display:flex;justify-content:space-between;margin-bottom:13px;font-size:14px;color:var(--muted)}
+  .sheet .printonly:last-child{margin-top:15px;border-top:1px solid var(--line);padding-top:10px}
+  .sheet .detailrow{font-size:16px}
+}
+@media(max-width:960px){.lead{grid-template-columns:1fr;gap:18px}.grid{gap:8px}article{padding:15px}.metrics{font-size:13px}figcaption{font-size:15px;flex-wrap:wrap;gap:4px}figcaption b{font-size:18px}.help{display:none}}
+@media(max-width:660px){header{padding-top:22px}nav>div{gap:4px}button,select,.export{padding:6px;font-size:12px}nav .spacer{display:none}article{scroll-margin-top:112px;padding:9px}.grid{gap:5px}.line h2{font-size:17px}.line{gap:5px}.prompt{font-size:12px}figcaption{font-size:13px}figcaption small{display:none}figcaption b{font-size:16px;flex-basis:100%}.metrics{font-size:11px;display:grid}.metrics strong{font-size:13px}.note{font-size:13px}th,td{font-size:13px;padding:6px 3px}details .grid{grid-template-columns:1fr}dialog .tools{gap:4px}}
+@media(max-width:660px){figcaption{height:66px;align-content:start}figcaption b:empty:before{content:'输入';color:var(--muted);font-size:13px}}
+</style></head><body>
+<header><div class="lead"><div><div class="kicker">GENCLAW &nbsp; / &nbsp; IMGEDIT BASIC &nbsp; · &nbsp; 18 对</div>
+<h1>同一张照片，两种编辑方法</h1>
+<p id="verdict"></p><p class="muted" style="margin-top:10px">固定上次选出的 18 张摄影风格图。两组各用一次同款图像工具。代码组另含指令细化、裁片、SlimSAM 分割和图层合成。这是论文流程的替代实现。</p></div>
+<div><table><thead><tr><th>逐题平均 ↑</th><th>直接编辑</th><th>代码分层</th><th>代码 − 直接</th></tr></thead><tbody id="avg"></tbody></table></div></div>
+<details><summary>怎样读分数 · 实验条件与局限</summary>
+<p>主评和复评来自两个独立的 Codex 会话，分别按 ImgEdit 分类模板看原图与匿名结果。两轮同属一个模型家族。每题指令、视觉自然度、物理与细节三项各 1–5 分，后两项不超过第一项。页面大号分数是第一轮三项均值，第二轮单列。三项名称按任务略有不同，点开逐题原评语可查。输出分辨率可能暴露分组。</p>
+<p>PSNR 只算 CoCoEdit 指定的保留区。公开脚本在此环境返回全图 SSIM，同时另算窗口完整落在保留区的 SSIM。RGB 不变指保留区内三个颜色通道都完全相同。直接结果按脚本缩回原尺寸。代码组在选区外沿用原像素，保留指标有结构性优势。若只看保留指标，什么都不改就能得高分。</p>
+<p>非随机抽样，9 道移除、8 道改色、1 道替换，逐题等权。图像的相机来源未经核验。与论文的模型、样本及裁判配置有差异。题 539 的评测保留区包含待移除的桌面，题 1140 的保留区与改色裙身重叠。两题均纳入主表。<a href="https://arxiv.org/html/2605.30248v2#S3.SS3">论文方法</a> · <a href="https://github.com/Jing-2237/-GenClaw/blob/main/docs/photos.md">复现记录</a></p></details>
+</header>
+<nav><div><div id="filters"></div><span class="spacer"></span><span class="help muted">点图放大，方向键切换</span>
+<select id="jump" aria-label="跳到题目"></select><a class="export" href="scores.csv" download>导出评分 CSV</a></div></nav>
+<main></main><footer>GenClaw 论文方法复现实验　/　ImgEdit Basic　·　代码组白色选区用于写入，评测掩码白色区域用于保留度计算。</footer>
+<dialog><div class="tools"></div><img alt="放大图"><div id="caption" style="text-align:center;font-size:14px"></div></dialog>
+<script>const {pairs,summary}=/*DATA*/;
+const $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)];
+const fmt=(x,n=2)=>x.toFixed(n), pct=x=>x>0&&x<0.001?'&lt;0.1%':fmt(x*100,1)+'%', esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const s=summary.all, q=s.primary;
+const types={remove:'移除',adjust:'改色',replace:'替换'};
+$('#verdict').textContent='按主评，代码组 '+q.wins+' 胜、'+q.ties+' 平、'+q.losses+' 负。保留区 PSNR 在 '+s.pixels.psnr.wins+' 对中更高。';
+for(let [name,row,n] of [['主评 / 5',q,2],['复评 / 5',s.second,2],['保留区 PSNR · dB',s.pixels.psnr,2],['全图 SSIM',s.pixels.ssim,3],['保留区 SSIM',s.pixels.ssim_masked,3]]){
+  $('#avg').insertAdjacentHTML('beforeend','<tr><td>'+name+'</td><td>'+fmt(row.direct,n)+'</td><td>'+fmt(row.code,n)+'</td><td>'+(row.delta>0?'+':'')+fmt(row.delta,n)+'</td></tr>');
+}
+const names=['原图','直接编辑','代码分层','模型补绘素材','合成选区','评测保留区'];
+function url(i,j){
+ const x=pairs[i];if(j===0)return x.source;if(j===5)return x.keep;
+ return ['','direct','code','plates','matte'][j]+'/'+x.plan.id+'.png'
+}
+function figure(i,j){
+ const x=pairs[i], r=j===1?x.direct:x.code, p=r.pixels, a=r.judgments.primary,b=r.judgments.second;
+ let title=j?'<b>'+fmt(a.score)+'</b><small>/ 5　复评 '+fmt(b.score)+'</small>':'<b></b><small>'+x.plan.id+'　1024 × 1024</small>';
+ let body='<div class="prompt" lang="en">'+esc(x.direct.original_prompt)+'</div>';
+ if(j) body='<div class="metrics"><span>保留区 <strong>'+fmt(p.psnr)+'</strong> dB</span><span>保留区 SSIM <strong>'+fmt(p.ssim_masked,3)+'</strong></span></div>'+
+ '<div class="metrics muted"><span>全图 SSIM '+fmt(p.ssim,3)+'</span><span>保留区 RGB 不变 '+pct(p.unchanged)+'</span></div>';
+ if(j)body+='<div class="detailrow">主评 · 指令 / 自然 / 细节　'+Object.values(a.ratings).join(' / ')+'</div>';
+ return '<figure><figcaption>'+names[j]+title+'</figcaption><button class="image" onclick="show('+i+','+j+')" aria-label="放大'+x.plan.title+names[j]+'"><img src="'+url(i,j)+'" alt="'+x.plan.title+' · '+names[j]+'"></button>'+body+'</figure>'
+}
+function rationale(r){
+ return ['primary','second'].map((j,k)=>'<pre><b>'+(k?'复评':'主评')+'　'+fmt(r.judgments[j].score)+'</b>\n'+esc(r.judgments[j].raw)+'</pre>').join('')
+}
+const pad=k=>String(k+1).padStart(2,'0');
+for(const [i,x] of pairs.entries()){
+ const p=x.plan, a=x.direct,b=x.code, diff=b.judgments.primary.score-a.judgments.primary.score;
+ let tag=diff===0?'主评持平':(diff>0?'代码':'直接')+' +'+fmt(Math.abs(diff));
+ let row=document.createElement('article');row.id=p.id;row.dataset.type=a.category;
+ row.innerHTML='<div class="line"><span class="mark">'+pad(i)+' / 18</span><span class="tag">'+types[a.category]+'</span><h2>'+esc(p.cn)+'</h2><span class="spacer"></span><span class="tag">'+tag+'</span></div>'+
+ '<div class="grid">'+[0,1,2].map(j=>figure(i,j)).join('')+'</div>'+
+ (x.note?'<div class="note">'+esc(x.note)+'</div>':'')+
+ '<div class="tools">'+[3,4,5].map(j=>'<button onclick="show('+i+','+j+')">'+names[j]+'</button>').join('')+'<small>合成选区白色写入，评测保留区白色计分</small></div>'+
+ '<details><summary>查看代码参数和两轮原始评分</summary><div class="grid"><div><b>图层程序</b><pre>'+esc(JSON.stringify(p,null,2))+'</pre></div><div><b>直接编辑</b>'+rationale(a)+'</div><div><b>代码分层</b>'+rationale(b)+'</div></div></details>';
+ row.insertAdjacentHTML('afterbegin','<div class="printonly"><span class="kicker">GENCLAW　/　IMGEDIT BASIC</span><span>18 张照片的编辑对照　·　分层流程替代实现</span></div>');
+ row.insertAdjacentHTML('beforeend','<div class="printonly"><span>每题两轮匿名 AI 评审，三项取平均。像素保留度需结合编辑质量解读。</span><span>18 题主评均值　直接 '+fmt(q.direct)+'　代码 '+fmt(q.code)+'</span></div>');
+ $('main').append(row)
+}
+function filter(cat){
+ $('#jump').innerHTML='<option value="">跳至题目</option>';
+ $$('article').forEach((a,i)=>{a.hidden=cat!=='all'&&a.dataset.type!==cat;
+ if(!a.hidden)$('#jump').add(new Option(pad(i)+' · '+pairs[i].plan.title,a.id))});
+ $$('#filters button').forEach(b=>b.classList.toggle('active',b.value===cat))
+}
+for(const [cat,t] of Object.entries({all:'全部',...types})){
+ const b=document.createElement('button');b.value=cat;b.textContent=t+' '+(cat==='all'?18:summary.by_category[cat].primary.n);
+ b.onclick=()=>{filter(cat);$('article:not([hidden])').scrollIntoView()};$('#filters').append(b,' ')
+}
+filter('all');
+$('#jump').onchange=e=>{if(e.target.value)document.getElementById(e.target.value).scrollIntoView()};
+let current=0,choice=0;
+const dlg=$('dialog'),big=$('dialog img');
+function show(i,j){
+ current=i;choice=j;dlg.classList.remove('zoom');big.src=url(i,j);
+ $('dialog .tools').innerHTML=names.map((n,k)=>'<button class="'+(k===j?'active':'')+'" onclick="show('+i+','+k+')">'+n+'</button>').join('')+'<button onclick="dlg.close()">关闭 ×</button>';
+ $('#caption').textContent=pad(i)+'　'+pairs[i].plan.cn+'　·　'+names[j]+'　·　点击图片查看实际大小';
+ if(!dlg.open)dlg.showModal();
+}
+big.onclick=()=>dlg.classList.toggle('zoom');
+dlg.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current,(choice+(e.key==='ArrowLeft'?5:1))%6)}};
+</script></body></html>
