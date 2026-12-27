@@ -1,0 +1,916 @@
+{
+  "summary": {
+    "psnr": {
+      "unmasked": 21.84700021289644,
+      "masked": 29.062821978614444,
+      "delta": 7.215821765718005,
+      "wins": 42,
+      "n": 42
+    },
+    "ssim": {
+      "unmasked": 0.6382258518470625,
+      "masked": 0.7818621884298208,
+      "delta": 0.14363633658275832,
+      "wins": 42,
+      "n": 42
+    },
+    "ssim_masked": {
+      "unmasked": 0.7595498190751117,
+      "masked": 0.9475472012175603,
+      "delta": 0.18799738214244865,
+      "wins": 42,
+      "n": 42
+    },
+    "unchanged": {
+      "unmasked": 0.1880210270528707,
+      "masked": 0.8163005847502899,
+      "delta": 0.6282795576974192,
+      "wins": 42,
+      "n": 42
+    }
+  },
+  "rows": [
+    {
+      "id": "ie-489",
+      "plate": "9628dd1794eab8fff9b232fa3ea800b773e8da173928a0111f3d7a381028fabb",
+      "no_matte": "be71bc857cfe82c8bc4bdb5854e186dc417a22001c01d3c94603616b9afe7651",
+      "unmasked": {
+        "psnr": 18.333209991455078,
+        "ssim": 0.5442718557285163,
+        "ssim_masked": 0.6392719645559329,
+        "preserved_fraction": 0.6906366348266602,
+        "valid_windows": 683678,
+        "unchanged": 5.385364237038878e-05
+      },
+      "masked": {
+        "psnr": 22.02430534362793,
+        "ssim": 0.7577426656078686,
+        "ssim_masked": 0.9601249934501803,
+        "preserved_fraction": 0.6906366348266602,
+        "valid_windows": 683678,
+        "unchanged": 0.8152309147524458
+      }
+    },
+    {
+      "id": "ie-1105",
+      "plate": "102bad7aefaacfdaf48f25c25bd13828de227b723f8f6e745283509639af106f",
+      "no_matte": "642019d27eabbc6b62f0a96c37f5f72ad8db845fc17438ec344195d867e6e3b3",
+      "unmasked": {
+        "psnr": 18.940950393676758,
+        "ssim": 0.6344378063278522,
+        "ssim_masked": 0.655248008301099,
+        "preserved_fraction": 0.9233846664428711,
+        "valid_windows": 930149,
+        "unchanged": 0.4544415170221402
+      },
+      "masked": {
+        "psnr": 25.654857635498047,
+        "ssim": 0.9207466273431087,
+        "ssim_masked": 0.9699596264687251,
+        "preserved_fraction": 0.9233846664428711,
+        "valid_windows": 930149,
+        "unchanged": 0.9138012412224668
+      }
+    },
+    {
+      "id": "ie-620",
+      "plate": "cbf8c615346d29a212506532b70dd1cd9820fce5164891058edaf76676426c68",
+      "no_matte": "ae242e371550713fa7e1754da222e0a5de878dd3a1a60bd84f1c4b309e6300d0",
+      "unmasked": {
+        "psnr": 23.83856773376465,
+        "ssim": 0.8976777798791762,
+        "ssim_masked": 0.9668227431549677,
+        "preserved_fraction": 0.8953485488891602,
+        "valid_windows": 906850,
+        "unchanged": 0.4436267696020945
+      },
+      "masked": {
+        "psnr": 24.14014434814453,
+        "ssim": 0.9134800868687741,
+        "ssim_masked": 0.9846556475371835,
+        "preserved_fraction": 0.8953485488891602,
+        "valid_windows": 906850,
+        "unchanged": 0.9282093560038388
+      }
+    },
+    {
+      "id": "ie-463",
+      "plate": "5c11ceb62c5a5e339ebdcfad0b44792e69c6210d02271a2fa513fd5f73a03d0c",
+      "no_matte": "9792965eb5bedca0e6cef391fb2060b8f1ae594cfea99010534c5a0e7114a337",
+      "unmasked": {
+        "psnr": 21.987884521484375,
+        "ssim": 0.6315533843157182,
+        "ssim_masked": 0.8154281318348645,
+        "preserved_fraction": 0.7004146575927734,
+        "valid_windows": 695247,
+        "unchanged": 1.361585321020971e-06
+      },
+      "masked": {
+        "psnr": 28.218660354614258,
+        "ssim": 0.7386013179749114,
+        "ssim_masked": 0.9732899452282693,
+        "preserved_fraction": 0.7004146575927734,
+        "valid_windows": 695247,
+        "unchanged": 0.8108757989101871
+      }
+    },
+    {
+      "id": "ie-1119",
+      "plate": "275707a85241958caf6945510122a0d5e71bef2a9f5cfdacea0016b4babda405",
+      "no_matte": "4955ceb6f8ce525004f99ea764fba3a1e731215914daaaae40c4eb4e73325ecf",
+      "unmasked": {
+        "psnr": 19.192541122436523,
+        "ssim": 0.721808393936096,
+        "ssim_masked": 0.7302555382617205,
+        "preserved_fraction": 0.7946395874023438,
+        "valid_windows": 786830,
+        "unchanged": 0.4392083913398301
+      },
+      "masked": {
+        "psnr": 31.156375885009766,
+        "ssim": 0.9235541453287923,
+        "ssim_masked": 0.9894501820383838,
+        "preserved_fraction": 0.7946395874023438,
+        "valid_windows": 786830,
+        "unchanged": 0.9171211175651673
+      }
+    },
+    {
+      "id": "ie-600",
+      "plate": "e3d4f1345e19a4619b554bdbef2074b7c6ce0ca8bfacb5c35982a55eea0c1aaf",
+      "no_matte": "81cc5e160eaf1131186e3b5a4bd0432a991f670a59feb3518532c44a7d265714",
+      "unmasked": {
+        "psnr": 14.921947479248047,
+        "ssim": 0.29498750993014194,
+        "ssim_masked": 0.35050892500640335,
+        "preserved_fraction": 0.8120517730712891,
+        "valid_windows": 814885,
+        "unchanged": 0.00015619531695905333
+      },
+      "masked": {
+        "psnr": 16.393646240234375,
+        "ssim": 0.5444238180648105,
+        "ssim_masked": 0.6651303868929236,
+        "preserved_fraction": 0.8120517730712891,
+        "valid_windows": 814885,
+        "unchanged": 0.5231274765178544
+      }
+    },
+    {
+      "id": "ie-473",
+      "plate": "a66ebe2bed6823e9bfbbfe5b26485b54973d9ea970d1220e3e6f251f0b50aac1",
+      "no_matte": "9662a32f9fe63e9f4a6c078568e438ecebcfc8fdb075d4ce97af70f9726f58e2",
+      "unmasked": {
+        "psnr": 19.368101119995117,
+        "ssim": 0.5513754285029805,
+        "ssim_masked": 0.6647869028292358,
+        "preserved_fraction": 0.8179559707641602,
+        "valid_windows": 823638,
+        "unchanged": 0.23495462807614415
+      },
+      "masked": {
+        "psnr": 27.562366485595703,
+        "ssim": 0.8002505438367589,
+        "ssim_masked": 0.9753830555980487,
+        "preserved_fraction": 0.8179559707641602,
+        "valid_windows": 823638,
+        "unchanged": 0.8981227461235949
+      }
+    },
+    {
+      "id": "ie-1048",
+      "plate": "99aa2c5c48d755e68cd83f37051111eea8d9a8dd539a32fa138a78423d695df3",
+      "no_matte": "386dce364e17f1459ce3edb8892b33b85263fa8fdb98dcc9607a5fa82d52aa6d",
+      "unmasked": {
+        "psnr": 34.86906433105469,
+        "ssim": 0.7966067948231145,
+        "ssim_masked": 0.9343775545078469,
+        "preserved_fraction": 0.5322980880737305,
+        "valid_windows": 526836,
+        "unchanged": 0.2599797547276294
+      },
+      "masked": {
+        "psnr": 41.999324798583984,
+        "ssim": 0.843821385885568,
+        "ssim_masked": 0.9994922013889975,
+        "preserved_fraction": 0.5322980880737305,
+        "valid_windows": 526836,
+        "unchanged": 0.9586172299809192
+      }
+    },
+    {
+      "id": "ie-633",
+      "plate": "28ae77e7bd2ca171ad0f5000ba2cbb0df43e38ed35c37191b341e44de5ae4211",
+      "no_matte": "e74ec3524193ef69be969ebbc35718ecbdbd7413c5f081c400388a9e962d68ad",
+      "unmasked": {
+        "psnr": 16.602161407470703,
+        "ssim": 0.2596040217372374,
+        "ssim_masked": 0.5455282154493138,
+        "preserved_fraction": 0.3562002182006836,
+        "valid_windows": 337124,
+        "unchanged": 5.354709332990632e-05
+      },
+      "masked": {
+        "psnr": 16.748313903808594,
+        "ssim": 0.2701902886481351,
+        "ssim_masked": 0.5778033754380064,
+        "preserved_fraction": 0.3562002182006836,
+        "valid_windows": 337124,
+        "unchanged": 0.05198887291400604
+      }
+    },
+    {
+      "id": "ie-498",
+      "plate": "f2daaa3e0528fb32c6028c2c07dd4db184dcf2d4c1c20f71b955f7afb1a74017",
+      "no_matte": "917afa4993eadefdb043b405049a898782cc65ea42409b4901e1238651b56c8f",
+      "unmasked": {
+        "psnr": 16.167428970336914,
+        "ssim": 0.30167332076524667,
+        "ssim_masked": 0.43086354695586393,
+        "preserved_fraction": 0.6419181823730469,
+        "valid_windows": 633942,
+        "unchanged": 0.08219283910265934
+      },
+      "masked": {
+        "psnr": 24.401473999023438,
+        "ssim": 0.6180136783752718,
+        "ssim_masked": 0.9435358667407079,
+        "preserved_fraction": 0.6419181823730469,
+        "valid_windows": 633942,
+        "unchanged": 0.7938627247065815
+      }
+    },
+    {
+      "id": "ie-1049",
+      "plate": "c9effdeaeae0b7e9147c9aac76372f2971eb1d3ab5da8ac5594e5366a3567e58",
+      "no_matte": "442c153329fc97bb4736cc579f501c48fe19efe28003e0419359abc005d2d502",
+      "unmasked": {
+        "psnr": 32.31079864501953,
+        "ssim": 0.846495243607195,
+        "ssim_masked": 0.9434287390825714,
+        "preserved_fraction": 0.33304786682128906,
+        "valid_windows": 313422,
+        "unchanged": 0.6554265719047264
+      },
+      "masked": {
+        "psnr": 100.0,
+        "ssim": 0.9651786662710361,
+        "ssim_masked": 1.0,
+        "preserved_fraction": 0.33304786682128906,
+        "valid_windows": 313422,
+        "unchanged": 1.0
+      }
+    },
+    {
+      "id": "ie-613",
+      "plate": "79447b78cf1d1a2e120918b6060a08c612b90e182f0f256ec15ec23202accd2f",
+      "no_matte": "c00ab55e41e6de4c91400ffb689747568a49ca30bd7ef2b39e5fff5cfb0637b6",
+      "unmasked": {
+        "psnr": 20.749515533447266,
+        "ssim": 0.7323476729385856,
+        "ssim_masked": 0.7964502076868234,
+        "preserved_fraction": 0.9072456359863281,
+        "valid_windows": 919850,
+        "unchanged": 0.35455516358391953
+      },
+      "masked": {
+        "psnr": 26.00019645690918,
+        "ssim": 0.8873862030863249,
+        "ssim_masked": 0.9694242019817628,
+        "preserved_fraction": 0.9072456359863281,
+        "valid_windows": 919850,
+        "unchanged": 0.9138277922372797
+      }
+    },
+    {
+      "id": "ie-458",
+      "plate": "268b6470632fc5b6bd64337d65f8e4293669a34b790beb03a6dcabaef9463696",
+      "no_matte": "2867401331a514617991a940131d10bf95ae2f391453ac2919dd9099f4805739",
+      "unmasked": {
+        "psnr": 20.96912384033203,
+        "ssim": 0.68545418721179,
+        "ssim_masked": 0.7883215684761712,
+        "preserved_fraction": 0.8455572128295898,
+        "valid_windows": 858546,
+        "unchanged": 0.33387057298921424
+      },
+      "masked": {
+        "psnr": 30.700502395629883,
+        "ssim": 0.8527173766875085,
+        "ssim_masked": 0.9886037279238322,
+        "preserved_fraction": 0.8455572128295898,
+        "valid_windows": 858546,
+        "unchanged": 0.938394890320776
+      }
+    },
+    {
+      "id": "ie-1116",
+      "plate": "28de370ce606d09f8dda26a2f015719e5fc784afb2342f59a82b0657bf6eed75",
+      "no_matte": "2d734c693b8a7d8f437ca0c640c70522250fe274610663c7eea4b04f48da6f07",
+      "unmasked": {
+        "psnr": 17.076353073120117,
+        "ssim": 0.5209831046633391,
+        "ssim_masked": 0.4827658410441517,
+        "preserved_fraction": 0.7441244125366211,
+        "valid_windows": 726067,
+        "unchanged": 0.044564004044748556
+      },
+      "masked": {
+        "psnr": 25.471397399902344,
+        "ssim": 0.8871146924258708,
+        "ssim_masked": 0.9907606148696235,
+        "preserved_fraction": 0.7441244125366211,
+        "valid_windows": 726067,
+        "unchanged": 0.903122120391505
+      }
+    },
+    {
+      "id": "ie-552",
+      "plate": "44585e38e8fc1ce84840a5a2c98d2a69a70d82c8b9ca09ba11f7d34fbad298c2",
+      "no_matte": "2c5abb21a9299d468993ae9440bcfcb445ea5ddddb34426d294e7371861d494d",
+      "unmasked": {
+        "psnr": 19.797346115112305,
+        "ssim": 0.6350275184727839,
+        "ssim_masked": 0.7887724218888152,
+        "preserved_fraction": 0.7767906188964844,
+        "valid_windows": 771001,
+        "unchanged": 0.0771751354165132
+      },
+      "masked": {
+        "psnr": 20.6401424407959,
+        "ssim": 0.7366260885209256,
+        "ssim_masked": 0.9242073011647735,
+        "preserved_fraction": 0.7767906188964844,
+        "valid_windows": 771001,
+        "unchanged": 0.7855422307998291
+      }
+    },
+    {
+      "id": "ie-542",
+      "plate": "6fde830025e9af8480d8f20aa97cd872764bbfb94f744be7160098b93f9d8708",
+      "no_matte": "5accbc53f250ecf3c83f8c89a4655e2bcb57379d31f981ed82bdbc95056f5e8e",
+      "unmasked": {
+        "psnr": 17.910425186157227,
+        "ssim": 0.7057212505582117,
+        "ssim_masked": 0.8661533832287703,
+        "preserved_fraction": 0.6853170394897461,
+        "valid_windows": 678404,
+        "unchanged": 0.0030642618287881973
+      },
+      "masked": {
+        "psnr": 24.68497085571289,
+        "ssim": 0.7772829980541003,
+        "ssim_masked": 0.9744786974380236,
+        "preserved_fraction": 0.6853170394897461,
+        "valid_windows": 678404,
+        "unchanged": 0.8155236450521635
+      }
+    },
+    {
+      "id": "ie-1096",
+      "plate": "e03030addb13d04910aaaf55fd10735dd0c50eea5bd2761b8fd9b2a15ac13e59",
+      "no_matte": "b653f82fcdf6f4d07c00634b14885f42af12077254b2f7c4319ad68f57d18716",
+      "unmasked": {
+        "psnr": 30.512893676757812,
+        "ssim": 0.7510508708648054,
+        "ssim_masked": 0.8654825960500769,
+        "preserved_fraction": 0.6255283355712891,
+        "valid_windows": 622762,
+        "unchanged": 0.11524529130343307
+      },
+      "masked": {
+        "psnr": 37.71073913574219,
+        "ssim": 0.8310530104652086,
+        "ssim_masked": 0.9958488659035036,
+        "preserved_fraction": 0.6255283355712891,
+        "valid_windows": 622762,
+        "unchanged": 0.9224303795924466
+      }
+    },
+    {
+      "id": "ie-571",
+      "plate": "107bdcfb6c43011885a36db72b3ee80306c3a95c56cd0ea7aad05a86b2ab8fc5",
+      "no_matte": "8809f074fb94a84321d6ef3d1dd7d0bcca866069f026f32f5577aa11eb143e08",
+      "unmasked": {
+        "psnr": 21.582000732421875,
+        "ssim": 0.8095073968442673,
+        "ssim_masked": 0.8817409130519683,
+        "preserved_fraction": 0.9046993255615234,
+        "valid_windows": 918779,
+        "unchanged": 0.2395856831737023
+      },
+      "masked": {
+        "psnr": 22.315837860107422,
+        "ssim": 0.8712664043516986,
+        "ssim_masked": 0.9499741188930099,
+        "preserved_fraction": 0.9046993255615234,
+        "valid_windows": 918779,
+        "unchanged": 0.8930928923961098
+      }
+    },
+    {
+      "id": "ie-511",
+      "plate": "69a07f8afcf41211bd3083ccc024effd47d59e18e8c49f8ff12d1c0ac0887565",
+      "no_matte": "0bb49bb5bf46e514263c22a3c702816ae1a4b87948d6577c72b1cec0776fd15d",
+      "unmasked": {
+        "psnr": 24.25829315185547,
+        "ssim": 0.8777036954113026,
+        "ssim_masked": 0.8877687379272771,
+        "preserved_fraction": 0.9863815307617188,
+        "valid_windows": 1010337,
+        "unchanged": 0.36040069767261984
+      },
+      "masked": {
+        "psnr": 27.57255744934082,
+        "ssim": 0.9436767323907418,
+        "ssim_masked": 0.9548959249734247,
+        "preserved_fraction": 0.9863815307617188,
+        "valid_windows": 1010337,
+        "unchanged": 0.7620091347157874
+      }
+    },
+    {
+      "id": "ie-1120",
+      "plate": "e0c02d083bbf2794a3b35265df3145915fd6d4c0cd519e66d202cd2c0f5ce196",
+      "no_matte": "afa0b0c9d367a0d25b3ab897cb545f90489f4805068b449b1513717c8a9f94d6",
+      "unmasked": {
+        "psnr": 20.860910415649414,
+        "ssim": 0.6352741211998746,
+        "ssim_masked": 0.6082071019533369,
+        "preserved_fraction": 0.7894964218139648,
+        "valid_windows": 794162,
+        "unchanged": 0.3466280604991019
+      },
+      "masked": {
+        "psnr": 34.77326965332031,
+        "ssim": 0.9623738104965905,
+        "ssim_masked": 0.9955961755567705,
+        "preserved_fraction": 0.7894964218139648,
+        "valid_windows": 794162,
+        "unchanged": 0.9726241684755758
+      }
+    },
+    {
+      "id": "ie-595",
+      "plate": "68db954acb642c80d24710595312f468eb42f27d2c0fed9a140a1d401ac813b0",
+      "no_matte": "e642361000694cfb2a26a895397521198ff298f92ac851b9a7fea598a711331c",
+      "unmasked": {
+        "psnr": 26.34841537475586,
+        "ssim": 0.8685779716155251,
+        "ssim_masked": 0.910336097699331,
+        "preserved_fraction": 0.9342451095581055,
+        "valid_windows": 947120,
+        "unchanged": 0.4867515901460454
+      },
+      "masked": {
+        "psnr": 30.716350555419922,
+        "ssim": 0.946761588412385,
+        "ssim_masked": 0.9951879397067639,
+        "preserved_fraction": 0.9342451095581055,
+        "valid_windows": 947120,
+        "unchanged": 0.9471564176977564
+      }
+    },
+    {
+      "id": "ie-492",
+      "plate": "0cd031885380818d6ca8a0cecaac7409f631f0eeb589a99acf4f5b0275b96aa8",
+      "no_matte": "da69d22c4b5258b48cb8c5196aaf4061ceaa83255ae25f2ae3f3ad2d52ab70df",
+      "unmasked": {
+        "psnr": 17.311370849609375,
+        "ssim": 0.5278999112509059,
+        "ssim_masked": 0.5668751223728217,
+        "preserved_fraction": 0.9305486679077148,
+        "valid_windows": 943864,
+        "unchanged": 0.2905290386584282
+      },
+      "masked": {
+        "psnr": 23.98483657836914,
+        "ssim": 0.8524271963107127,
+        "ssim_masked": 0.9203414069633523,
+        "preserved_fraction": 0.9305486679077148,
+        "valid_windows": 943864,
+        "unchanged": 0.8294513661784615
+      }
+    },
+    {
+      "id": "ie-1065",
+      "plate": "de47744ba47a2a4f90c908d628eedc7687dd3edda8e8c270ad3210c35531a615",
+      "no_matte": "1fb1dd1b9667fbf38650917e8a8f297ef3ccf0f11dfa159fe79c3ae516566d7e",
+      "unmasked": {
+        "psnr": 22.605953216552734,
+        "ssim": 0.5564923587451861,
+        "ssim_masked": 0.9256404075392687,
+        "preserved_fraction": 0.20098114013671875,
+        "valid_windows": 185983,
+        "unchanged": 0.0004887446380442622
+      },
+      "masked": {
+        "psnr": 27.169055938720703,
+        "ssim": 0.5663480198444985,
+        "ssim_masked": 0.980527771200177,
+        "preserved_fraction": 0.20098114013671875,
+        "valid_windows": 185983,
+        "unchanged": 0.6280843108226094
+      }
+    },
+    {
+      "id": "ie-630",
+      "plate": "ecf40b7356763c2476a93bdbbcd1df3740a199bb70d7ad2b03fd4c572766f08c",
+      "no_matte": "fd9b62af6f89d4c8ad53393318096cfeb827641ef834fb474f96fed6b3f7a670",
+      "unmasked": {
+        "psnr": 24.733333587646484,
+        "ssim": 0.78580808203874,
+        "ssim_masked": 0.8255777633608958,
+        "preserved_fraction": 0.953495979309082,
+        "valid_windows": 972031,
+        "unchanged": 0.5377665623471589
+      },
+      "masked": {
+        "psnr": 33.77581787109375,
+        "ssim": 0.9509192290188718,
+        "ssim_masked": 0.9994364358656541,
+        "preserved_fraction": 0.953495979309082,
+        "valid_windows": 972031,
+        "unchanged": 0.9881977929872886
+      }
+    },
+    {
+      "id": "ie-468",
+      "plate": "565499fabcea48a37210d999451611867d8a64469a12d0b77e5b6ca40a049f61",
+      "no_matte": "31269b2096709242da1fa46356d418ab851ef59aed380eea1e7c7eb4f825d06f",
+      "unmasked": {
+        "psnr": 22.018434524536133,
+        "ssim": 0.7139745034783856,
+        "ssim_masked": 0.8772978480347948,
+        "preserved_fraction": 0.749232292175293,
+        "valid_windows": 750000,
+        "unchanged": 0.19954253099753444
+      },
+      "masked": {
+        "psnr": 25.62462615966797,
+        "ssim": 0.7848489234408312,
+        "ssim_masked": 0.9744369149595554,
+        "preserved_fraction": 0.749232292175293,
+        "valid_windows": 750000,
+        "unchanged": 0.8329168931312187
+      }
+    },
+    {
+      "id": "ie-1114",
+      "plate": "885530efff5a166745b61cb2adc0241272c1acaa3b0ad4d1a5908367ee8148ae",
+      "no_matte": "f4a169543bb09b6babb2f523b67a10dcdf95626491a939406702d93545e0d4fc",
+      "unmasked": {
+        "psnr": 23.306751251220703,
+        "ssim": 0.7111880385817667,
+        "ssim_masked": 0.7932736478550243,
+        "preserved_fraction": 0.8529672622680664,
+        "valid_windows": 859981,
+        "unchanged": 0.26891852759556395
+      },
+      "masked": {
+        "psnr": 32.322086334228516,
+        "ssim": 0.8786586300212219,
+        "ssim_masked": 0.9856746870924299,
+        "preserved_fraction": 0.8529672622680664,
+        "valid_windows": 859981,
+        "unchanged": 0.9402840560330321
+      }
+    },
+    {
+      "id": "ie-575",
+      "plate": "4efa98f564967e63854116c4436a0c8b8889ff9c82a6a45401e3b17cb3ce29fe",
+      "no_matte": "07651c8f8075f1777ec5c5fdbce7a200a0fa9707c6364f70eec8237b8d52fbde",
+      "unmasked": {
+        "psnr": 17.891281127929688,
+        "ssim": 0.4781023740553123,
+        "ssim_masked": 0.7010309566617378,
+        "preserved_fraction": 0.6350059509277344,
+        "valid_windows": 638788,
+        "unchanged": 0.1968951058193112
+      },
+      "masked": {
+        "psnr": 23.998706817626953,
+        "ssim": 0.6346459231876588,
+        "ssim_masked": 0.9524940652981332,
+        "preserved_fraction": 0.6350059509277344,
+        "valid_windows": 638788,
+        "unchanged": 0.8292112962039613
+      }
+    },
+    {
+      "id": "ie-456",
+      "plate": "8984af08527473179657db124ac1978831bdcbe680b435a96b47e7e1686ca024",
+      "no_matte": "41ef486e82739b09c6db7d895c05f15998a69c427023d18a736424d3a17cc61f",
+      "unmasked": {
+        "psnr": 18.938602447509766,
+        "ssim": 0.4904555100162978,
+        "ssim_masked": 0.9012408934079876,
+        "preserved_fraction": 0.44525814056396484,
+        "valid_windows": 412595,
+        "unchanged": 0.0011608804700066612
+      },
+      "masked": {
+        "psnr": 19.0694637298584,
+        "ssim": 0.5081060671465694,
+        "ssim_masked": 0.9449794716005222,
+        "preserved_fraction": 0.44525814056396484,
+        "valid_windows": 412595,
+        "unchanged": 0.5478413406241768
+      }
+    },
+    {
+      "id": "ie-1113",
+      "plate": "3153942d1f7d2d88e1d95b744a1b99048bca9540f48a86be404bcc5384e43ebc",
+      "no_matte": "3c3198822934cf164be9a5a55c2e2bab5681cc623e8ee4e006e3e67251b7e688",
+      "unmasked": {
+        "psnr": 20.325525283813477,
+        "ssim": 0.6334640173182917,
+        "ssim_masked": 0.631310039779513,
+        "preserved_fraction": 0.9622459411621094,
+        "valid_windows": 967674,
+        "unchanged": 0.22142879796390047
+      },
+      "masked": {
+        "psnr": 28.507421493530273,
+        "ssim": 0.9751690502176283,
+        "ssim_masked": 0.9917193480985019,
+        "preserved_fraction": 0.9622459411621094,
+        "valid_windows": 967674,
+        "unchanged": 0.9545663575780882
+      }
+    },
+    {
+      "id": "ie-560",
+      "plate": "aa4b7b66a556b49d10bba14c68ffa360d92bce06734483dc047c7ff49f8f1208",
+      "no_matte": "2e3b8072d6572b2ce50f7d97271097d1476c6107130ba7205ad5a752c6213e6b",
+      "unmasked": {
+        "psnr": 23.772262573242188,
+        "ssim": 0.6310747977031165,
+        "ssim_masked": 0.8918048023048852,
+        "preserved_fraction": 0.5826215744018555,
+        "valid_windows": 580333,
+        "unchanged": 0.000995215436315215
+      },
+      "masked": {
+        "psnr": 24.42034149169922,
+        "ssim": 0.6624322931722356,
+        "ssim_masked": 0.9473367251515711,
+        "preserved_fraction": 0.5826215744018555,
+        "valid_windows": 580333,
+        "unchanged": 0.8019684968482116
+      }
+    },
+    {
+      "id": "ie-516",
+      "plate": "cfe6ca20b06a37bd146aef803795b2b42af320d2563dbdd2bf5d921edeacc7cf",
+      "no_matte": "ac85e896d1e86de46b52a45c7beb9c4e3140297f70e4d15b65e0cf30e7ad68e2",
+      "unmasked": {
+        "psnr": 18.432861328125,
+        "ssim": 0.3079155736829146,
+        "ssim_masked": 0.7242219162112807,
+        "preserved_fraction": 0.34776878356933594,
+        "valid_windows": 330498,
+        "unchanged": 0.0
+      },
+      "masked": {
+        "psnr": 22.36492347717285,
+        "ssim": 0.37017986876248427,
+        "ssim_masked": 0.917435065691687,
+        "preserved_fraction": 0.34776878356933594,
+        "valid_windows": 330498,
+        "unchanged": 0.5975314126506189
+      }
+    },
+    {
+      "id": "ie-1092",
+      "plate": "7948e6a977b8c4bae779c3c5b421428bad03e034fb65a08694a40c2136646cec",
+      "no_matte": "56cc49a5e8b052b595092b7e6c02eb288e6835ecfa9c7931f54ff9de3dd0d0a7",
+      "unmasked": {
+        "psnr": 34.18408966064453,
+        "ssim": 0.8921601266050923,
+        "ssim_masked": 0.9636030959283098,
+        "preserved_fraction": 0.8455076217651367,
+        "valid_windows": 852739,
+        "unchanged": 0.20467211607764227
+      },
+      "masked": {
+        "psnr": 37.624267578125,
+        "ssim": 0.9148232010500625,
+        "ssim_masked": 0.990561135456416,
+        "preserved_fraction": 0.8455076217651367,
+        "valid_windows": 852739,
+        "unchanged": 0.8566286817080034
+      }
+    },
+    {
+      "id": "ie-544",
+      "plate": "14d5fdeeb890c7dec420c7acacce9d6615a8bd7c01a023c170c245d287a567dd",
+      "no_matte": "b022b0c7b3c4f5009f673709ae03aaaa89d4ca6b7010d805fe8d11e879f35e14",
+      "unmasked": {
+        "psnr": 19.78390884399414,
+        "ssim": 0.5767279978229761,
+        "ssim_masked": 0.7972289952958119,
+        "preserved_fraction": 0.5532732009887695,
+        "valid_windows": 547330,
+        "unchanged": 7.756628038659034e-05
+      },
+      "masked": {
+        "psnr": 22.016942977905273,
+        "ssim": 0.6268797277734225,
+        "ssim_masked": 0.8901658783282466,
+        "preserved_fraction": 0.5532732009887695,
+        "valid_windows": 547330,
+        "unchanged": 0.533288861999245
+      }
+    },
+    {
+      "id": "ie-505",
+      "plate": "fbfc8ae20bf6e49c96c1710e56062edab6b2dcf1ed701943d7aab721fc10c105",
+      "no_matte": "df4a4efc68b1e7159a44d8dd1a4972d898c509218fb25176e5e8c430668e2644",
+      "unmasked": {
+        "psnr": 21.352500915527344,
+        "ssim": 0.6248394305569479,
+        "ssim_masked": 0.6844044317791725,
+        "preserved_fraction": 0.917210578918457,
+        "valid_windows": 921783,
+        "unchanged": 0.18568465269582488
+      },
+      "masked": {
+        "psnr": 26.41427230834961,
+        "ssim": 0.8621432359813382,
+        "ssim_masked": 0.9490441730508873,
+        "preserved_fraction": 0.917210578918457,
+        "valid_windows": 921783,
+        "unchanged": 0.8243573014197855
+      }
+    },
+    {
+      "id": "ie-1093",
+      "plate": "2016299de964f515bea2f0bd72f289a9d701095eb9c09d4be0dd968da27f2075",
+      "no_matte": "3e4295a0d91ad645ac926c5159b701abb058a607d71d2e51f93d3b95579b25d5",
+      "unmasked": {
+        "psnr": 23.50261688232422,
+        "ssim": 0.7406283787203845,
+        "ssim_masked": 0.755841364308135,
+        "preserved_fraction": 0.8807172775268555,
+        "valid_windows": 869321,
+        "unchanged": 0.4018932343186078
+      },
+      "masked": {
+        "psnr": 40.82911682128906,
+        "ssim": 0.9706811779343317,
+        "ssim_masked": 0.9998180365520195,
+        "preserved_fraction": 0.8807172775268555,
+        "valid_windows": 869321,
+        "unchanged": 0.9855105419713502
+      }
+    },
+    {
+      "id": "ie-551",
+      "plate": "e9c01aefa7ccdd0ea830fdbd6608bd50ebf681077ea791408330674e3e7ec1a0",
+      "no_matte": "30bafb22ce4301c060c4408299359d82a516456614e1f2c34a6a76eac7e5c5df",
+      "unmasked": {
+        "psnr": 27.771360397338867,
+        "ssim": 0.6254458348178076,
+        "ssim_masked": 0.94498620813402,
+        "preserved_fraction": 0.6083621978759766,
+        "valid_windows": 606434,
+        "unchanged": 0.004256059594239976
+      },
+      "masked": {
+        "psnr": 28.719226837158203,
+        "ssim": 0.6419768846685984,
+        "ssim_masked": 0.9729793094811813,
+        "preserved_fraction": 0.6083621978759766,
+        "valid_windows": 606434,
+        "unchanged": 0.8567690942666253
+      }
+    },
+    {
+      "id": "ie-474",
+      "plate": "a267932e0252616f3726ec52b4a16aa0040f7174295aa34d9490c7482adb3ef3",
+      "no_matte": "7e9e9c0476f493adbe9142874828cec20a2584c953b7078151d4ea91614a0111",
+      "unmasked": {
+        "psnr": 15.131525039672852,
+        "ssim": 0.46336942469868586,
+        "ssim_masked": 0.658308635417488,
+        "preserved_fraction": 0.5841436386108398,
+        "valid_windows": 578627,
+        "unchanged": 0.0008326272327878808
+      },
+      "masked": {
+        "psnr": 19.007160186767578,
+        "ssim": 0.5757344357008035,
+        "ssim_masked": 0.8578195891128062,
+        "preserved_fraction": 0.5841436386108398,
+        "valid_windows": 578627,
+        "unchanged": 0.5127677672039561
+      }
+    },
+    {
+      "id": "ie-1091",
+      "plate": "5fff72e0555e9c483776e9134e5ba04ed95c503af9aaec8383ac362693274bc3",
+      "no_matte": "e86990aa6b533beba9303e8578279d665d92b3ce7ede153e42a371efd2017b66",
+      "unmasked": {
+        "psnr": 23.30548095703125,
+        "ssim": 0.640379931446878,
+        "ssim_masked": 0.659461559507054,
+        "preserved_fraction": 0.5876855850219727,
+        "valid_windows": 565092,
+        "unchanged": 0.0002888517817124367
+      },
+      "masked": {
+        "psnr": 30.712799072265625,
+        "ssim": 0.8303219430387626,
+        "ssim_masked": 0.9973692922780822,
+        "preserved_fraction": 0.5876855850219727,
+        "valid_windows": 565092,
+        "unchanged": 0.9052890708546929
+      }
+    },
+    {
+      "id": "ie-586",
+      "plate": "58b3b53033e4feafe67b20f9d3e016b586925ef144ac0aa4e191282968b46cbc",
+      "no_matte": "d91ff6a4934daa2f57edf6de1ef74d9f63d842f080820e863d00f3397291092e",
+      "unmasked": {
+        "psnr": 9.998197555541992,
+        "ssim": 0.4878004103066608,
+        "ssim_masked": 0.5701676628947986,
+        "preserved_fraction": 0.8443183898925781,
+        "valid_windows": 846777,
+        "unchanged": 6.551214685564286e-05
+      },
+      "masked": {
+        "psnr": 10.524370193481445,
+        "ssim": 0.6460705890230818,
+        "ssim_masked": 0.7622970494413285,
+        "preserved_fraction": 0.8443183898925781,
+        "valid_windows": 846777,
+        "unchanged": 0.5536465416363578
+      }
+    },
+    {
+      "id": "ie-490",
+      "plate": "65e0309b0b5e41704653b3bb6aa1d5f1226f1ef76cc51a92b008e654383116f1",
+      "no_matte": "367998f048eca5cc94616cf08b86cb5d9d3074e19e02af9b785c0ef71919f135",
+      "unmasked": {
+        "psnr": 30.654064178466797,
+        "ssim": 0.8156376767243158,
+        "ssim_masked": 0.9396379717050293,
+        "preserved_fraction": 0.8634672164916992,
+        "valid_windows": 869919,
+        "unchanged": 0.10236345703774308
+      },
+      "masked": {
+        "psnr": 34.607879638671875,
+        "ssim": 0.8626471266402609,
+        "ssim_masked": 0.9949941171773421,
+        "preserved_fraction": 0.8634672164916992,
+        "valid_windows": 869919,
+        "unchanged": 0.9159254747291562
+      }
+    },
+    {
+      "id": "ie-1135",
+      "plate": "c9a1247a8432e50de4ffa3000dca7f15b0b25c4c9bc0f738c0a5da51102e10f7",
+      "no_matte": "720955bbda76197113bdc48348337bcc76fe4918375653a3aff1de913d5b6b6e",
+      "unmasked": {
+        "psnr": 24.66854476928711,
+        "ssim": 0.6483514483575786,
+        "ssim_masked": 0.7227057000034255,
+        "preserved_fraction": 0.5885028839111328,
+        "valid_windows": 576033,
+        "unchanged": 0.0748124260642694
+      },
+      "masked": {
+        "psnr": 41.25997543334961,
+        "ssim": 0.8198273163511053,
+        "ssim_masked": 0.9997937489596405,
+        "preserved_fraction": 0.5885028839111328,
+        "valid_windows": 576033,
+        "unchanged": 0.968571845273785
+      }
+    },
+    {
+      "id": "ie-561",
+      "plate": "fdb94584651de9548cfec46ac25b3956fc723cccca8a40e6caeedb69af14e74f",
+      "no_matte": "74e717c25379760f4b531d0ac5c9109d97997f4c62604fe60c1b1ed5e2317599",
+      "unmasked": {
+        "psnr": 21.287410736083984,
+        "ssim": 0.7516306213146198,
+        "ssim_masked": 0.8139542397066934,
+        "preserved_fraction": 0.9148712158203125,
+        "valid_windows": 931494,
+        "unchanged": 0.2722753389929449
+      },
+      "masked": {
+        "psnr": 28.7997989654541,
+        "ssim": 0.9111089456716037,
+        "ssim_masked": 0.9899553801850844,
+        "preserved_fraction": 0.9148712158203125,
+        "valid_windows": 931494,
+        "unchanged": 0.9571349050152609
+      }
+    }
+  ]
+}

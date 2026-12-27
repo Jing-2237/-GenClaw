@@ -28,12 +28,13 @@ SCRIPT = "plans.jsonl"
 LABELS = tuple(f"s{i:02d}" for i in range(1, 25))
 
 
-def use_photos():
+def use_photos(extended=False):
     """Select the independent photographic sample for this CLI process."""
     global HERE, BASE, CATEGORIES, COUNTS, LABELS, SCRIPT
-    HERE, BASE = ROOT / "photos", ROOT / "runs/photos"
+    name = "extend" if extended else "photos"
+    HERE, BASE = ROOT / name, ROOT / "runs" / name
     CATEGORIES = {"erase": "remove", "adjust": "adjust", "replace": "replace"}
-    COUNTS = {"remove": 9, "adjust": 8, "replace": 1}
+    COUNTS = dict.fromkeys(CATEGORIES.values(),14) if extended else {"remove": 9, "adjust": 8, "replace": 1}
     LABELS = tuple(f"s{i:02d}" for i in range(1, 1 + sum(COUNTS.values()) * len(ARMS)))
     SCRIPT = "edits.jsonl"
 
@@ -226,14 +227,16 @@ def replay(base):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--photos", action="store_true")
+    profiles = parser.add_mutually_exclusive_group()
+    profiles.add_argument("--photos", action="store_true")
+    profiles.add_argument("--extend", action="store_true")
     sub = parser.add_subparsers(dest="cmd", required=True)
     for command in ("blind", "collect"):
         sub.add_parser(command).add_argument("folder", type=Path)
     sub.add_parser("replay").add_argument("base", type=Path)
     args = parser.parse_args()
-    if args.photos:
-        use_photos()
+    if args.photos or args.extend:
+        use_photos(args.extend)
     if args.cmd == "blind":
         blind(args.folder)
     else:

@@ -11,16 +11,26 @@ from layers.score import manifest, read, unchanged
 from benches import imgedit
 
 
-def run(base, dest):
+def run(base, dest, *, extended=False):
+    if extended:
+        from layers import score
+        from extend import run as extension
+        score.use_photos(True)
     cases=manifest(offline=True)
-    selected=[p for p in plans() if p["op"] in {"erase","replace"}]
-    frozen={r["id"]:r for r in read(HERE/"results.json")["rows"] if r["arm"]=="code"}
+    selected=extension.plans() if extended else [p for p in plans() if p["op"] in {"erase","replace"}]
+    if extended:
+        frozen={r["id"]:r for r in read(base/"blind.json").values() if r["arm"]=="code"}
+    else:
+        frozen={r["id"]:r for r in read(HERE/"results.json")["rows"] if r["arm"]=="code"}
     for p in selected:
         p["stack"][1].pop("mask")
     dest.mkdir(parents=True,exist_ok=True)
     script=dest/"no_matte.jsonl"
     script.write_text("".join(json.dumps(p,ensure_ascii=False)+"\n" for p in selected),encoding="utf8")
-    execute(base,dest,script)
+    if extended:
+        execute(base,dest,script,object_file=extension.TARGETS)
+    else:
+        execute(base,dest,script)
     rows=[]
     for p in selected:
         k=p["id"]
@@ -33,6 +43,10 @@ def run(base, dest):
         path=dest/"code"/(k+".png")
         pixels=imgedit.preservation(ROOT,cases[k],path)
         pixels["unchanged"]=unchanged(cases[k],path)
+        if extended:
+            original=base/"code"/(k+".png")
+            frozen[k]["pixels"]=imgedit.preservation(ROOT,cases[k],original)
+            frozen[k]["pixels"]["unchanged"]=unchanged(cases[k],original)
         rows.append(dict(id=k,plate=ref["assets"]["plate"],no_matte=test["image"],
                          unmasked=pixels,masked=frozen[k]["pixels"]))
     def aggregate(metric):
@@ -50,7 +64,13 @@ def run(base, dest):
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--extend",action="store_true")
     ap.add_argument("--base",type=Path,default=BASE)
     ap.add_argument("--out",type=Path,default=ROOT/"runs/layer-ablation")
     args=ap.parse_args()
-    run(args.base,args.out)
+    if args.extend:
+        if args.base==BASE:
+            args.base=ROOT/"runs/extend"
+        if args.out==ROOT/"runs/layer-ablation":
+            args.out=ROOT/"runs/extend-ablation"
+    run(args.base,args.out,extended=args.extend)

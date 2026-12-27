@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>60 张照片的编辑对照 · GenClaw</title>
+<style>/*SHARED*/
+.lead{grid-template-columns:2fr 3fr;gap:27px}.lead>div{min-width:0}#bar{display:flex;gap:6px;margin:13px 0;flex-wrap:wrap}
+#avg td:last-child{color:var(--muted)}#cap{margin-top:8px;font-size:14px;color:var(--muted)}
+#delta{font-size:21px;line-height:1.5;margin:15px 0 4px;font-weight:650;color:var(--teal)}
+nav select{max-width:162px}#labels{min-width:58px}article[hidden]{display:none}
+@media(max-width:1080px){.lead{grid-template-columns:100%;gap:16px}.lead table{max-width:100%}.lead>div:last-child{overflow:auto}article{scroll-margin-top:119px}}
+@media(max-width:660px){.lead th,.lead td{font-size:12px;white-space:nowrap}.lead th:first-child,.lead td:first-child{white-space:normal}#delta{font-size:18px}.line h2{font-size:15px}}
+</style></head><body>
+<header><div class="kicker">GENCLAW &nbsp;/&nbsp; IMGEDIT BASIC　·　独立扩样</div>
+<div class="lead"><div><h1>照片编辑对照实验</h1>
+<div id="bar"><button value="new">新增 42 对</button><button value="old">首轮 18 对</button><button value="combined">合并 60 对</button></div>
+<div id="delta"></div><p id="verdict"></p><p id="cap"></p></div>
+<div><table><thead><tr><th>指标 ↑</th><th>直接</th><th>代码</th><th>差值</th><th>差值的 95% 区间</th></tr></thead><tbody id="avg"></tbody></table></div></div>
+<details><summary>实验设置与读分方法</summary>
+<p>本轮按原图去重，三类各抽 14 道。两组各用一次同款图像工具，直接组输入基准指令和原图，代码组增加局部指令、裁片、SlimSAM 分割与图层合成。三名独立 AI 评审交叉分配，每张成片都有两份评语。原图和成片以同样大小显示，评审看不到组别。首轮 18 对沿用原评分，当时按原生分辨率阅图。两轮都采用替代模型，未复现论文原模型组合。</p>
+<p>主评以指令遵循、视觉自然度、物理细节三项取平均，每项 1–5 分。复评和两次平均供核对。差值为代码减直接。按原图做 50,000 次成对自助抽样，区间仅描述本批题间波动。符号检验为双侧，平局不计。题库图像按摄影外观选择，实际拍摄来源未核实。</p>
+<p>PSNR 只看公开掩码标出的保留区。SSIM 分别报告公开脚本在此环境下返回的全图值，以及计算窗口完全位于保留区的附加值。未改动区域直接保留原像素，代码组在这些指标上有结构性优势。保留指标无法检验任务是否成功。点开评测保留区可检查标注误差。</p>
+<p><a href="https://arxiv.org/html/2605.30248v2#S3.SS3">GenClaw 论文</a> · <a href="https://github.com/Jing-2237/-GenClaw/blob/main/docs/extend.md">实验记录和复现方法</a></p></details>
+</header>
+<nav><div><select id="task" aria-label="任务类型"><option value="all">全部任务</option><option value="adjust">改色</option><option value="remove">移除</option><option value="replace">替换</option></select>
+<select id="outcome" aria-label="筛选主评"><option value="all">全部主评</option><option value="1">代码更高</option><option value="-1">直接更高</option><option value="0">主评持平</option></select>
+<span id="labels" class="muted"></span><span class="spacer"></span><span class="help muted">点击放大，方向键切换</span>
+<select id="jump" aria-label="跳到题目"></select><a class="export" href="scores.csv" download>导出 60 对评分</a></div></nav>
+<main></main><footer>图片按原题顺序展示。顶部统计按当前批次汇总，任务与主评筛选只影响下方展示。明细分数为 1–5 分，逐题综合得分保留两位小数。</footer>
+<dialog><div class="tools"></div><img alt="放大图"><div id="caption" style="text-align:center;font-size:14px"></div></dialog>
+<script>const {pairs,stats}=/*DATA*/;
+const $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)];
+const fmt=(x,n=2)=>x.toFixed(n), pct=x=>x>0&&x<0.001?'&lt;0.1%':fmt(x*100,1)+'%', esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+
+const types={remove:'移除',adjust:'改色',replace:'替换'};
+let group='new';
+function selectGroup(g){
+ group=g;const s=stats[g], q=s.metrics.primary;
+ $('#avg').innerHTML='';
+ for(const [key,name,n] of [['primary','编辑主评 / 5',2],['second','编辑复评 / 5',2],['two_round_mean','两次平均 / 5',2],['prompt','指令遵循 / 5',2],['psnr','保留区 PSNR · dB',2],['ssim','全图 SSIM',3],['ssim_masked','保留区 SSIM',3]]){
+    const row=s.metrics[key];
+    $('#avg').insertAdjacentHTML('beforeend','<tr><td>'+name+'</td><td>'+fmt(row.direct,n)+'</td><td>'+fmt(row.code,n)+'</td><td>'+(row.delta>0?'+':'')+fmt(row.delta,n)+'</td><td>['+row.ci95.map(v=>fmt(v,n)).join(', ')+']</td></tr>');
+ }
+ $('#delta').textContent='代码组主评 '+q.wins+' 胜、'+q.ties+' 平、'+q.losses+' 负';
+ $('#verdict').textContent='保留区 PSNR 在 '+s.metrics.psnr.wins+' / '+s.n+' 对上更高。主评符号检验 p = '+(q.sign_p==null?'—':q.sign_p.toPrecision(3))+'。';
+ $('#cap').textContent=(g==='new'?'本轮独立样本，每类 14 对。':g==='old'?'首轮探索样本，替换仅 1 对。':'两批原图不重复，按题等权，两批阅图条件略有差别。')+' 以下可按任务和主评分胜负筛选。';
+ $$('#bar button').forEach(b=>b.classList.toggle('active',b.value===g));
+ $('#task').value='all';$('#outcome').value='all'; filter();
+}
+const names=['原图','直接编辑','代码分层','模型补绘素材','合成选区','评测保留区'];
+function url(i,j){
+ const x=pairs[i];if(j===0)return x.source;if(j===5)return x.keep;
+ return ['','direct','code','plates','matte'][j]+'/'+x.plan.id+'.png'
+}
+function figure(i,j){
+ const x=pairs[i], r=j===1?x.direct:x.code, p=r.pixels, a=r.judgments.primary,b=r.judgments.second;
+ let title=j?'<b>'+fmt(a.score)+'</b><small>/ 5　复评 '+fmt(b.score)+'</small>':'<b></b><small>'+x.plan.id+'　1024 × 1024</small>';
+ let body='<div class="prompt" lang="en">'+esc(x.direct.original_prompt)+'</div>';
+ if(j) body='<div class="metrics"><span>保留区 <strong>'+fmt(p.psnr)+'</strong> dB</span><span>保留区 SSIM <strong>'+fmt(p.ssim_masked,3)+'</strong></span></div>'+
+ '<div class="metrics muted"><span>全图 SSIM '+fmt(p.ssim,3)+'</span><span>保留区 RGB 不变 '+pct(p.unchanged)+'</span></div>';
+ if(j)body+='<div class="detailrow">主评 · 指令 / 自然 / 细节　'+Object.values(a.ratings).join(' / ')+'</div>';
+ return '<figure><figcaption>'+names[j]+title+'</figcaption><button class="image" onclick="show('+i+','+j+')" aria-label="放大'+x.plan.title+names[j]+'"><img src="'+url(i,j)+'" alt="'+x.plan.title+' · '+names[j]+'"></button>'+body+'</figure>'
+}
+function rationale(r){
+ return ['primary','second'].map((j,k)=>'<pre><b>'+(k?'复评':'主评')+'　'+fmt(r.judgments[j].score)+'</b>\n'+esc(r.judgments[j].raw)+'</pre>').join('')
+}
+const pad=k=>String(k+1).padStart(2,'0');
+for(const [i,x] of pairs.entries()){
+ const p=x.plan, a=x.direct,b=x.code, diff=b.judgments.primary.score-a.judgments.primary.score;
+ let tag=diff===0?'主评持平':(diff>0?'代码':'直接')+' +'+fmt(Math.abs(diff));
+ const q=stats[x.cohort].metrics.primary;let row=document.createElement('article');row.id=p.id;row.dataset.type=a.category;row.dataset.sign=String(Math.sign(diff));
+ row.innerHTML='<div class="line"><span class="mark">'+pad(i)+' / 60</span><span class="tag">'+(x.cohort==='new'?'新增':'首轮')+'</span><span class="tag">'+types[a.category]+'</span><h2>'+esc(p.cn)+'</h2><span class="spacer"></span><span class="tag">'+tag+'</span></div>'+
+ '<div class="grid">'+[0,1,2].map(j=>figure(i,j)).join('')+'</div>'+
+ (x.note?'<div class="note">'+esc(x.note)+'</div>':'')+
+ '<div class="tools">'+[3,4,5].map(j=>'<button onclick="show('+i+','+j+')">'+names[j]+'</button>').join('')+'<small>合成选区白色写入，评测保留区白色计分</small></div>'+
+ '<details><summary>查看代码参数和两轮原始评分</summary><div class="grid"><div><b>图层程序</b><pre>'+esc(JSON.stringify(p,null,2))+'</pre></div><div><b>直接编辑</b>'+rationale(a)+'</div><div><b>代码分层</b>'+rationale(b)+'</div></div></details>';
+ row.insertAdjacentHTML('afterbegin','<div class="printonly"><span class="kicker">GENCLAW　/　IMGEDIT BASIC</span><span>60 张照片的编辑对照　·　分层流程替代实现</span></div>');
+ row.insertAdjacentHTML('beforeend','<div class="printonly"><span>每题两轮匿名 AI 评审，三项取平均。像素保留度需结合编辑质量解读。</span><span>本批主评均值　直接 '+fmt(q.direct)+'　代码 '+fmt(q.code)+'</span></div>');
+ $('main').append(row)
+}
+function filter(){
+ const cat=$('#task').value, sign=$('#outcome').value;
+ $('#jump').innerHTML='<option value="">跳至题目</option>';
+ let n=0;
+ $$('article').forEach((a,i)=>{a.hidden=(group!=='combined'&&pairs[i].cohort!==group)||(cat!=='all'&&a.dataset.type!==cat)||(sign!=='all'&&a.dataset.sign!==sign);
+ if(!a.hidden){n++;$('#jump').add(new Option(pad(i)+' · '+pairs[i].plan.title,a.id))}});
+ $('#labels').textContent=n+' / '+stats[group].n+' 对';
+}
+$$('#bar button').forEach(b=>b.onclick=()=>selectGroup(b.value));
+$('#task').onchange=$('#outcome').onchange=()=>{filter();let row=$('article:not([hidden])');if(row)row.scrollIntoView();else scrollTo(0,0)};
+selectGroup('new');
+$('#jump').onchange=e=>{if(e.target.value)document.getElementById(e.target.value).scrollIntoView()};
+let current=0,choice=0;
+const dlg=$('dialog'),big=$('dialog img');
+function show(i,j){
+ current=i;choice=j;dlg.classList.remove('zoom');big.src=url(i,j);
+ $('dialog .tools').innerHTML=names.map((n,k)=>'<button class="'+(k===j?'active':'')+'" onclick="show('+i+','+k+')">'+n+'</button>').join('')+'<button onclick="dlg.close()">关闭 ×</button>';
+ $('#caption').textContent=pad(i)+'　'+pairs[i].plan.cn+'　·　'+names[j]+'　·　点击图片查看实际大小';
+ if(!dlg.open)dlg.showModal();
+}
+big.onclick=()=>dlg.classList.toggle('zoom');
+dlg.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current,(choice+(e.key==='ArrowLeft'?5:1))%6)}};
+</script></body></html>

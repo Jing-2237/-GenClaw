@@ -32,17 +32,17 @@ def requests(items):
     return jobs
 
 
-def audit(items, jobs, base):
-    objects = score.read(OBJECTS)
-    for name, digest in score.read(HERE/"assets.json").items():
+def audit(items, jobs, base, profile=HERE):
+    objects = score.read(profile/"new_objects.json")
+    for name, digest in score.read(profile/"assets.json").items():
         if render.sha(base/name) != digest:
             raise ValueError(f"Changed archived asset: {name}")
-    archive = HERE/"results.json"
+    archive = profile/"results.json"
     known = {(r["id"], r["arm"]): r["sha256"] for r in score.read(archive)["rows"]} if archive.exists() else {}
     seen = set()
     for item, job in zip(items, jobs, strict=True):
         k = job["id"]
-        plate_job = dict(id=k, source=f"runs/photos/inputs/{k}.png", prompt=item["request"])
+        plate_job = dict(id=k, source=f"runs/{profile.name}/inputs/{k}.png", prompt=item["request"])
         for folder, expected in (("plates", plate_job), ("direct", job)):
             if score.read(base/folder/(k+".json")) != expected:
                 raise ValueError(f"{folder}/{k}: request mismatch")

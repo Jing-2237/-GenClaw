@@ -75,19 +75,21 @@ def compare(base, dest, cases):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--photos", action="store_true")
+    profiles = parser.add_mutually_exclusive_group()
+    profiles.add_argument("--photos", action="store_true")
+    profiles.add_argument("--extend", action="store_true")
     parser.add_argument("action", choices=("export", "compare"))
     parser.add_argument("base", type=Path, nargs="?", default=BASE)
     parser.add_argument("--dest", type=Path, default=DEST)
     args = parser.parse_args()
-    if args.photos:
+    if args.photos or args.extend:
         from layers import score
-        score.use_photos()
+        score.use_photos(args.extend)
         HERE = score.HERE
         if args.base == BASE:
             args.base = score.BASE
         if args.dest == DEST:
-            args.dest = ROOT / "runs/photos-coco"
+            args.dest = ROOT / "runs" / (HERE.name+"-coco")
     cases = inputs(args.base, args.dest, export=args.action == "export")
     if args.action == "export":
         print(f"Ready in {args.dest}. Run CoCoEdit separately for direct and code.")
