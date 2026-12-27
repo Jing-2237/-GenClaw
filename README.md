@@ -1,5 +1,7 @@
 # GenClaw · 图像生成与真实照片编辑的小规模复现
 
+**[Mind-Bench 地图到实景 · 10 题](docs/mind10.md)**　按地图红箭头定位，检索真实照片后生成。9 张图可辨认目标地点，2 张满足完整清单，30 条检查项通过 19 条。采用内置图像工具和两轮 Codex 评审。见[逐题分析](mind10/analysis.md)与[实景参考来源](mind10/refs.json)。
+
 **[GenEval++ 文生图 · 70 题、四组、280 张成片](docs/gen70.md)**　同题比较，原始指令通过 55/70，改写文字通过 69/70，初始草图和几何检查后草图均通过 45/70。使用替代图像后端和 Codex 匿名评审。详见[配对结果](gen70/analysis.md)、[逐图分数和理由](gen70/scores.csv)、[实验协议](gen70/protocol.md)。
 
 **[扩样验证 · 42 张新图，合计 60 对](docs/extend.md)**　新增三类各 14 对。代码组主评 3.69，直接组 3.43，差值 95% 区间 [−0.04, +0.55]，尚不能确认整体编辑优势。保留区 PSNR 在 41/42 对提高，中位数 +6.23 dB。另做 42 对固定素材的掩码控制。见[事先固定的方案](extend/protocol.md)、[分层程序](extend/edits.jsonl)、[逐项评分](extend/results.json)和[配对统计](extend/stats.json)。

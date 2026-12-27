@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>由地图到实景 · Mind-Bench 地理理解</title>
+<style>
+:root{--bg:#f2f5f3;--paper:#fff;--ink:#172e31;--soft:#516768;--line:#d9e2df;--green:#006653;--olive:#dff3e9;--bad:#983d20;--peach:#fff0e9;--radius:15px}
+*{box-sizing:border-box}
+html{font:15px/1.65 "Segoe UI","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+body,h1,h2,h3,h4,p,figure,ul{margin:0}
+body{min-width:300px}
+button,summary{cursor:pointer}
+button,a{font:inherit;color:inherit;touch-action:manipulation}
+button{border:none;background:transparent;padding:0}
+a{color:var(--green);text-underline-offset:3px}
+button:disabled{cursor:default;opacity:.4}
+:focus-visible{outline:3px solid #13a37b;outline-offset:3px}
+.wrap{max-width:1720px;margin:auto;padding-inline:clamp(14px,3vw,54px)}
+.top{background:#123836;color:white}
+.bar,.flex,.pager,.summary,.casehead,.cardhead,footer,.links,.metric,.fgroup,.zoomhead,.flow{display:flex;align-items:center}
+.bar,.casehead,.cardhead,footer,.zoomhead{justify-content:space-between;gap:10px}
+.bar{padding-block:17px;border-bottom:1px solid #ffffff28;gap:22px}
+.brand{font:650 14px/1.3 "Segoe UI",sans-serif;letter-spacing:.8px;display:flex;align-items:center;gap:11px}
+.mark{width:29px;height:29px;flex:none}
+.top a{color:#c6e9e2;text-decoration:none;font-size:13px}
+.links{gap:6px 19px;flex-wrap:wrap}
+.links a:hover{text-decoration:underline}
+.summary{justify-content:space-between;gap:24px;padding-block:24px 27px}
+h1{font-size:clamp(25px,2.1vw,36px);font-weight:650;line-height:1.3;letter-spacing:-.5px}
+.lead{font-size:14px;color:#c5ddd7;margin-top:6px}
+.metric{gap:clamp(20px,4vw,64px);align-items:stretch;font-variant-numeric:tabular-nums}
+.metric section{position:relative}
+.metric section+section:before{position:absolute;content:"";width:1px;inset-block:5px;left:clamp(-32px,-2vw,-10px);background:#ffffff35}
+.metric b{display:block;font-size:clamp(20px,2vw,31px);line-height:1.32;white-space:nowrap;letter-spacing:-.7px;font-weight:620}
+.metric section:first-child b{color:#96f1c6}
+.metric span{display:block;font-size:13px;line-height:1.4;color:#c6ddd9}
+.metric small{margin-top:3px;font-size:12px;color:#cee4e1;display:block}
+.subline{display:flex;gap:14px;align-items:baseline;justify-content:space-between;font-size:13px;color:var(--soft);padding-block:12px 10px}
+.subline strong{color:var(--ink)}
+.nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px}
+.nav button{display:flex;flex-direction:column;gap:2px;text-align:left;border:1px solid var(--line);background:white;padding:7px clamp(7px,.8vw,13px);border-radius:10px;font-size:14px;font-weight:600;white-space:nowrap}
+.nav button:hover,.nav button[aria-current=true]{border-color:#208c74}
+.nav button[aria-current=true]{box-shadow:0 0 0 1px #208c74 inset;background:#eaf8f1}
+.nav small{display:flex;width:100%;justify-content:space-between;align-items:baseline;gap:5px;color:var(--soft);font:600 12px "Segoe UI",sans-serif;letter-spacing:.5px}
+.nav i{font:700 12px "Segoe UI",sans-serif;color:var(--soft)}
+.nav i.ok{color:var(--green)}.nav i.fail{color:var(--bad)}
+.casehead{padding:22px 0 14px}
+h2{font-size:clamp(19px,1.68vw,26px);line-height:1.4}
+.casehead>div{min-width:0}
+.flow{flex-wrap:wrap;gap:8px;margin-bottom:5px;color:var(--soft);font-size:13px}
+.id{font-weight:650;font-size:14px;text-decoration:none}
+.pager{gap:7px;flex-shrink:0}
+.pager button,.pill{background:white;border:1px solid var(--line);border-radius:9px;padding:6px 13px;font-size:14px;white-space:nowrap}
+.pager button:hover,.pill:hover{border-color:var(--green);color:var(--green)}
+.badge{display:inline-flex;align-items:center;justify-content:center;background:#e9eeec;border-radius:6px;padding:2px 8px;white-space:nowrap;font-size:13px;font-weight:600;color:var(--soft)}
+.badge.ok{color:var(--green);background:var(--olive)}.badge.fail{color:var(--bad);background:var(--peach)}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+figure,.panel,.info{background:white;border:1px solid var(--line);border-radius:var(--radius);min-width:0;overflow:hidden}
+.cardhead{padding:12px 15px;font-size:15px;font-weight:650}
+.cardhead small{font-size:12px;font-weight:400;color:var(--soft)}
+.num{font:600 12px "Segoe UI",sans-serif;color:var(--green);margin-right:7px}
+.media{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1.5;overflow:hidden;background:#eff2f1;isolation:isolate}
+.media img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.media:hover{box-shadow:0 0 0 3px #005e4730 inset}
+.media:hover img{z-index:-1}
+.media .zoomicon{display:flex;align-items:center;justify-content:center;position:absolute;right:9px;top:9px;width:29px;height:29px;background:#143a38d9;border-radius:8px;color:white;opacity:0}
+.media:hover .zoomicon,.media:focus-visible .zoomicon{opacity:1}
+.await{color:var(--soft);font-size:14px}
+figcaption{padding:13px 15px;color:#3e5656;font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+.credit{display:block;font-size:12px;color:var(--soft);margin-top:7px}
+.bottom{margin-top:14px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,2.03fr)}
+.panel{padding:18px 20px;overflow-wrap:anywhere}
+h3{font-size:17px;font-weight:650;line-height:1.4}
+h4{font-size:13px;color:var(--soft);margin-top:13px;font-weight:550}
+.panel p{font-size:14px;margin-top:6px}
+.panel small,.muted{color:var(--soft);font-size:13px}
+.check{display:grid;grid-template-columns:max-content 1fr;column-gap:12px;align-items:start;border-top:1px solid var(--line);padding:11px 0 2px;margin-top:11px}
+.check p{margin:0}.check .en{font:14px/1.5 "Segoe UI",sans-serif;color:var(--soft);margin:5px 0 0}
+.foldset{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:14px 0;align-items:start}
+.info{font-size:14px}
+summary{font-weight:650;padding:13px 18px}
+summary:hover{color:var(--green)}
+.info>div{padding:0 18px 16px;overflow-wrap:anywhere}
+.info p{margin-top:6px}
+.info h4{margin-top:9px}
+.pre{white-space:pre-line}
+footer{padding:4px 0 34px;flex-wrap:wrap;color:var(--soft);font-size:13px}
+footer .links{gap:8px 17px;margin-top:4px}
+dialog{padding:0;border:0;border-radius:14px;color:white;background:#122a2b;width:min(96vw,1900px);max-width:97vw;max-height:96dvh;overflow:hidden}
+dialog::backdrop{background:#091a1cd9}
+body:has(dialog[open]){overflow:hidden}
+.zoomhead{padding:10px 15px}
+.zoomhead strong{font-size:15px}
+.zoomhead .pager{flex-wrap:wrap}
+.zoomhead button,.zoomhead a{font-size:13px;background:none;color:white;border:1px solid #ffffff65;padding:5px 11px;border-radius:8px;text-decoration:none}
+.zoomhead .pager button:hover{background:#ffffff18;color:#fff;border-color:white}
+.viewport{display:grid;place-items:center;width:100%;height:78dvh;overflow:auto;background:#0d2224}
+.viewport img{display:block;width:auto;height:auto;max-width:100%;max-height:78dvh;cursor:zoom-in}
+.viewport.full{display:block}
+.viewport.full img{max-width:none;max-height:none;cursor:zoom-out;margin:auto}
+@media(max-width:1190px){
+.nav{grid-template-columns:repeat(5,minmax(0,1fr))}
+.nav button{display:grid;grid-template-columns:1fr max-content;align-items:center;gap:7px;padding:8px 10px}
+.nav small{gap:10px;width:auto}
+.nav i{margin-right:auto}
+.summary{gap:14px}
+.metric{gap:28px}.metric section+section:before{left:-14px}
+}
+@media(max-width:960px){
+.summary{display:block;padding-block:18px}
+.metric{margin-top:16px;gap:30px}
+.nav button{display:flex;align-items:start}
+.nav small{width:100%}.nav i{margin-right:0}
+.casehead{align-items:start}
+.photos{gap:9px}
+.cardhead{padding:10px 12px}
+figcaption{padding:10px 12px}
+.bottom{grid-template-columns:1fr 1.6fr}
+.subline{display:block}
+}
+@media(max-width:760px){
+.bar{flex-wrap:wrap;padding-block:13px;gap:8px}
+.brand{font-size:13px}
+.links{gap:8px 15px}
+.metric{justify-content:space-between;gap:10px;align-items:start}
+.metric section+section:before{display:none}
+.metric span{font-size:12px}
+.metric b{font-size:20px}
+.metric small{font-size:11px}
+.nav{display:flex;overflow-x:auto;padding:2px 0 7px}
+.nav button{flex:none;min-width:94px;gap:2px}
+.casehead{display:block;padding-top:12px}
+.casehead>.pager{justify-content:space-between;margin-top:10px}
+.photos,.bottom,.foldset{grid-template-columns:1fr}
+.panel{padding:15px}
+.zoomhead{align-items:flex-start;flex-wrap:wrap}
+.zoomhead .pager{gap:5px}
+.zoomhead button,.zoomhead a{padding:5px 8px}
+.viewport,.viewport img{max-height:68dvh}
+.viewport.full img{max-height:none}
+}
+@media(max-width:390px){.lead{font-size:13px}.metric small{font-size:10px}.metric b{font-size:18px}.metric span{font-size:11px}.wrap{padding-inline:12px}.metric{gap:6px}.metric section{min-width:0}}
+@media print{.pager,.nav,.links,.subline,.zoomicon{display:none!important}.top{background:white;color:#183638}.brand,.lead,.metric section:first-child b,.metric small,.metric span{color:#183638}.summary{display:flex}.photos{display:grid;grid-template-columns:repeat(3,1fr)}.bottom{display:grid;grid-template-columns:1fr 2fr}figure,.panel{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <div class="bar">
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 30" class="mark" fill="none" stroke="#a6f1d7" stroke-width="1.5"><circle cx="15" cy="15" r="13"/><path d="m21 7-3.4 10.5-10.5 4L11 11Z" fill="#a6f1d7"/><path d="m11 11 6.6 6.5" stroke="#123836"/></svg>Mind-Bench　/　Map-to-View</div>
+  <div class="links"><a href="#method" id="openmethod">评测方法</a><a href="https://arxiv.org/html/2605.30248v2#S4.F7" target="_blank" rel="noopener">GenClaw 图 7 ↗</a><a href="https://arxiv.org/html/2605.30248v2#S4.T4" target="_blank" rel="noopener">论文表 4 ↗</a></div>
+ </div>
+ <div class="summary">
+  <div><h1>从地图看实景</h1><p class="lead">按红箭头定位，检索现场照片，再生成该方向的视图。</p></div>
+  <div class="metric" id="stats"></div>
+ </div>
+</div></header>
+<main class="wrap">
+ <div class="subline"><strong id="status"></strong><span>选择地点查看详情 · 点击任意图片放大 · ← → 切换题目</span></div>
+ <nav id="nav" class="nav" aria-label="选择题目"></nav>
+ <article id="item"></article>
+ <div class="foldset" id="details">
+  <details class="info" id="prompts"><summary>原题、检索词与生成提示词</summary><div id="promptbody"></div></details>
+  <details class="info" id="method"><summary>评测方法与论文的差异</summary><div id="methodbody"></div></details>
+ </div>
+ <footer><div>地图来自 Mind-Bench，底图版权和署名见各原图。参考照片按各自许可展示。</div><div class="links" id="files"></div></footer>
+</main>
+<dialog id="viewer" aria-labelledby="viewtitle">
+ <div class="zoomhead"><strong id="viewtitle"></strong>
+ <div class="pager"><button id="prevphoto" aria-label="上一张">←</button><button id="nextphoto" aria-label="下一张">→</button><button id="zoom">原始尺寸</button><a id="original" target="_blank" rel="noopener">打开图片 ↗</a><button id="close">关闭</button></div></div>
+ <div class="viewport" id="viewport"><img id="big" alt=""></div>
+</dialog>
+<script id="payload" type="application/json">/*DATA*/</script>
+<script>
+
+'use strict';
+const $=id=>document.getElementById(id);
+const {rows,links}=JSON.parse($('payload').textContent);
+const names=['输入地图','检索实景','生成结果'];
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
+function remote(url,text){
+ return /^https?:\/\//i.test(url)?'<a href="'+e(url)+'" target="_blank" rel="noopener">'+e(text)+'</a>':e(text);
+}
+function metric(name,n,d){
+ const value=d?Math.round(n/d*1000)/10+'%':'—';
+ return '<section><span>'+name+'</span><b>'+value+'</b><small>'+n+' / '+d+'</small></section>';
+}
+function badge(flag,yes='通过',no='未通过'){
+ return flag==null?'<span class="badge">待评</span>':'<span class="badge '+(flag?'ok':'fail')+'">'+(flag?yes:no)+'</span>';
+}
+const rated=rows.filter(r=>r.score);
+const allchecks=rated.flatMap(r=>r.score.checks);
+const judged=rated.length;
+const passed=rated.filter(r=>r.score.correct).length;
+const optional=rated.filter(r=>r.score.ref_used).length;
+$('stats').innerHTML=metric('整题通过率',passed,judged)+metric('逐项通过率',allchecks.filter(c=>c.correct).length,allchecks.length)+
+ '<section><span>论文 GU 参照</span><b>32%</b><small>论文全量 50 题</small></section>';
+$('status').textContent='本地抽样 '+rows.length+' 题　已评分 '+judged+' 题'+(judged===rows.length?'':' · 当前统计仅含已评分题');
+$('files').innerHTML=links.map(([label,href])=>'<a href="'+e(href)+'" '+(href.endsWith('.csv')?'download':'target="_blank" rel="noopener"')+'>'+e(label)+'</a>').join('');
+$('methodbody').innerHTML=
+ '<p>Map-to-View 属于 Mind-Bench 的地理理解（GU）任务。先仅凭匿名地图推断位置和朝向，再以检索的实景照片作为视觉参考生成图片。这个流程不使用 SVG 构图。</p>'+
+ '<p>本地使用内置图像工具和 Codex 模拟评分。官方评测脚本使用 Gemini 3 Pro。逐项判断官方清单，全部满足才算整题通过。逐项通过率将所有条目合并统计，仅作辅助。</p>'+
+ '<p>检索实景用于生图。评分时仅使用成片、官方清单和可用的官方参考文件。'+(judged?'已评 '+judged+' 题中，'+optional+' 题的参考路径指向输入地图，'+(judged-optional)+' 题缺失对应文件。':'')+'</p>'+
+ '<p>论文表 4 的 GU 得分 0.32 来自完整 50 题。抽题范围、生成模型和评分模型都有差异，本地分数只描述本次样本。</p>'+
+ '<p><a href="https://huggingface.co/datasets/PicoTrex/Mind-Brush" target="_blank" rel="noopener">数据集 ↗</a>　<a href="https://github.com/PicoTrex/Mind-Brush/blob/b62980b8b599a901824445c36e02e4e2e6f0d880/eval.py#L119-L219" target="_blank" rel="noopener">官方评分脚本 ↗</a></p>';
+$('openmethod').onclick=ev=>{ev.preventDefault();$('method').open=true;$('method').scrollIntoView({block:'center',behavior:'smooth'})};
+$('nav').innerHTML=rows.map((r,i)=>'<button data-pos="'+i+'" aria-label="'+e(r.label)+'，'+(r.score?(r.score.correct?'通过':'未通过'):'待评')+'"><small>'+e(r.key.toUpperCase())+'<i class="'+(!r.score?'':r.score.correct?'ok':'fail')+'">'+(!r.score?'·':r.score.correct?'✓':'×')+'</i></small>'+e(r.label)+'</button>').join('');
+let current=0, photo=0;
+function picture(r,i,caption){
+ const src=r.photos[i];
+ const icon='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg>';
+ const media=src?'<button type="button" data-photo="'+i+'" class="media" aria-label="放大'+names[i]+'"><img src="'+e(src)+'" alt="'+e(r.label+' · '+names[i])+'"><span class="zoomicon">'+icon+'</span></button>':'<div class="media await">'+['待导入','检索中','待生成'][i]+'</div>';
+ return '<figure><div class="cardhead"><span><span class="num">0'+(i+1)+'</span>'+names[i]+'</span><small>'+['原题','实拍参考','AI 合成'][i]+'</small></div>'+media+'<figcaption>'+caption+'</figcaption></figure>';
+}
+function credit(v){
+ const s=[remote(v.url,v.title||'照片来源'),e(v.credit),remote(v.license_url,v.license||''),v.source_url?remote(v.source_url,'原文件 ↗'):''].filter(Boolean);
+ return s.length?'<span class="credit">'+s.join(' · ')+'</span>':'';
+}
+function render(i){
+ current=i;
+ const r=rows[i],loc=r.loc,v=r.ref,grade=r.score;
+ const checks=grade?.checks||[],cnt=checks.filter(c=>c.correct).length;
+ const verdict=grade?badge(grade.correct):badge(null);
+ const note=grade?(grade.correct?'清单所列条件全部满足。':'未满足第 '+checks.map((c,j)=>c.correct?'':String(j+1)).filter(Boolean).join('、')+' 项。'):'待逐项核验。';
+ const nav=$('nav');
+ Array.from(nav.children).forEach((b,n)=>b.setAttribute('aria-current',n===i?'true':'false'));
+ const btn=nav.children[i];
+ if(nav.scrollWidth>nav.clientWidth){nav.scrollLeft=btn.offsetLeft-nav.offsetLeft-(nav.clientWidth-btn.clientWidth)/2;}
+ $('item').innerHTML=
+ '<div class="casehead"><div><div class="flow"><a class="id" href="#'+r.key+'">'+r.key.toUpperCase()+'</a><span>地图定位推断</span><span>·</span><span>定位信心 '+e(loc.confidence||'待推断')+'</span>'+verdict+'</div>'+
+ '<h2>'+e(loc.place||r.label)+'</h2></div><div class="pager"><button data-jump="-1" '+(i===0?'disabled':'')+'>← 上一题</button><button data-jump="1" '+(i===rows.length-1?'disabled':'')+'>下一题 →</button></div></div>'+
+ '<div class="photos">'+picture(r,0,e(loc.evidence||'待定位'))+picture(r,1,e(v.comment||'')+credit(v))+
+ picture(r,2,'<div class="flow">'+verdict+'<strong>'+(grade?'满足 '+cnt+' / '+checks.length+' 项':'')+'</strong></div>'+e(note)+(r.repeat?'<p class="muted">独立复评 · '+(r.repeat.correct?'通过':'未通过')+' · '+r.repeat.checks.filter(c=>c.correct).length+' / '+checks.length+' 项</p>':''))+'</div>'+
+ '<div class="bottom"><section class="panel"><h3>箭头与观察方向</h3><p>'+e(loc.view||'待确认')+'</p>'+
+ '<h4>如何理解这张图</h4><p class="muted">地点名称和观察方向来自地图推断。实景照片帮助还原外观，拍摄机位可能不同。是否通过取决于下方的官方检查项。</p></section>'+
+ '<section class="panel"><div class="cardhead" style="padding:0"><h3>逐项评审</h3>'+verdict+'</div>'+
+ (grade?'<p class="muted">'+(grade.ref_used?'官方参考路径指向输入地图，评审额外看到了这张地图。':'官方参考文件缺失，仅按清单与成片判断。')+'</p>':'<p class="muted">等待评分。</p>')+
+ checks.map((c,j)=>'<div class="check">'+badge(c.correct,(j+1)+'　符合',(j+1)+'　未满足')+'<div><p>'+e(c.reason)+'</p><p class="en" lang="en">'+e(c.text)+'</p>'+(r.repeat?.checks?.[j]&&r.repeat.checks[j].correct!==c.correct?'<p class="muted">复评有分歧 · '+e(r.repeat.checks[j].reason)+'</p>':'')+'</div></div>').join('')+'</section></div>';
+ $('promptbody').innerHTML=[['原题',r.raw],['定位阶段拟定的检索词',loc.search],['视角规划',loc.scene],['实际生图提示词',r.prompt]].map(([label,text])=>'<h4>'+label+'</h4><p class="pre" lang="en">'+e(text||'尚无记录')+'</p>').join('');
+ document.title=r.label+' · Mind-Bench 地理理解';
+}
+function target(){
+ const key=location.hash.slice(1);
+ return Math.max(0,rows.findIndex(r=>r.key===key));
+}
+function go(i){
+ if(i<0||i>=rows.length)return;
+ const hash='#'+rows[i].key;
+ if(location.hash!==hash)location.hash=hash;
+ else render(i);
+}
+window.onhashchange=()=>{if($('viewer').open)$('viewer').close();render(target())};
+$('nav').onclick=event=>{const b=event.target.closest('[data-pos]');if(b)go(+b.dataset.pos)};
+$('item').onclick=event=>{
+ const b=event.target.closest('[data-jump],[data-photo]');if(!b)return;
+ if(b.dataset.jump){go(current+Number(b.dataset.jump));if(innerWidth<761)window.scrollTo({top:$('nav').getBoundingClientRect().top+scrollY-10});}
+ else openPhoto(Number(b.dataset.photo));
+};
+function zoom(on){
+ const box=$('viewport');box.classList.toggle('full',on);box.scrollTop=0;box.scrollLeft=0;
+ $('zoom').textContent=on?'适应窗口':'原始尺寸';
+}
+function openPhoto(n){
+ const r=rows[current],src=r.photos[n];if(!src)return;
+ photo=n;zoom(false);
+ const label=r.label+' · '+names[n];
+ $('big').src=src;$('big').alt=label;$('original').href=src;
+ $('viewtitle').textContent=label;
+ $('prevphoto').disabled=$('nextphoto').disabled=r.photos.filter(Boolean).length<2;
+ if(!$('viewer').open)$('viewer').showModal();
+}
+function step(delta){
+ for(let j=1;j<=3;j++){const k=(photo+j*delta+3)%3;if(rows[current].photos[k]){openPhoto(k);return}}
+}
+$('zoom').onclick=$('big').onclick=()=>zoom(!$('viewport').classList.contains('full'));
+$('prevphoto').onclick=()=>step(-1);$('nextphoto').onclick=()=>step(1);
+$('close').onclick=()=>$('viewer').close();
+$('viewer').onclick=ev=>{if(ev.target===$('viewer'))$('viewer').close()};
+window.addEventListener('keydown',ev=>{
+ if(ev.altKey||ev.ctrlKey||ev.shiftKey||ev.metaKey)return;
+ if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight')return;
+ ev.preventDefault();
+ const delta=ev.key==='ArrowLeft'?-1:1;
+ if($('viewer').open)step(delta);else go(current+delta);
+});
+render(target());
+</script>
+</body>
+</html>

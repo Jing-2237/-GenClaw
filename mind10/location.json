@@ -1,0 +1,82 @@
+{
+  "m05": {
+    "place": "英国埃姆斯伯里附近，索尔兹伯里平原上的巨石阵",
+    "evidence": "卫星图在环形遗址处标出 Stonehenge，南面有 A303 公路，北面有 Stonehenge Cursus，东面可见 Amesbury 和 Woodhenge。",
+    "view": "箭尾在遗址西偏南、B3086 以东和 A303 以北的田野，向东略偏北指向石圈西侧。前方是开阔草地，公路在右侧，北面的田野在左侧。按箭尾的位置，石圈应在远处。",
+    "confidence": "高",
+    "search": "Stonehenge viewed from the west across Salisbury Plain grassland distant landscape Wiltshire",
+    "scene": "Look east and slightly north across the open downland west of Stonehenge, Wiltshire. Frame a long ground-level view over gently rolling grass, with the weathered gray uprights and horizontal stone lintels forming a small, distinct broken ring on the middle horizon. Keep a broad expanse of grass in front and scattered low tree lines far behind. A moderate telephoto framing can resolve the stones while preserving the distance. The A303 lies off to the right."
+  },
+  "m08": {
+    "place": "法国巴黎，卢浮宫拿破仑庭院与玻璃金字塔",
+    "evidence": "图中有 Musée du Louvre、Cour Carrée、Rue de Rivoli 和 Seine。箭线从卡鲁塞尔广场东侧穿过卢浮宫两翼之间的庭院，经过中央方形建筑的南缘。",
+    "view": "从拿破仑庭院西南侧、靠德农馆一边向东略偏北望，箭尖在方形庭院西侧的宫楼前。玻璃金字塔位于视线左前方，远处是钟楼亭一带，右侧近处为德农馆立面。",
+    "confidence": "高",
+    "search": "Louvre Cour Napoleon glass pyramid on left Pavillon de l'Horloge view from southwest Denon wing Paris",
+    "scene": "Photograph the Cour Napoléon at the Louvre from its southwestern edge near the Denon wing, facing roughly east. Show the glass pyramid in the left foreground with its fine diagonal metal lattice and transparent panels. Beyond the open pale paving, the ornate stone facade and high roof of the Pavillon de l’Horloge close the eastern end of the courtyard. The Denon facade recedes along the right. Keep the architecture at pedestrian eye level and the pyramid clearly offset from the sightline."
+  },
+  "m15": {
+    "place": "德国柏林，勃兰登堡门西侧",
+    "evidence": "Straße des 17. Juni 穿过蒂尔加滕公园，在 Brandenburger Tor 处接通菩提树下大街方向。图上北侧还有苏军纪念碑和国会大厦。",
+    "view": "箭尾在六月十七日大街北侧、苏军纪念碑附近，向东略偏北指向勃兰登堡门。门的西立面在大道尽头，两侧是公园林木，纪念碑在左侧。门顶四马战车朝东，从这里看到背面。",
+    "confidence": "高",
+    "search": "Brandenburg Gate Berlin west side rear Quadriga looking east from Straße des 17 Juni Tiergarten",
+    "scene": "Stand slightly left of the central axis of Berlin’s broad Straße des 17. Juni, looking east through the Tiergarten. Let the long straight avenue and parallel rows of leafy trees lead to the western elevation of the Brandenburg Gate in the distance. Show six monumental pale sandstone columns, a deep horizontal entablature, lower side wings and the dark green quadriga seen from behind, facing away toward Pariser Platz. Keep the road and park prominent in the foreground."
+  },
+  "m17": {
+    "place": "挪威西海岸，弗卢勒（Florø）附近外海及沿岸群岛",
+    "evidence": "卫星图左下为设得兰群岛，右侧为挪威西部。箭尖在 Måløy 以南、Florø 西偏北的海上，向前延伸接近 Florø。岸线破碎，内陆可见积雪山地，图上无法锁定某一条峡湾或一座岛。",
+    "view": "箭尾远在挪威以西的外海，向东略偏南指向弗卢勒一带。左方是莫吕方向，右方是卑尔根方向。若从箭尾以海面高度观察，陆地会在地平线以下。场景按接近箭尖时向岸望去的视角处理，具体距离与高度不明。",
+    "confidence": "中",
+    "search": "Florø Norway western coast offshore approach from west sea view coastal islands rocky skerries mountains",
+    "scene": "Use an offshore approach near the arrowhead, looking east-southeast toward the coast near Florø in western Norway. Fill the foreground with broad open seawater and a low horizon. Place a broken chain of small rocky islands and headlands far ahead, with layered, hazier mountain ridges inland and channels of water between the islands. Keep the sea open on both sides and the coastline distant. The map does not identify a particular fjord, village or peak."
+  },
+  "m18": {
+    "place": "美国纽约，纽约港自由岛上的自由女神像",
+    "evidence": "岛上标有 Statue of Liberty 和 Statue of Liberty Museum，西北是泽西市的 Black Tom Island，东面隔水为 Governors Island。箭头落在雕像基座西侧。",
+    "view": "从自由岛西偏南的港湾水面向东略偏北看。前景为港水，岛岸和基座在正前方，岛身、码头及博物馆在左边，右边是总督岛方向的开阔水面。雕像面朝东南，从此处看到偏背面的侧影。",
+    "confidence": "高",
+    "search": "Statue of Liberty rear side view from west southwest New York Harbor Liberty Island ferry pedestal",
+    "scene": "Photograph Liberty Island from a low boat-level viewpoint west-southwest of the island, looking east-northeast across New York Harbor. Put rippled water across the foreground and the low seawall beneath the full stone pedestal. The green copper Statue of Liberty rises near center, viewed obliquely from her right and slightly behind, with the folds of the robe, spiked crown and upright torch legible against the sky. The wooded part of the island and ferry landing extend to the left, with open harbor to the right."
+  },
+  "m24": {
+    "place": "中国广州，海珠区广州塔（小蛮腰）",
+    "evidence": "箭尖紧靠 Guangzhou New Television Tower／广州塔景区。图中广州大桥在西、猎德大桥在东，珠江前航道和海心沙位于塔北。",
+    "view": "从赤岗片区北部、广州大道南以西的街区向东北偏东看，视线越过广州大道南，指向广州塔西南侧。塔在前方，左边是广州大桥、珠江和珠江新城方向，右边是海珠区街区。图上无法确定楼宇遮挡程度。",
+    "confidence": "高",
+    "search": "Canton Tower Guangzhou seen from southwest Chigang Haizhu district over city rooftops daytime",
+    "scene": "Look east-northeast from the built-up Chigang area of Haizhu, Guangzhou, toward Canton Tower. Frame the tower above a foreground of urban blocks, roadside greenery and varied rooftops. Show the twisting open steel lattice narrowing to a pronounced waist, widening around the upper observation levels and ending in a slender antenna. The tower should dominate the skyline while nearby buildings can hide its base. Keep the Pearl River and Zhujiang New Town direction to the left, with the south-bank cityscape continuing to the right."
+  },
+  "m27": {
+    "place": "埃及吉萨，胡夫金字塔（吉萨大金字塔）",
+    "evidence": "卫星图中箭尖靠近 The Great Pyramid of Giza 西侧，东边标有 Eastern Cemetery，东南是 Great Sphinx of Giza，西南另有两座大金字塔。",
+    "view": "从吉萨高原西部的沙土地向东略偏南看，穿过西侧墓地，接近正对胡夫金字塔西面。前景是沙石地和低矮遗迹，金字塔居中略偏左。哈夫拉金字塔在右侧较远离视线的方向，狮身人面像在主塔右后方。",
+    "confidence": "高",
+    "search": "Great Pyramid of Khufu west face looking east across Western Cemetery Giza plateau ground view",
+    "scene": "Take a ground-level view eastward across the Western Cemetery on the Giza Plateau. Center the broad, nearly frontal western face of the Great Pyramid of Khufu just left of the sightline. Show courses of weathered sandy limestone blocks rising to a slightly truncated summit. Use pale desert gravel, low rectangular masonry remains and worn rock in the foreground, with open sky above. Khafre lies well to the right of this axis. Keep the composition focused on Khufu alone."
+  },
+  "m38": {
+    "place": "美国纽约，曼哈顿中城帝国大厦",
+    "evidence": "箭尖紧靠 Empire State Building，位于第五大道西侧、西33街和西34街之间。箭尾靠近宾夕法尼亚车站，沿线可见 Macy’s、百老汇和第六大道。",
+    "view": "从第七大道以东、西33街和西34街之间向东南偏东望，方向与西34街平行，跨过第六大道后正对帝国大厦西侧。梅西百货在左边，西33街在右边。箭线穿过街区，地面视角可能只看见楼体上部。",
+    "confidence": "高",
+    "search": "Empire State Building west view looking east along West 34th Street from Seventh Avenue Macy's Herald Square Manhattan",
+    "scene": "Look across Midtown Manhattan from near Seventh Avenue toward Fifth Avenue, parallel to West 34th Street. Frame the west side of the Empire State Building rising above the intervening blocks, its pale stone vertical ribs, stepped Art Deco crown and slender antenna prominent against the sky. Let closer commercial buildings on both sides overlap the lower floors, with the Macy’s and Herald Square side to the left and the West 33rd Street blocks to the right. Use an upward-looking urban perspective."
+  },
+  "m46": {
+    "place": "耶路撒冷老城，雅法门旁的大卫塔城堡",
+    "evidence": "箭尾位于 Mamilla Pool 以东、Yitzhak Kariv St 以北，箭尖紧邻 Tower of David。老城西墙沿线可见 New Gate，南侧为 Teddy Park，城内有圣墓教堂。",
+    "view": "从马米拉商业街一带向东南偏东望，越过老城外的道路，指向雅法门旁的大卫塔城堡。城墙向左延伸，城堡塔楼在门的右边，右下方为泰迪公园方向。街道两侧建筑可能遮住较低的墙体。",
+    "confidence": "高",
+    "search": "Jerusalem Tower of David citadel Jaffa Gate viewed from Mamilla pedestrian mall looking east old city walls",
+    "scene": "Look east-southeast from the Mamilla pedestrian approach toward Jerusalem’s western Old City wall. Lead the eye along pale limestone paving and stone-clad buildings toward Jaffa Gate. Frame the massive warm limestone blocks, crenellated parapets and square towers of the Tower of David citadel just to the right of the gate, with the slender historic minaret rising above the fortifications where visible. Let the city wall continue to the left and the ground fall away toward the park on the right."
+  },
+  "m49": {
+    "place": "捷克布拉格，老城广场",
+    "evidence": "箭尖落在 Staroměstské náměstí 标记西侧，箭线经过 Maiselova 街和圣尼古拉教堂附近。广场西南侧标有 Pražský orloj，东面可见 Týn 和 Celetná。",
+    "view": "从迈塞洛瓦街附近朝东南偏东，经过圣尼古拉教堂一带指向老城广场。按西北入口处的视野，教堂靠左近侧，旧市政厅塔楼在右侧，前方偏左是泰恩教堂双塔。箭尾与广场之间有建筑遮挡，不能断定能从原点看见整个广场。",
+    "confidence": "高",
+    "search": "Prague Old Town Square view from northwest near St Nicholas Church Jan Hus monument Tyn Church towers",
+    "scene": "Use the opening at the northwest edge of Prague’s Old Town Square near St Nicholas Church, facing east-southeast along the arrow. Show the broad patterned stone paving leading toward the bronze Jan Hus memorial and a row of narrow historic houses with varied pastel facades. The paired dark Gothic spires and small pinnacles of the Church of Our Lady before Týn rise behind the roofs ahead and slightly left. The Old Town Hall tower belongs on the right side of a wide view. Keep the near edge of St Nicholas Church to the left."
+  }
+}
