@@ -2,6 +2,8 @@
 
 **[扩样验证 · 42 张新图，合计 60 对](docs/extend.md)**　新增三类各 14 对。代码组主评 3.69，直接组 3.43，差值 95% 区间 [−0.04, +0.55]，尚不能确认整体编辑优势。保留区 PSNR 在 41/42 对提高，中位数 +6.23 dB。另做 42 对固定素材的掩码控制。见[事先固定的方案](extend/protocol.md)、[分层程序](extend/edits.jsonl)、[逐项评分](extend/results.json)和[配对统计](extend/stats.json)。
 
+**[打开 60 组照片编辑对比看板](https://jing-2237.github.io/-GenClaw/)**　并排查看原图、直接编辑和代码分层编辑。可按改色、移除、替换和主评胜负筛选，点图查看原尺寸结果、补绘素材与掩码。每题附两轮评分和评语。[下载逐题评分 CSV](https://jing-2237.github.io/-GenClaw/scores.csv)
+
 **[18 张摄影风格图的配对编辑对照](docs/photos.md)**　沿用上次展示的原图，重新生成 18 张直接编辑和 18 份局部素材，逐题执行代码合成。主评 3.32 → 3.67，代码组 10 胜、3 平、5 负，保留区 PSNR 20.49 → 30.59 dB。改色收益较明显，移除任务双方各胜 4 题。这是使用替代模型的独立实验。可查看[图层代码与提示](photos/edits.jsonl)、[两轮评语与指标](photos/results.json)、[对照页生成器](photos/gallery.py)。
 
 **新实验 · [直接编辑 vs 代码分层编辑](docs/layers.md)**　另选 12 张不同原图，实际执行对象分割、局部补绘、JSONL 图层和程序改色。两轮编辑评分均偏向直接组，主评 3.47 → 3.17。代码组的保留区 PSNR 在 12 对上均提高，平均 17.92 → 26.51 dB。固定同一张补绘素材的 6 题控制实验中，单独启用对象掩码带来 +4.09 dB。另有 3 个风格迁移示例。这是独立实现，使用 SlimSAM 和替代后端。见[图层程序](layers/plans.jsonl)、[合成器](layers/compose.js)、[逐图得分](layers/results.json)。
@@ -40,10 +42,10 @@ agent 可能直接调用 i2i。报告检查真实输入路径，不能仅凭组�
 
 ## 第一次运行
 
-推荐 Python 3.12。CPU 即可运行数据、浏览器与打分代码。GitHub 的 Download ZIP 默认没有子模块源码，请递归克隆。
+推荐 Python 3.12。CPU 即可运行数据、浏览器与打分代码。以下命令会递归克隆主分支及上游子模块，跳过 `gh-pages` 分支的看板图片。
 
 ~~~bash
-git clone --recurse-submodules https://github.com/Jing-2237/-GenClaw.git genclaw-repro
+git clone --single-branch --recurse-submodules https://github.com/Jing-2237/-GenClaw.git genclaw-repro
 cd genclaw-repro
 python -m venv .venv
 ~~~
