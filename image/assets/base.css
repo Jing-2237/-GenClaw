@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+:root{--ink:#192d30;--gray:#58696e;--sub:#647378;--line:#dce3e1;--teal:#006e61;--mint:#e7f4ef;--warm:#9f491a;--fog:#f3f6f5;--page:1190px;--mono:Consolas,'SFMono-Regular',monospace;--font:'Inter','Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif}
+html{scroll-padding-top:84px}body{margin:0;color:var(--ink);font:16px/1.65 var(--font);font-variant-numeric:tabular-nums;background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.25;letter-spacing:-.025em}h1{font-size:clamp(35px,4.3vw,56px);font-weight:720}h2{font-size:clamp(24px,2vw,30px)}h3{font-size:19px}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}
+button,input,select,.entry{font-size:14px;border-radius:8px;padding:7px 12px;min-height:39px;border:1px solid #ced9d6;background:#fff;line-height:1.45;max-width:100%}
+button:not(:disabled):hover,.entry:hover{background:var(--mint);border-color:#80bdb1;text-decoration:none}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #dc7c39;outline-offset:3px}
+.wrap{margin:auto;width:min(var(--page),92%)}.row,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.row{justify-content:space-between}.actions{gap:9px}
+.top{background:#fffffff7;box-shadow:0 1px var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.top .wrap{display:flex;align-items:center;min-height:67px;gap:26px}.brand{display:inline-flex;align-items:center;gap:9px;color:var(--ink);letter-spacing:-.8px;font-weight:750;font-size:24px;line-height:1}.brand:hover{text-decoration:none}.brand img{width:34px;height:34px}
+.repo{margin-left:auto;font-weight:600;font-size:14px;white-space:nowrap;color:var(--ink)}
+.muted,small,.note{color:var(--gray);line-height:1.65}.note,small{font-size:14px}.eyebrow{color:var(--teal);font:600 12px/1.4 var(--mono);letter-spacing:.105em;text-transform:uppercase}
+strong{color:var(--teal)}footer{margin-top:46px;border-top:1px solid var(--line);padding:23px 0 32px;color:var(--gray);font-size:14px}
+[hidden]{display:none!important}svg{vertical-align:middle}.status{background:var(--mint);color:var(--teal);padding:4px 10px;font-size:13px;border-radius:6px;font-weight:550}
+@media(max-width:680px){.top .wrap{min-height:58px;gap:12px}.brand{font-size:22px}.brand img{width:30px;height:30px}body{font-size:15px}button,select,input,.entry{min-height:42px}html{scroll-padding-top:114px}}
