@@ -1,0 +1,89 @@
+{
+  "bench": {
+    "protocol_sha256": "218d6474ae738fd90367c186c013f96c1224399d14b639f92aa2d2231f27fce5",
+    "sets": "bench",
+    "every": 1,
+    "cases": 1500,
+    "dtype": "bfloat16",
+    "spec_k": 4,
+    "max_num_seqs": 16,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_tokens": 12000,
+      "max_model_len": 14336,
+      "enable_thinking": false
+    }
+  },
+  "weights": {
+    "Base": {
+      "sha256sums": "3ebc83ee545cc54cb2558d805802d4a4e9da42c316d1b248846debee545b99c9",
+      "config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab"
+    },
+    "Reproduced-SFT": {
+      "sha256sums": "403675bb05de03453fde8d21e86d078c1f8590870fb3e8178f8bf9d29d259121",
+      "config_sha256": "484aa06c221978877da5fa255cadc657b53d93480022951c8716fbedf22f8eec"
+    },
+    "Official-SFT": {
+      "sha256sums": "e6699492288958581e8f8dd338d2a8f0fbb90bb65459498e9de3b7de717ef09c",
+      "config_sha256": "484aa06c221978877da5fa255cadc657b53d93480022951c8716fbedf22f8eec"
+    },
+    "Official-GRPO": {
+      "sha256sums": "6e3c5b82e4003842ddf4b0ad1384d2f331428598eddefd53bead67d644a23e47",
+      "config_sha256": "484aa06c221978877da5fa255cadc657b53d93480022951c8716fbedf22f8eec"
+    }
+  },
+  "dpg,wise": {
+    "protocol_sha256": "218d6474ae738fd90367c186c013f96c1224399d14b639f92aa2d2231f27fce5",
+    "sets": "dpg,wise",
+    "every": 1,
+    "cases": 2065,
+    "dtype": "bfloat16",
+    "spec_k": 4,
+    "max_num_seqs": 16,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_tokens": 12000,
+      "max_model_len": 14336,
+      "enable_thinking": false
+    }
+  },
+  "recipe": {
+    "max_steps": 2400,
+    "gradient_accumulation_steps": 4,
+    "per_device_train_batch_size": 1,
+    "learning_rate": 0.00014,
+    "seed": 42,
+    "max_len": 8192,
+    "base_config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "cpu_offload": false,
+    "activation_offload": false,
+    "loss_chunk": 1024,
+    "stop_step": 2200,
+    "sampling": "length-matched",
+    "precision": "bf16",
+    "lora_r": 64,
+    "lora_alpha": 32.0,
+    "ranks": 8
+  },
+  "merge": {
+    "mtp": 15,
+    "targets": 304,
+    "changed": 304,
+    "worst_relative_error": 0.0
+  },
+  "upstream_commits": {
+    "git": "1ce75edf1271b0e80204e1ad295eccc1ea209170",
+    "WISE": "09b5539d64681bf11102fc5c87e63a387beaf71d",
+    "ELLA": "3c228f1dc6c4d3cad0a47493816151a419f14db3",
+    "GenEval2": "a6e82d2289e8d418f27f0adee77908b07060eea3"
+  },
+  "dataset": {
+    "repo": "CodeImageGen/Pictor-SFT-35k",
+    "revision": "83d8d6ea4b33fd8131318ec89445b925665fa801",
+    "train_sha256": "716c1c2143919c954794b133503bd2c61b776ee8b3a9ad4ad8839e2552337be6"
+  }
+}

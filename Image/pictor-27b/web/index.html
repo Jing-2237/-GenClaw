@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pictor-27B · 四模型同题对照 | Image</title>
+<meta name="description" content="比较 Qwen3.8-27B、自训 SFT、官方 SFT 与 GRPO。查看 30 组同题图片、800 题 GenEval2、DPG、配对置信区间和 2200 步训练曲线。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="../assets/base.css"><link rel="stylesheet" href="view.css">
+<script defer src="app-data.js"></script><script defer src="view.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html" aria-label="Image 论文目录"><img alt="" src="../assets/mark.svg">Image</a>
+<nav aria-label="论文目录和分析模块"><a href="#gallery">同题看图</a><a href="#results">评测结果</a><a href="#cases">逐题分析</a><a href="#training">训练曲线</a><a href="#download">数据与代码</a></nav>
+<a class="repo" href="https://github.com/Jing-2237/-GenClaw/tree/main/Image/pictor-27b">GitHub ↗</a>
+</div></header>
+<main class="wrap">
+<noscript>请启用 JavaScript 查看逐题数据，或通过下方下载链接读取 CSV。</noscript>
+<section id="gallery">
+<div class="intro row"><div>
+<div class="eyebrow"><a href="../index.html">← 论文目录</a>　/　代码生图　·　2026.12.28</div>
+<h1>Pictor-27B</h1>
+<p>自训 SFT 的 GenEval2 GM 为 <strong>43.63</strong>，比同批官方 SFT 低 0.34 分。官方 GRPO 相对官方 SFT 提升 <strong>5.75</strong> 分。</p>
+</div><div class="actions"><a class="entry" href="https://arxiv.org/abs/2612.02434">原论文 ↗</a><a href="#results" class="entry primary">查看结果 ↓</a></div></div>
+<div class="prompt-row row"><div class="prompt-copy"><div class="actions"><span id="benchmark" class="eyebrow"></span><span class="case-mark" id="seed"></span></div><h2 id="prompt" lang="en"></h2></div>
+<div class="actions controls"><button id="open-grid" class="grid-trigger"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></svg> 全部样例</button><button id="prev" class="arrow" aria-label="上一题">←</button><span id="ordinal" aria-live="polite"></span><button id="next" class="arrow" aria-label="下一题">→</button></div></div>
+<div class="samples" id="images"></div>
+<p id="caption" class="note"></p>
+<details id="atoms"><summary>展开逐项问答与四模型软分</summary><div id="vqa"></div></details>
+<details><summary>图片与程序来源</summary><p class="note">从 GenEval2 和 PRISM 清单每 50 题抽取 1 题，共 30 题，保留 112 张原始 PNG 和 8 个失败位置。原始交接包未提供逐题程序正文，保留了各程序的 SHA-256。下表的文件链接只在取得并核验原文后显示。</p><div id="hashes"></div></details>
+</section>
+<section id="results">
+<div class="row heading"><div><div class="eyebrow">01　/　Benchmark</div><h2>四模型评测结果</h2></div>
+<div class="toggle" id="denominator"><button aria-pressed="true" value="all">全部尝试</button><button aria-pressed="false" value="rendered">仅有图</button></div></div>
+<div id="summary"></div><p class="note" id="summary-note"></p>
+<details><summary>评测协议、论文参考值与未完成项目</summary>
+<p>基座是 Qwen3.8-27B。四组均使用 bf16，MTP 4，temperature 1、top-p 0.95、top-k 20，关闭思考，每题固定 seed，只生成一个程序，最多 12,000 个新 token。GenEval2 使用 Qwen3-VL-8B-Instruct，在每张图上对问答软分取几何平均（GM）和算术平均（AM），再按题等权平均。GM 对单项低分更敏感。</p>
+<div id="refs"></div>
+<p>参考值取自本次复现记录中的论文表 2。DPG-Bench 沿用 Pictor 单图协议、旧版渲染器及适配 Transformers 5.17 的 mPLUG 加载层，计分剔除 partiprompts97。DPG 有效率以 1,065 题为分母，不含低方差和违规程序。实际送评 PNG 宽度随模型而异。</p>
+<p>PRISM 的 2,589 张图中只有 96 张完成双项评分，全部来自 affection 类，Base 62 张、官方 SFT 34 张。WISE 的 3,769 张图没有可用评分。两项线上评分中断，均不报告质量均分。当前上游快照缺少完整的 GenOlympiad 流程。</p>
+</details>
+<div class="analysis-grid">
+<div class="panel"><div class="row"><h3>配对分差与 95% 区间</h3><select aria-label="差值指标" id="metric"><option value="GM">GenEval2 GM</option><option value="AM">GenEval2 AM</option><option>DPG</option></select></div>
+<div class="toggle" id="joint"><button value="all" aria-pressed="true">全部计分题</button><button value="joint" aria-pressed="false">双方都有图</button></div>
+<div id="forest"></div><p class="note">按提示配对抽样 10,000 次。圆点是分差，线段是区间。区间跨零时，无法确定提升方向。区间不涵盖重复训练的波动。</p></div>
+<div class="panel"><div class="row"><h3>出图与内容各贡献多少？</h3><select id="source-metric" aria-label="拆解指标"><option value="GM">GenEval2 GM</option><option>DPG</option></select></div>
+<div id="split"></div><p id="reason"></p>
+<p class="note">共同出图题的平均分差乘以其占比，得到对总分的贡献。单方出图题的净贡献仍受那张图的得分影响。这个拆解不能表明因果关系。</p></div>
+</div>
+<div class="row sub"><h3>能力与组合复杂度</h3><div class="toggle" id="skill-toggle"><button value="skills" aria-pressed="true">能力</button><button value="count" aria-pressed="false">目标数量</button><button value="atoms" aria-pressed="false">原子数</button></div></div>
+<div id="skills"></div><p class="note" id="skill-note"></p>
+<details><summary>各基准的错误、超时、截断和生成长度</summary>
+<div id="reliability"></div><p>DPG 中，官方 SFT 到官方 GRPO 的代码错误从 27 降至 23，超时却由 7 增至 20。涉及超时的 27 题合计对总分差贡献 −0.79 分。对应两组的有图计分样本中，475 / 1,030 和 678 / 1,021 的图像宽度超过 512 像素。</p></details>
+</section>
+<section id="cases">
+<div class="row heading"><div><div class="eyebrow">02　/　GenEval2</div><h2>逐题分析</h2></div><a class="entry" href="results/case_review.csv" download>下载 800 题 CSV ↓</a></div>
+<p>两份 SFT 共同出图的 770 题中，<strong>180 题的 GM 相差超过 50 分</strong>，自训领先 88 题，官方领先 92 题。均分相近仍可能对应不同的生成表现。</p>
+<div class="actions filters"><input id="query" type="search" placeholder="按题号或英文提示搜索" aria-label="搜索题号或英文提示">
+<select id="subset" aria-label="筛选条件"><option value="all">全部 800 题</option><option value="sample">有抽样图的题</option><option value="large">SFT 共同出图且差值大于 50</option><option value="fail">至少一个模型失败</option><option value="verb">包含动作</option></select>
+<select id="order" aria-label="排序规则"><option value="gap">两份 SFT 绝对差从大到小</option><option value="better">自训 SFT 优势最大</option><option value="worse">官方 SFT 优势最大</option><option value="grpo">官方 GRPO 提升最大</option><option value="decline">官方 GRPO 降幅最大</option><option value="id">题号顺序</option></select></div>
+<p class="note">每列显示单题 GM，缺图按零分计。点题号可查看裁判的逐项问答和预期答案。相机标记表示有存档图片。</p>
+<div id="case-list"></div>
+<div class="row"><span class="note" id="found" aria-live="polite"></span><div class="actions"><button id="back">上一页</button><button id="forward">下一页</button></div></div>
+</section>
+<section id="training">
+<div class="row heading"><div><div class="eyebrow">03　/　Supervised fine-tuning</div><h2>SFT 训练曲线</h2></div>
+<select id="series" aria-label="训练指标"><option value="loss">训练损失</option><option value="learning_rate">学习率</option><option value="grad_norm">梯度范数</option><option value="tokens_per_s">吞吐量 · token/s</option></select></div>
+<p>训练集 35,000 条，两个完整轮次后再训练 12 步。学习率按 2,400 步调度，按计划在第 2,200 步停止。首末各 50 步平均训练损失从 <strong>0.4692</strong> 降到 <strong>0.3704</strong>。</p>
+<div class="panel chart"><div class="row"><span class="note"><span class="legend raw"></span>每 5 步记录　<span class="legend mean"></span>最近 50 步均值</span><output id="reading"></output></div>
+<svg id="curve" role="img" aria-label="训练指标折线图"></svg>
+<input type="range" id="step" min="5" max="2200" step="5" value="2200" aria-label="训练步数">
+</div>
+<p class="note">样本使用 70,384 次，包括各轮尾批。首 5 步没有时长记录。未开启验证损失，无法用训练曲线判断是否过拟合或最终检查点是否最优。</p>
+<details><summary>训练配置与资源记录</summary>
+<p>自训使用 LoRA + FSDP2，bf16，rank 64，alpha 32，dropout 0.05，长度匹配，seed 42，峰值学习率 1.4 × 10⁻⁴，预热 30 步，8 卡 × 单卡 1 条 × 4 次累积。只监督助手的 JavaScript 和 EOS，最长 8,192 token。FP16 合并记录显示 304 个 LoRA 目标发生变化，另含 15 个 MTP 张量。GRPO 为官方模型。</p>
+<p>正式训练耗时 19 小时 48 分钟，约 158.43 GPU 小时，全作业监测累计 218.35 GPU 小时。实际机器单卡约 96 GB，部分评测分两台各 8 卡并行运行，评测显存峰值约 87 GiB，原计划的 80 GB 卡可行性尚未验证。</p>
+</details></section>
+<section id="download"><div class="eyebrow">04　/　Reproducibility</div><h2>数据与代码</h2>
+<p>公开数据可独立复核主分与配对区间。原始完整训练语料、模型权重、绝大多数输出图片及逐题 JavaScript 正文未随轻量包提供。</p>
+<div class="downloads">
+<div><h3>实验数据</h3><a href="results/metrics.csv" download>主表与仅出图分数 ↓</a><a href="data/attempts.csv" download>14,260 条记录与程序指纹 ↓</a><a href="data/geneval2.json" download>800 题逐项判断 JSON ↓</a><a href="data/gallery.json" download>同题图片清单与哈希 ↓</a><a href="data/training.csv" download>训练曲线 CSV ↓</a></div>
+<div><h3>统计分析</h3><a href="results/paired_ci.csv" download>128 组配对差值与区间 ↓</a><a href="results/decomposition.csv" download>共同出图与单方出图贡献 ↓</a><a href="results/skills.csv" download>能力与原子数分组 ↓</a><a href="results/count_by_target.csv" download>按目标数量分组 ↓</a><a href="results/render.csv" download>生成与渲染统计 ↓</a></div>
+<div><h3>复现代码</h3><a href="data/config.json" download>训练与推理配置 ↓</a>
+<a href="https://github.com/Jing-2237/-GenClaw/tree/main/Image/pictor-27b/code">训练、合并与评测脚本 ↗</a>
+<a href="https://github.com/Jing-2237/-GenClaw/tree/main/Image/pictor-27b/analysis">独立复算与数据导出 ↗</a>
+<a href="https://github.com/Jing-2237/-GenClaw/tree/main/Image/pictor-27b/data">数据字典与评分口径 ↗</a>
+<a href="https://github.com/Jing-2237/-GenClaw/tree/main/Image/pictor-27b/web">可视化源码 ↗</a></div></div>
+</section>
+</main>
+<footer class="wrap row"><a href="../index.html">← Image 论文目录</a><span>数据快照　2026.12.28 · Pictor-Handoff</span></footer>
+<dialog id="popup" aria-labelledby="dialog-title"><div class="row"><h3 id="dialog-title"></h3><button id="close" aria-label="关闭窗口">关闭 ×</button></div><div id="dialog-body"></div></dialog>
+</body></html>

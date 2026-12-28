@@ -1,0 +1,50 @@
+{
+  "papers": [
+    {
+      "slug": "pictor-27b",
+      "name": "Pictor-27B",
+      "title": "Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards",
+      "paper": "https://arxiv.org/abs/2612.02434",
+      "summary": "对比基座、自训 SFT、官方 SFT 与官方 GRPO。查看 GenEval2 和 DPG 的分差、训练曲线及同题样图。",
+      "status": "部分完成",
+      "tags": [
+        "代码生图",
+        "SFT",
+        "GRPO"
+      ],
+      "links": [
+        {
+          "label": "四模型对照",
+          "href": "pictor-27b/"
+        }
+      ]
+    },
+    {
+      "slug": "genclaw",
+      "name": "GenClaw",
+      "title": "GenClaw v2 · 图像生成与真实照片编辑的小规模复现",
+      "paper": "https://arxiv.org/abs/2605.30248v2",
+      "summary": "用替代模型对照直接生成、草图引导与分层编辑，检查 60 对照片编辑、70 道构图题和 10 道地图生图题。",
+      "status": "小样本复现",
+      "tags": [
+        "文生图",
+        "照片编辑",
+        "地图生图"
+      ],
+      "links": [
+        {
+          "label": "ImgEdit",
+          "href": "../"
+        },
+        {
+          "label": "GenEval++",
+          "href": "../geneval/"
+        },
+        {
+          "label": "Mind-Bench",
+          "href": "../mindbench/"
+        }
+      ]
+    }
+  ]
+}

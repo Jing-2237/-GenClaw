@@ -1,0 +1,962 @@
+[
+  {
+    "case": "geneval2-0000-00",
+    "benchmark": "geneval2",
+    "prompt": "a green backpack and a pig",
+    "seed": 130000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 2790,
+        "program_sha256": "ebe359408497da06b7eb28f0fa7bb25233aab641d07d0730c628cede8a23cfee",
+        "image_sha256": "f6bc989131a7335cb293fedeec461f6e54feb8de521b98b1da64bda2519619ff"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 5180,
+        "program_sha256": "5eef3c199f6abdd7e4a5455298486e5f7e7eb84b45bdce08f4b5bfa9ea5e3e51",
+        "image_sha256": "3a019ac4717804f132584a1d6fcc938bcb2f5e1405099198762dd552f43275a9"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4110,
+        "program_sha256": "7d09a9c8ad0ec7c303ed1d4ddbe10cd971c67ecb8de425068b67e80c0acfbf6f",
+        "image_sha256": "feafba18f983d2ede66632cf005ef24f170b073e0f949a2841b4a4c94a6afe6e"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4648,
+        "program_sha256": "7e4931a004b90a1d573a2006253ac8986e9970cf60ab89762dfc5915963d19c2",
+        "image_sha256": "81f7d2dabda0c058032bc324fec2bb304ebab2f68b2d76dae58d4376c10b53a4"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0050-00",
+    "benchmark": "geneval2",
+    "prompt": "four wooden dogs",
+    "seed": 180000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 4724,
+        "program_sha256": "8cd5b790f6934ee6f431c13b1a29be968c0a3d5d8e3d145187bd5526404553a4",
+        "image_sha256": "53985a3d02faebf72b79f8d6668c2ee209d5178bd01e975f32de7df8d2e4c34f"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3441,
+        "program_sha256": "5961f18bcb09f087959e748e8d356369298ba7a8c43dd4e25ae9d4713cc680a3",
+        "image_sha256": "db639566aaba193fded09fb61a5d17a84e12b6c901d23e81f823191fa1a5fe5a"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4162,
+        "program_sha256": "c21a80ab700c321a6c202868e71cbcb39178fad3a73c56fc4961aff9212d639a",
+        "image_sha256": "6ada80041b23405718766f7659b2d097175b1e7af4a3ffd28a22d9888cf3c6f0"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3585,
+        "program_sha256": "e4df1f06076f8661c720eb61a6236bbb78cb9bb56f312b75d18f24f2d3ce4ae7",
+        "image_sha256": "3eb3449ec222742c1e18ea13b9070bd1f9f866f33cd6321ed47982240f7e177a"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0100-00",
+    "benchmark": "geneval2",
+    "prompt": "a stone guitar and a plastic lion",
+    "seed": 230000,
+    "models": {
+      "Base": {
+        "status": "code_error",
+        "tokens": 5896,
+        "program_sha256": "cc619907484faf669eb5fe4ef3dd643f5e1795806a8f449cbaa1654892c5a6a8",
+        "image_sha256": null
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 5004,
+        "program_sha256": "aff11a0b8e263dbc55e9387bb76f3af1abed8e357932e992fe5609fb944fbedc",
+        "image_sha256": "4276587b6f13101aa451f19dc28584e70278b6904245316179bf0109b79cbd53"
+      },
+      "Official-SFT": {
+        "status": "code_error",
+        "tokens": 4750,
+        "program_sha256": "0deed502baacebf87b578f97ca8322fc917131c7246097718aeff0dbfeae6e4a",
+        "image_sha256": null
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4103,
+        "program_sha256": "0ad3cb6e3040e01d04c1720df857af0fbcba64f58c815ef12e2e0aace65ca60d",
+        "image_sha256": "fe5a090224bc14434e71cde8a92f65773211980db5e38c5adafd4419aafdd2e3"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0150-00",
+    "benchmark": "geneval2",
+    "prompt": "a sparkling truck and four dogs",
+    "seed": 280000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3479,
+        "program_sha256": "3e1d8eeb643aad13b8f587298f60239fcb2155a8671f4ffc7a83a14ab8e5974d",
+        "image_sha256": "fd5db9c9de8e27c56f2acd6001450e16a8a1ffebc4b6b85e5a965f632f79b90a"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 9358,
+        "program_sha256": "18fe18f22dbecd86995ce26c58a8c01e24b4294783916f4cad37b41d87fa96b3",
+        "image_sha256": "4b65d35f801f433b9a5a27935036e65fcaa77c57c4a0394bc47ec932d1113eb4"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 8420,
+        "program_sha256": "bc980e2f073289cdaa054dab2b55171214fba5d2a3bf2b6c19ae8de0cfdcbfe0",
+        "image_sha256": "7458761b19992d0963f87a1a3ef795df8e9c05813ee9d00e902e8671b3852ea4"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4078,
+        "program_sha256": "d063ff704f3bc32dff859ebbbe797b77053d784e5601a050c82948ced9a0d0fb",
+        "image_sha256": "9be56f9bdf2ac2750f3776ea4cd9abbcade61b4cdafe1dd4308c7f689799feee"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0200-00",
+    "benchmark": "geneval2",
+    "prompt": "five backpacks and four black suitcases",
+    "seed": 330000,
+    "models": {
+      "Base": {
+        "status": "code_error",
+        "tokens": 2830,
+        "program_sha256": "0fc04ba0635d7c8994eef31768ff6792aa5e14bdf5405faba4fba0728ebe5cf9",
+        "image_sha256": null
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 5901,
+        "program_sha256": "6c7177e83413926e2ff18cab52af3abad610fdbb2e0330ac5e3e3b6c6a42b5a3",
+        "image_sha256": "be328408ef3d622eddfadf363a8a887db9201d4aa3791446ae4903bdd624a9d0"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 2916,
+        "program_sha256": "299feaac9daeba798dab60a8def993fa187f61e75619e27ddd1cfceeb4cddfee",
+        "image_sha256": "565a6241c4b96b0b7998a66d70588b3c7a2a0d74b48063f2d65d90d51358041d"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3697,
+        "program_sha256": "209bd3a171fff65a94474422a9b15a664ee6efedfe8237b44837f084e8b19f50",
+        "image_sha256": "2d5c9278c78f4afb1b6b405f77d32f49f226b4a120f31e14634f03a7e2de0106"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0250-00",
+    "benchmark": "geneval2",
+    "prompt": "five cars on top of a stone umbrella",
+    "seed": 380000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3304,
+        "program_sha256": "6d8c661806a244349b4319bbdf8497c085d53d9dc58cbf3c8d38269ae76a61fc",
+        "image_sha256": "f2de9918715b2352b761af102046f2d93a0e8e04a38a0dc1b1392266811fff1c"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4856,
+        "program_sha256": "629280c5dee0504494443cf592026dc3cc3d9baa8d2577f61e9f82588781cb6f",
+        "image_sha256": "8f0d2492f8b62d3ceb65f6d8a77a6dc2e17e11e8b11dd66291bfe8fd9e9a2581"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 2850,
+        "program_sha256": "8b5ffdc5fb206a72130b2376a9e517045a820ad233836b3056830e6eeae61adb",
+        "image_sha256": "510ea50921e0adb489d8705d8a559e3528e495fa3e6b488e63a15805f83786fa"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3485,
+        "program_sha256": "e8a48ddd5e1b592ab4088761a78379e85f4660da110c226b5298d63aa454d884",
+        "image_sha256": "b55f32590737a6f62410eb9cb9b7e09ca5c640ffc5bb4ed8b1bd9ae80a5399fb"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0300-00",
+    "benchmark": "geneval2",
+    "prompt": "five red mushrooms under two bagels",
+    "seed": 430000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3046,
+        "program_sha256": "49605b5309000a91bb1938a77ece9e8162765c96a375a27fe057aa28e9f56c44",
+        "image_sha256": "b185fe7c4de4e9674aaecb93d1535d85c5202d064fcc286e7a652c693ec6f755"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 2811,
+        "program_sha256": "b80db31d7d9e03ecdf813f06ebf9e4defbddd5fd87737b92c96310d464e2eb15",
+        "image_sha256": "ac9852f1a7238c21ea7d4585ba9a0377d816ebaddc337116dfa1c57c8619caf7"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 2903,
+        "program_sha256": "2f5c3aaaeee0a1140efd1d8f79eec31893e5324edbbe95b7742de0cc3eaca0da",
+        "image_sha256": "3a01635806c7ef2df563fecffa9b9db1709569f830d33410e1d8f1c29003c10c"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3720,
+        "program_sha256": "93a3de8468a9b07df9787f3e0da54e87a25957631d24644e7af267ddb9dbf0d3",
+        "image_sha256": "762fc5cd83a0d1cc5381ce5bea99037d9464a23c53ebe0192933d8688f5b47d0"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0350-00",
+    "benchmark": "geneval2",
+    "prompt": "a brown flamingo and six cows and seven penguins",
+    "seed": 480000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 4394,
+        "program_sha256": "257e11f832220e41b75926612f111996b777f4764a07ead6ab99d3e4d8471063",
+        "image_sha256": "152bc7d232a02cb9c70a1d713d733addc4ee76c1b434193bb35478fa9ae8ad85"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3480,
+        "program_sha256": "44364038301821495f76cf0e6f90fed3d6a9259ea718bc6bb9fe887697e19fe5",
+        "image_sha256": "0ba944f767b160bd65674cdd17b14f74e9fd27a38f4522bcc69eccdc2fa669cd"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 6459,
+        "program_sha256": "32cdab08eee1b1b6e773ec7ab048927234b2c3c3ecf8022ef22e8f53d9942d13",
+        "image_sha256": "033bed710527c69af1ef3bc3c8b9193d7b7db31a80fc7a0aab05f8521e652aed"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3830,
+        "program_sha256": "36848dad0d0fb57d89396c2b621e0d735e8be812bce6144e188d981f7c954a65",
+        "image_sha256": "9195005934bf369a94b4a8959a93f43e094562cbac802d23605cd7a545ad8864"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0400-00",
+    "benchmark": "geneval2",
+    "prompt": "seven checkered trucks and six metal penguins and a raccoon",
+    "seed": 530000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3435,
+        "program_sha256": "d53ecd0321100c9838f7e30c18ac5bbb90592118fb394fac27f87808e96eb53a",
+        "image_sha256": "313482f7fb014941b3bd7a45c4cade3ae88bbf6ca5210e65cde3aa1bc0e9c86b"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3130,
+        "program_sha256": "43d159d09f7c4926789e35a12fb94c6868ff35c1c2c2fc598df7bd1f8a7faa67",
+        "image_sha256": "71ef436a06fbe570f20bfc9477bef6a8acfe380bded2cae37aa80bb5793486d8"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3717,
+        "program_sha256": "fd50301bbcdc62af38cfd5c2b8623dd0cddd75fa62d41b46b372cabc3189c4aa",
+        "image_sha256": "ed956a088952a4f5172f703f86bc788502c91d99c1ce5fef5eeeb712efc1bbc2"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4688,
+        "program_sha256": "77ddb20bde98595b7c32abeb7c3b42ba457e89f805c9bd8fbe386e5d8a40828e",
+        "image_sha256": "e569671f0f4c953d9810dba43be6f4ea5bdb48c635d5f354e01a8bb4738429a7"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0450-00",
+    "benchmark": "geneval2",
+    "prompt": "five donuts, and a striped penguin playing with four lions",
+    "seed": 580000,
+    "models": {
+      "Base": {
+        "status": "code_error",
+        "tokens": 9530,
+        "program_sha256": "487f3ba66391df05d96cd789934cbc11517a38ba1009a672afa16f74f1b26cec",
+        "image_sha256": null
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 7348,
+        "program_sha256": "6e27a9e8c20ceb736e56495709f188237b90a196a99e43285ed355fcf4139763",
+        "image_sha256": "08d13c0cc81cd43f5dcbcfa985f189418945c15cc90117895a20201bff1fcd94"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4172,
+        "program_sha256": "5d56cf7e3831664f3cab316742db99cd82be4be6c92289204e99ff92b65376e3",
+        "image_sha256": "494beeaf6f4b9c9c6d6a4a19d00375fa6fc8a4de40bb71ea5eacffbd2f4a2a21"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4650,
+        "program_sha256": "46160b69c791377aaf5dff01e3a79cea9950169bc211c9e45ff85f1d275bce87",
+        "image_sha256": "9387bb1c5fe63e82821b1b94b4707ed862de7473e91d2b38af1866b3f48bb000"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0500-00",
+    "benchmark": "geneval2",
+    "prompt": "five candles under three croissants to the right of a green flower",
+    "seed": 630000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 2814,
+        "program_sha256": "9d43f0e18935968874577bc9b0a631b7694fe1e34368f7e4c33940779ec2e662",
+        "image_sha256": "61381cdb6362efcde60ae06f3a32e3ac92afa39276d8696f08615b8a540e253a"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3019,
+        "program_sha256": "cd22a5f0dcb2a1b7f329465647ceae2906a51e8fbb2c25c387d04bb462f4926f",
+        "image_sha256": "f39a03f349ff142a8b46e3eebbf7b02dc7243c7d48548c6b35374d2a1281f592"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3216,
+        "program_sha256": "9b8c29340549891134a6b89059d8ee4e06b7118046746f802e09c75bbc40c9f4",
+        "image_sha256": "512caa1043e0bad31c516ff2509c27fd9dd42e91228b69f2776fcbee0a780bc5"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3030,
+        "program_sha256": "bea3c354aa48fc59579f2cb98294699fc61780c762413164c4a142199f642d09",
+        "image_sha256": "02c4b9320c9971f453aeb8a915c8c8454b26138224c2a6a6ff414cb85a72ce6e"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0550-00",
+    "benchmark": "geneval2",
+    "prompt": "six penguins behind four striped cookies, and seven mushrooms",
+    "seed": 680000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3273,
+        "program_sha256": "7b68ba516b3a07881779a5bb40e570161ec0a1677ba0fc21de32403d07b83246",
+        "image_sha256": "d2e00db3a3a7d082ea86de57b0a31ec05da77bdfc264d8cbfd4f5f1d9dae6fa4"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3552,
+        "program_sha256": "d5ca0b74720fb6c01af0ba1d7105b0168c28a3f263a4e7271b9d78d665de29b9",
+        "image_sha256": "b601a371ab4c6473e80d386bbcf1f24ab987733aa82d3be15cda3758dde1a53e"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3669,
+        "program_sha256": "7aae502f4d655d12ab9227d8655fa467212436eabe7449910f59615f8c9cfe2b",
+        "image_sha256": "f0b4f6eab733dd36e173e90c7a59fe7a504e3f61fe7ab4178ff2482c715d7b54"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3699,
+        "program_sha256": "881fd254a77f9129e3f4797f95978a05419266e26163c0e268c4fe522be9383a",
+        "image_sha256": "248628d633643dd28d0cb31b3a703defeec8c8be5155af5e3110f42e68098b21"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0600-00",
+    "benchmark": "geneval2",
+    "prompt": "five suitcases under five spotted kangaroos to the right of a green donut",
+    "seed": 730000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3395,
+        "program_sha256": "ff37f1b95c787c76db5e543f14b02dd4cdb6b73f16d4631d288e37c68ede0c3b",
+        "image_sha256": "02f464ec865aa0e2d77570cc139a90547457c5864b20622b536ec1b816d05b72"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3937,
+        "program_sha256": "36fd1dd4b37a8821bf9b9664df91490a11578ef4b736e6bd5f8e94c08cd84e46",
+        "image_sha256": "c82701192716871038311c92d4b3806f6bf6378908b9d305b2ee4e3956780bfd"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3110,
+        "program_sha256": "2518144ddd5d1e6a97072d6c031d96b240b09c557bec5d864600fda8612d7021",
+        "image_sha256": "d8d9a43e3e081f01cc112a9c1a05587ef2fbb5437bbc005964668653c8882fa6"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4303,
+        "program_sha256": "bceec0d4682403f34bdeca3fab05af0c82cefe95d5ba7005fd683db744f582da",
+        "image_sha256": "bc3cee14ace74c3f1ff42f8c102d164827726fa37b569643bbc9dfb7739107cd"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0650-00",
+    "benchmark": "geneval2",
+    "prompt": "a green giraffe under a green trumpet to the left of six red bagels",
+    "seed": 780000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 2205,
+        "program_sha256": "1c260e7f8e1fb9d4506e41c11ec3576f9bbadbafc177005dc359344a530c6293",
+        "image_sha256": "e02c7775fb16c94b1313b98385de586940494f7bf9d0652109db8c73489bcb67"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4231,
+        "program_sha256": "34b8ffc82e4fead15b5687ab18b84f7f67704258f615b2c1291f5c0edf27e1f0",
+        "image_sha256": "7836b10c4644dc8dcf0ccefa8ed1306b82368f25671873c3f1286896846d778e"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3904,
+        "program_sha256": "59ca8a45d72d7f2e0c54f148816a5545b8d9eb03916ce047955f4998bca59d62",
+        "image_sha256": "678c6b12f4e0e102251f9b738b9c91c4619696d6113de699aebcd70a59666432"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4936,
+        "program_sha256": "06aa511c3da11228254f55e1e441f46f83b8ad49044d4487de56e970a3d64a7b",
+        "image_sha256": "5c96db4aff61e5f2b9f597bb433cad9e79b2578070f814779a515831e229a3a3"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0700-00",
+    "benchmark": "geneval2",
+    "prompt": "three elephants on top of seven yellow violins in front of five green bears",
+    "seed": 830000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 6957,
+        "program_sha256": "ff925ef9197b37e88f6a738cc000c7212f3050b10571e7f46ae87c45e3738a36",
+        "image_sha256": "052fe579070e01e4d01c9e44b7453ab5cf4cbf52be7a038382aa33c0989810ea"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4113,
+        "program_sha256": "c32027944355ac86309ca0f521fdb5098fdc6ddcd63a62313f7e563e944505af",
+        "image_sha256": "903e8db0608ac4198fe6d78412a71d61fe1bdcda910895b8797738aa76c6f935"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3834,
+        "program_sha256": "ed6121ece14b2a527eb2fbb105615b792593a1ab2475f4be4191f5bb5d137c27",
+        "image_sha256": "51fbb59a562f837090e587dc9d5f1de291289e8ba7a7d37d6fbccedea5461c89"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4478,
+        "program_sha256": "66113d7bc0d4b6e0828922d6fd7563cbb7b97a25d67c804d31bf49a6710e4bdc",
+        "image_sha256": "561a6cb43117af7e51f00825c1942656352d1e940e4e53b7675cf08ffa898be2"
+      }
+    }
+  },
+  {
+    "case": "geneval2-0750-00",
+    "benchmark": "geneval2",
+    "prompt": "four purple cats in front of three monkeys on top of three purple pigs",
+    "seed": 880000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3838,
+        "program_sha256": "a7409685b253c63c05de0f05863d22b37ccbc409ee7b115a3c5b6431019239c3",
+        "image_sha256": "eac13b49810d0b7a321f2077a2f64773fac8257859ae59ab6d0e23614bd3f89f"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3798,
+        "program_sha256": "59e1aa340562fd13fa2ee80411a51b2f908963cbefb277b67136a7b074360a5d",
+        "image_sha256": "d25fa225c80b10f212b8a50ae67a1a30dd6f8e70ad079253a1485d897c34714a"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 7459,
+        "program_sha256": "869baac62d1708668825cd4c28d39128cab3d30fdeada393c3f441e6f41ff7ad",
+        "image_sha256": "17ce6fcc2c3a2414cfc169ed1ebe8e45fb63b4907b0b9b3b1c21d64260155a4d"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4285,
+        "program_sha256": "253f789274e8f1ad1f622b583e54ef7db51485194399057daa5185f5214d771e",
+        "image_sha256": "352a64d3569072001f92750f7b1719b4c2cce98de52e231b44b86783260735f4"
+      }
+    }
+  },
+  {
+    "case": "prism-affection-0000-00",
+    "benchmark": "prism",
+    "prompt": "Amidst the golden glow of a sunrise-drenched cityscape, the morning rush hour unfolds as a symphony of movement and solitude, where the vibrant red buses and cloaked figures navigate the transient dance of urban life, evoking both the anonymity of the crowd and the quiet introspection of individual journeys.",
+    "seed": 930000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3172,
+        "program_sha256": "ba9647c0daa21555958081d64d6820ccf0bc9322e67c21e9b562a8ed0424fdf5",
+        "image_sha256": "e158de1548b155b48877d27ba7e6fda68664c1f532c430d1e5fc3b9f357538af"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 5268,
+        "program_sha256": "06531c8b9f2a0475d489e621feedac1d7193876ea9f799cd5dad387f54778dd5",
+        "image_sha256": "d37b513aec61c08999e9a96828c9cdb82c8dfae9f357cc92e8a997456a601b37"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 5538,
+        "program_sha256": "8dd8292ded1675812b2e6c38ef8413862264d953bddf49e430f41af09ec1c61c",
+        "image_sha256": "aa09b614530fc7b26f16ce744fd64289344e00e5d8eff3206a4bf9a6012086bd"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4666,
+        "program_sha256": "e2701717df4add7b8dcc7be2846940374a93712af079c17c7ec9ad43a1180258",
+        "image_sha256": "541f0db3866edeabe4a3e9c0642ca09e8851932ea161548afd21b0b522191c36"
+      }
+    }
+  },
+  {
+    "case": "prism-affection-0050-00",
+    "benchmark": "prism",
+    "prompt": "Radiant joy and timeless love illuminate the aisle as the couple walks hand-in-hand, their shared journey symbolized by the vibrant floral arch and the whispers of celebration filling the air.",
+    "seed": 980000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 7003,
+        "program_sha256": "f0cc05cfd70106771e9f5a1f17a83589baa6130ede20daff45de99b1eedbdf16",
+        "image_sha256": "ac9864493e64b1d29de764e92dd278061663f5ffeee5d3f3229ff6b67a214c02"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4900,
+        "program_sha256": "f015a914ab0bda2ea97e394a299d2a52c6747303b5ec7e1b78c58537880cb148",
+        "image_sha256": "1ad8c5f3e522441ddf7a3d6cb5876db465b5e044aacea3f0b7305f5372cd3504"
+      },
+      "Official-SFT": {
+        "status": "code_error",
+        "tokens": 5605,
+        "program_sha256": "1e77cfcc50119b6896eac64598da9ad1c3bcc86d903e522f7ac52ba6485bd75a",
+        "image_sha256": null
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4198,
+        "program_sha256": "7e2e25bc67f4db018e208d8495dd05d93abe77bb55cc91ecc62df9b7ac9e122f",
+        "image_sha256": "cd6f8fcbd1e2991e5767652f344b64764e261dfba48a49a964aaef7e2ea6e2ee"
+      }
+    }
+  },
+  {
+    "case": "prism-composition-0000-00",
+    "benchmark": "prism",
+    "prompt": "Workers tending rows of vibrant green leafy plants inside a large, arched greenhouse structure with transparent panels and metal framework.",
+    "seed": 1030000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 3449,
+        "program_sha256": "d00eacb530886f3f2a1a6f12c81edc3e5fcd46f45433fcc6a4e8f4d081295f74",
+        "image_sha256": "5fb6fac8dae82647d515ea88641665fa6028692b731594d187b6af4aef3ac59d"
+      },
+      "Reproduced-SFT": {
+        "status": "code_error",
+        "tokens": 6718,
+        "program_sha256": "19e5cd93265fdc82eda80c453503b0040d954e724a0f8ef69f3815c41de2b2e3",
+        "image_sha256": null
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4908,
+        "program_sha256": "ec13331e21710d661bd97036694af56f1a1cc6d96879e345e3c45ed4c6e84a35",
+        "image_sha256": "f81cac0aad1f0e277d1e11902023a405e31c9f5fdd91fbaeda5c9fbee04e0721"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4330,
+        "program_sha256": "323925618e43e38323e721e5284eeb17e98a8c85403825c46db33970caaf4d43",
+        "image_sha256": "b8f6693c4105eafe7f47fada681b86ab5a37ddb6d398c894de48c3acc38e9eae"
+      }
+    }
+  },
+  {
+    "case": "prism-composition-0050-00",
+    "benchmark": "prism",
+    "prompt": "Winter landscape featuring a snow-covered brick farmhouse with two chimneys, surrounded by leafless trees and a wooden fence, set against a serene sky with scattered clouds and a tranquil frozen waterway in the foreground.",
+    "seed": 1080000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 4415,
+        "program_sha256": "ece12ece8e3f3ffa080d5bb69087dad8b894fe85b9a3786d9f6f25a813eeec29",
+        "image_sha256": "fdc798a57d9012b4638b585f5d52c02f7091e6a4d58b7474739dc915708a5682"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 8441,
+        "program_sha256": "21c08bf4f3502a8b77471fda31f0556e3292faf65fb237f1adb5ebe629ec8027",
+        "image_sha256": "139309e0593599dd3790fafd9ff31074ea7780838f409c03e0925b09271b824e"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 7469,
+        "program_sha256": "385afaf047bf815c2ef829081b7c468abaa2591bf8f9620f16fdc58c98894044",
+        "image_sha256": "1c8413a38e58d353bf08dd8d785b3a0899cf3e5ad52eccf3b538359bdadaeaf6"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 5406,
+        "program_sha256": "72664a910dffedbbee3e29941477e61d37fee9d6ff9c3ffc46a795d1b12f767e",
+        "image_sha256": "bae866152cc60f748ab2abac770a3180c7029fc709c252d4ac1c8bb40ed9afd4"
+      }
+    }
+  },
+  {
+    "case": "prism-entity-0000-00",
+    "benchmark": "prism",
+    "prompt": "Professor Yann LeCun smiles while seated at a desk, holding a pen and notebook, ready to work on his world model project.",
+    "seed": 1130000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 4576,
+        "program_sha256": "b063d7992d745eef6c465472f6e28c24c98eaef615bb930433b244f8bc1cf94a",
+        "image_sha256": "a1b85791d1b84b087928f96c888815109c949ac78725d2a490c1c00cd7884a38"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 6421,
+        "program_sha256": "a97f8f27bf1089c0409988625ff7ae3b2c37310292e67c588948ce0fc98ac371",
+        "image_sha256": "2b9ac265e04a54e6ee3355f7c6599d0b884c3004158b99492e3dcdac9832b067"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4620,
+        "program_sha256": "2c9064f2894b37bae4431b38196139b4af824f683b85fb62208e19ce74e88e74",
+        "image_sha256": "3b806a6dc0197014835cece5a4bf6bf493f9351fc5a10278fffb17b9b4283827"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4934,
+        "program_sha256": "e719c5263fdb39b7f1be525c6192bf3d4a1baab66fef9aeee573ff943133c353",
+        "image_sha256": "2a1b4e9fdb8a0a102a146d8f7bb7ea327388b6d70012de2396f08c7f8d2bd17d"
+      }
+    }
+  },
+  {
+    "case": "prism-entity-0050-00",
+    "benchmark": "prism",
+    "prompt": "A tense cricket match being played on the vast, blindingly white salt flats of Salar de Uyuni in Bolivia under a piercing blue sky.",
+    "seed": 1180000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 5133,
+        "program_sha256": "149a654598c7b2612dc07c2086fe5bf0d80f232349d0ffc3d6246154db983bca",
+        "image_sha256": "b31dcb419726701b42eac55c2e1b49e3e178da0423c65094270468fef5077b40"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3989,
+        "program_sha256": "3b058921945b6687465050bd1ce00f515ad0cb576d989bdb85dc2889fb79b105",
+        "image_sha256": "2001a2b3b402a955a1e2ac9ff67f26745ba4af173106027c8f5a3b2a05d0ced8"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4314,
+        "program_sha256": "b0144718220e7c06195a15ed6549aec70a2cdd79d6acbae13c6b44aa513bd369",
+        "image_sha256": "cdd56c97d9040f4b4ec44cfa60e15bbf57a1cadf58eb12f236ff372f109665df"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3547,
+        "program_sha256": "728007e84d8dfa5bdc04d55499fe1c9f8f91146f4018486998edd57fb4f4da4f",
+        "image_sha256": "4001c0a46237e73e72d0416cf3952b1055bc62363062a0988e00a76e5c875a4d"
+      }
+    }
+  },
+  {
+    "case": "prism-imagination-0000-00",
+    "benchmark": "prism",
+    "prompt": "A mesmerizing forest of pristine white origami trees stands in perfect symmetry, their geometric folds defying the organic nature of woodland, as if sculpted by an invisible hand from sheets of light.",
+    "seed": 1230000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 2253,
+        "program_sha256": "6dbb74ede943ae7e6db42d121dd17b0efa7fdf7b0acce93df15ee723afba92cd",
+        "image_sha256": "23b29b097f6a53e584cb4c055e583c82fbd0248c6053ed6afc8218fba1011335"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3182,
+        "program_sha256": "e4442e35265324205cddca311f35a0163a3bc650815ee166a52d5bd0db282407",
+        "image_sha256": "d35d8ea3ee470bdf68dbf9466f5daea54063aa15a0534223bf9a5c7023c792cc"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 2906,
+        "program_sha256": "c704207dd8f93e16cc0277b158d542b028f9ae437fd930993607c586c61cfbb1",
+        "image_sha256": "bea5fa41149d0617e4ebddaa856aec47abf83d34d5bf653883e3d75c7a6d6348"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 2770,
+        "program_sha256": "80bd5a699eb4d24bb2567a14111f948ab7b6d178e1124424db0b454d7a456508",
+        "image_sha256": "5aa6ac8d5e8bd6baa63bf1873a0bef3a8d323ebccafcc27f82831365c5dad38a"
+      }
+    }
+  },
+  {
+    "case": "prism-imagination-0050-00",
+    "benchmark": "prism",
+    "prompt": "Four cyclists soar effortlessly above the clouds, their bicycles defying gravity as they ride in perfect harmony, each draped in ethereal capes that billow with shifting landscapes and fleeting visions of dreams and forgotten moments.",
+    "seed": 1280000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 4014,
+        "program_sha256": "164f7f2e5ce233e771e41866eedf2747397ee906084e8e47ce43896a9f7afca1",
+        "image_sha256": "e786640d265f649bf8795705a9edd1ca0ec7f883d249a6bcc6f04facc594a268"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 6477,
+        "program_sha256": "afad0e3cbb7cd2735afc70701f6fc368892b6fe7cf7c521d6755f53d222d39b3",
+        "image_sha256": "1f31f79407cd00db86e189f220d7bed1aca8721becb3a537e0b09a14a842bdbd"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4110,
+        "program_sha256": "e893a4c8d4a9a23df7224f35c1b5344089ee7fee4895e6bd08e73c6f13cced64",
+        "image_sha256": "0566bbcb7e151e4eef1621c09d8a03948f64e2dcbb9173e13ba577d1763568c5"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4063,
+        "program_sha256": "73bc266167f0c4028cf61f49fa89b5af83c4ba1bd4c0ae9aa8fd5c302733ff11",
+        "image_sha256": "9d7b025daf6a8c60a678801e25ca5cbd72116021bbb42864959de6a86ad683f7"
+      }
+    }
+  },
+  {
+    "case": "prism-long_text-0000-00",
+    "benchmark": "prism",
+    "prompt": "Vibrantly colored and whimsically designed, a \"Beauty and the Beast\" themed inflatable bouncy castle stands proudly on a lush green lawn, inviting children into a world of enchantment and play. The castle features a central archway entrance, framed by bright yellow panels and accented with bold red trim, leading into a spacious interior filled with soft purple padding. Atop the structure, a large banner prominently displays the characters of Belle and the Beast, alongside the text \"BEAUTY ON THE BEAST NEAILS,\" capturing the essence of the beloved Disney tale. The castle's base is a rich purple, complementing the overall color scheme, while a small purple step pad at the front provides easy access. Set against a backdrop of a wooden fence and scattered trees under a clear sky, the scene exudes a cheerful, outdoor atmosphere, perfect for family gatherings or parties. The combination of vibrant colors, character graphics, and playful design creates a magical and inviting environment, embodying the spirit of imagination and joy.",
+    "seed": 1330000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 4368,
+        "program_sha256": "e0da7555dab6e0d388ef404aad49ec80fef2e87cc12a3e45e016bbafd479ad96",
+        "image_sha256": "71ad248a24780a9c30cd7a764f8477bb7f19362b5cdaab3c46f2927dbf895369"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4592,
+        "program_sha256": "8b2e690ccda90c60b51961843441cd23bf2942310e9cd07666e46586d5802638",
+        "image_sha256": "5fa26d6be9221e9207e83dbaf9bc66769bc29355b3a2645d23db33e757b85297"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4251,
+        "program_sha256": "9eb53c9f7890b92d814a9f8d93735bb625331f78ba2aa8fc47a517200fb85f1d",
+        "image_sha256": "079b88d20403f6a7710f54a8172dc43da4fe94a6491169e76387b6349f71184e"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 4895,
+        "program_sha256": "e96b28876c5c28ba77accae696217efcbd810cd404278433be696d131bb452d4",
+        "image_sha256": "89bcfe39d8f41668bec122de19dc211de54db63d656ee0591835b21275b12e61"
+      }
+    }
+  },
+  {
+    "case": "prism-long_text-0050-00",
+    "benchmark": "prism",
+    "prompt": "A first-person point-of-view shot from behind a scuba mask, capturing the serene reality of a dive over a sunlit coral reef. I am perfectly buoyant, hovering weightlessly at about 40 feet, with the only sounds being the rhythmic hiss of my regulator and the soft fizz of my own silvery bubbles rising up the right side of my view. In the lower-left corner, the edge of my dive computer is just visible, a grounding detail in this alien world. The water is crystal clear, yet alive with tiny, glittering particles of marine snow dancing in the gentle current. Bright, heavenly shafts of sunlight pierce the surface, illuminating a bustling reef below. Directly in front of me, a magnificent Green Sea Turtle glides effortlessly, its ancient, wise eye calm and observant. The intricate, mosaic-like scutes of its shell are a patchwork of olive and gold, and its leathery skin wrinkles softly at its neck and flippers, which propel it with slow, powerful strokes. The reef itself is a vibrant metropolis of life, with fields of branching staghorn coral next to massive, convoluted brain corals. Delicate purple sea fans sway in unison with the current over a bright, white sand bottom. In the background, a school of vivid yellow and blue Parrotfish creates a distant crunching sound as they nibble on coral, while a family of Clownfish cautiously peeks from the waving tentacles of a sea anemone. Further in the blue-green haze of the mid-water, a trio of sleek, silver Barracuda hangs motionless, silent observers to this peaceful, awe-inspiring scene.",
+    "seed": 1380000,
+    "models": {
+      "Base": {
+        "status": "code_error",
+        "tokens": 12000,
+        "program_sha256": "8159ec1944dc08c96b7465518c68b360226bab5a79cb8013bb3d3ead2b0b1c7e",
+        "image_sha256": null
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4402,
+        "program_sha256": "f3a6664a8f7d231ad8fec336668660a3f63542ec99756c56d0f81559822b3171",
+        "image_sha256": "5ba884801829d8538e69f683f75076d1da9d0b9173b779d99a7450fac7ef6913"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 8361,
+        "program_sha256": "cb00de272372fe35835ea8219d24e0e4943038147e1eac89175fcf43c641cfa1",
+        "image_sha256": "d75094ccad09cd637ebd41b2660ed2de469e5510bf9660217b43e06d9fda04a3"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 6015,
+        "program_sha256": "08e9d53023e2c70e76249de9d563878eaf2c3df90795da328fb69d8e4cd96481",
+        "image_sha256": "ce6f8ecfbd2b0531eebb6b4f6d9dee47a803c0e79b54a890c70ed4d60beedc53"
+      }
+    }
+  },
+  {
+    "case": "prism-style-0000-00",
+    "benchmark": "prism",
+    "prompt": "A serene landscape painting rendered in a realistic style, featuring a vast expanse of golden wheat fields under a bright blue sky dotted with fluffy white clouds, with a solitary tree standing as a focal point in the foreground, evoking the essence of rural tranquility.",
+    "seed": 1430000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 5039,
+        "program_sha256": "e4b8c428e5a60535b9d1bc79c76b7a6d870dac7cdc09676a1e3c7fcb8c302ae7",
+        "image_sha256": "ab6af92c85c764032448454de52073537dd1731b91e8cc84b474fba90ac1c564"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 3605,
+        "program_sha256": "00369847b9da05f41487fd4b120c050d42353979c97208edc01095670702738e",
+        "image_sha256": "2fdaee4e02e2c28885f2f2e89d8ec7bd11d34767b68686bf1889e9965710492c"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 3711,
+        "program_sha256": "3693bf39c337ab401b21153aa6d91c7b9431a64971164e6249d9ca3698f41b78",
+        "image_sha256": "8a54bb0704dead4ddda32518ce00b182ba3c43bdd1a4fe945863a3a12c144dc8"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3567,
+        "program_sha256": "9eb846b721bf4122d0aa380e78a1c8efa856d7b858f73e7d2f2b18505cdce797",
+        "image_sha256": "577e26e202483cff77e1811910b99a060e8167c56f9dd892e51e28b777bd25e6"
+      }
+    }
+  },
+  {
+    "case": "prism-style-0050-00",
+    "benchmark": "prism",
+    "prompt": "A bustling Parisian park scene on a sunny afternoon, with people strolling by the river, rendered in the style of Pointillism, with vibrant, distinct dots of color creating a shimmering effect.",
+    "seed": 1480000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 7812,
+        "program_sha256": "d011d03fe87483b766167644c0b0d4ee8dcd0ff4f3240fe29549cb06dfd4d9b9",
+        "image_sha256": "7be95e310ca15f1e36c62ddec7135135a8f3efa8f383cb66a241c43f0ce42e4c"
+      },
+      "Reproduced-SFT": {
+        "status": "code_error",
+        "tokens": 3817,
+        "program_sha256": "29b99e55662e47ff310239857b8a4af8ac8c031e13121ccc659748a97bdd2c0f",
+        "image_sha256": null
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 5098,
+        "program_sha256": "e2e4b923d557517810572b442955de261a4e1c0bec7b04e656807cdd631c9a2f",
+        "image_sha256": "6966f79441e043f4e45e37c96854f37b0d7d3fdc2280dc832211ff1fd9d5e541"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3772,
+        "program_sha256": "0f5e6d38935f4cb363ba830f298a5f904bfd2de733fae8e5937ad39aa86d3b9c",
+        "image_sha256": "11492378cee6027dae3ee2cbf246ddc3493e307b80f09c4865c456458d2fae60"
+      }
+    }
+  },
+  {
+    "case": "prism-text_rendering-0000-00",
+    "benchmark": "prism",
+    "prompt": "A compact green circuit board featuring a Raspberry Pi logo, labeled \"Raspberry Pi 4 Model B,\" with Ethernet, USB, and GPIO connectors, along with various electronic components.",
+    "seed": 1530000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 6340,
+        "program_sha256": "ed3534f8b340f63f0659c1f5fa9ce393eda072be36ba1ab72d532517c4574299",
+        "image_sha256": "64c1dd27795b4a60703f6f3ffd9b615681c5f8c4031e2901f8087f31ac48de21"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 4892,
+        "program_sha256": "b06815f2e5f2df972ebffbeb19432cd36098b6b7b58caccf06fbdd1d3fab8fcd",
+        "image_sha256": "b6da17ecc01cbb22841280dce4a7f6bd507838f9705fe456747627127d7859e2"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 4905,
+        "program_sha256": "3d6563bc6e8778a3b4204cc66693b00d78b24e4a7d046f0a952ec8fbab4ea1f3",
+        "image_sha256": "aa7bf332a8eedc18990ce0e52965591e26a49e2f7d680162859cfd0a11847b54"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 5353,
+        "program_sha256": "6adc291254e9623c5befbf3fbc8242f4ca4376bec415963ce4101c98c10a7a4a",
+        "image_sha256": "f45ea28583b5ed54b20201f6c6f090fd30b73e12effa32813a112940d6fce115"
+      }
+    }
+  },
+  {
+    "case": "prism-text_rendering-0050-00",
+    "benchmark": "prism",
+    "prompt": "B2B Conference poster featuring 'Content for Lead Generation: A Z Guide to Content, Streating, and Promotion' presented by DemandGen Report at the DemandGen Conference 2014.",
+    "seed": 1580000,
+    "models": {
+      "Base": {
+        "status": "ok",
+        "tokens": 2404,
+        "program_sha256": "239ecc0f05c9f864990d0a7c7e5b9c5257a3cec6394aa6ca9cf4dd1c2b587f06",
+        "image_sha256": "6e83f975e434ea17daeb6a82579f819946ca9561ce26d2027c25740761f45480"
+      },
+      "Reproduced-SFT": {
+        "status": "ok",
+        "tokens": 2011,
+        "program_sha256": "41e63b9ab4fe9e799462612ceebe57d1684e3fbf4ed4629e866b2626d8046b03",
+        "image_sha256": "06b647dc40a491f4c43a708e00dc39d4c0ba29876635da1a6540e9452083a697"
+      },
+      "Official-SFT": {
+        "status": "ok",
+        "tokens": 2685,
+        "program_sha256": "2bca2bd144ff34865c475865db9578148ca7ebdfce450e5a60a4c60efe9b0cf0",
+        "image_sha256": "a2e4fb0f40a36e418810b7d29b8a3df8fd223262130b1e45dbf417979cdd7054"
+      },
+      "Official-GRPO": {
+        "status": "ok",
+        "tokens": 3469,
+        "program_sha256": "9352c83df921a1d555698b40f14385c9af327c2dd23eb4c2cee5cb52b4a6f533",
+        "image_sha256": "d119108161b805f3beb65febec3f9283c4de42a09edc0bd8cc9f5b267d30a8ad"
+      }
+    }
+  }
+]

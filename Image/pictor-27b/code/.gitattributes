@@ -1,0 +1,5 @@
+*.sh text eol=lf
+*.py text eol=lf
+snapshot/protocol.json -text
+snapshot/sft.env -text
+programs/*.js.txt -text

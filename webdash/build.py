@@ -37,7 +37,7 @@ def with_tabs(page, section):
         url = base + (key + "/" if key else "") + "index.html"
         active = ' aria-current="page"' if key == section else ""
         links.append(f'<a href="{url}"{active}>{label}<span>{count}</span></a>')
-    nav = read(HERE / "suite.html").replace("__TABS__", "".join(links))
+    nav = read(HERE / "suite.html").replace("__TABS__", "".join(links)).replace("__BASE__", base)
     style = "<style>\n" + read(HERE / "suite.css") + "</style>"
     page = re.sub(r"<!--gc-start-->.*?<!--gc-end-->", "", page, flags=re.S)
     if page.count("</head>") != 1 or len(re.findall(r"<body\b[^>]*>", page)) != 1:
